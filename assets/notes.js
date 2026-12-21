@@ -219,7 +219,21 @@ c2: `
 <tr><td>Người của pháp nhân làm <b>việc riêng</b>, không nhân danh pháp nhân</td><td><b>Người đó tự chịu</b></td></tr>
 <tr><td><b>Pháp nhân</b> nợ</td><td>Pháp nhân trả bằng tài sản của mình; thành viên, giám đốc không trả thay</td></tr></table>
 <p class="tip">"Trừ trường hợp luật có quy định khác": VD <b>công ty hợp danh</b> vẫn là pháp nhân nhưng Luật Doanh nghiệp buộc <b>thành viên hợp danh</b> chịu trách nhiệm bằng toàn bộ tài sản với nợ công ty → ngoại lệ của k3.<br>Bẫy: "Giám đốc ký nhân danh công ty thì giám đốc chịu cá nhân" → <b>Sai</b>. "Pháp nhân trả nợ thay thành viên" → <b>Sai</b>. "Pháp nhân thiếu tài sản thì thành viên trả phần còn lại" → <b>Sai</b>. "Nghĩa vụ khi thành lập luôn do sáng lập viên tự chịu" → <b>Sai</b>.</p>
-<ul><li><b>NLPLDS của pháp nhân (Đ86)</b>: không bị hạn chế (trừ luật quy định); phát sinh từ khi được <b>thành lập/cho phép thành lập</b>, nếu phải đăng ký thì từ khi <b>ghi vào sổ đăng ký</b>; chấm dứt khi pháp nhân chấm dứt. <b>NLHVDS</b>: thực hiện qua <b>người đại diện theo pháp luật</b>.</li></ul>
+<h4>Năng lực pháp luật dân sự của pháp nhân (Đ86)</h4>
+<p>NLPLDS = <b>khả năng có quyền, nghĩa vụ dân sự</b> (cái "tư cách" để hưởng quyền, gánh nghĩa vụ).</p>
+<ul><li><b>k1 – Không bị hạn chế</b>, trừ khi BLDS hoặc luật khác quy định. Ngoại lệ: ngành nghề phải có giấy phép (ngân hàng, bảo hiểm); quyền chỉ cá nhân mới có – pháp nhân <b>không kết hôn được</b>, <b>không hưởng thừa kế theo pháp luật</b>, chỉ được hưởng di sản <b>theo di chúc</b>.</li>
+<li><b>k3 – Chấm dứt</b> từ thời điểm chấm dứt pháp nhân (giải thể, phá sản, hợp nhất, sáp nhập, chia).</li></ul>
+<table><tr><th>k2 – Trường hợp</th><th>NLPLDS phát sinh từ</th><th>Ví dụ</th></tr>
+<tr><td>Do CQNN <b>thành lập / cho phép thành lập</b></td><td>Thời điểm được thành lập, cho phép thành lập</td><td>Chính phủ quyết định lập một Bộ → từ ngày quyết định có hiệu lực</td></tr>
+<tr><td>Pháp nhân <b>phải đăng ký</b> hoạt động</td><td>Thời điểm <b>ghi vào sổ đăng ký</b></td><td>Công ty cổ phần: từ ngày được cấp Giấy chứng nhận đăng ký doanh nghiệp; mới nộp hồ sơ thì <b>chưa có</b></td></tr></table>
+<h4>Năng lực hành vi dân sự của pháp nhân</h4>
+<p>NLHVDS = khả năng pháp nhân <b>thông qua người đại diện theo pháp luật</b> xác lập, thực hiện quyền, nghĩa vụ dân sự. Pháp nhân là tổ chức, không tự cầm bút ký được → mọi việc làm qua người đại diện ghi trong điều lệ / quyết định thành lập (giám đốc, tổng giám đốc, chủ tịch HĐQT, hiệu trưởng).</p>
+<p><b>VD:</b> Giám đốc công ty A ký hợp đồng thuê kho → về pháp lý <b>công ty A</b> là bên xác lập giao dịch, giám đốc chỉ làm thay → công ty A chịu trách nhiệm (nối với Đ87).</p>
+<table><tr><th></th><th>Cá nhân</th><th>Pháp nhân</th></tr>
+<tr><td>NLPLDS</td><td>Từ khi <b>sinh ra</b> đến khi <b>chết</b></td><td>Từ khi <b>thành lập / ghi vào sổ đăng ký</b> đến khi <b>chấm dứt</b></td></tr>
+<tr><td>NLHVDS</td><td>Phụ thuộc <b>tuổi, khả năng nhận thức</b>; có thể mất, hạn chế, khó khăn</td><td><b>Phát sinh cùng lúc</b> với NLPLDS; thực hiện qua người đại diện; không có chuyện "chưa đủ tuổi" hay "mất NLHVDS"</td></tr></table>
+<p class="tip">Bẫy: "NLPLDS của pháp nhân phát sinh từ khi nộp hồ sơ đăng ký" → <b>Sai</b> (từ khi ghi vào sổ đăng ký). "Pháp nhân được hưởng thừa kế theo pháp luật" → <b>Sai</b> (chỉ theo di chúc). "Pháp nhân tự mình xác lập giao dịch, không cần người đại diện" → <b>Sai</b>. "NLHVDS của pháp nhân phát sinh sau NLPLDS như cá nhân" → <b>Sai</b> (cùng lúc).</p>
+
 <table><tr><th>Pháp nhân thương mại (Đ75)</th><th>Pháp nhân phi thương mại (Đ76)</th></tr>
 <tr><td>Mục tiêu chính là <b>lợi nhuận</b>, lợi nhuận <b>được chia</b> cho thành viên</td><td>Không lấy lợi nhuận làm mục tiêu chính; nếu có lợi nhuận <b>không được chia</b></td></tr>
 <tr><td>Doanh nghiệp, tổ chức kinh tế khác</td><td>Cơ quan NN, đơn vị vũ trang, tổ chức chính trị, chính trị – xã hội, xã hội – nghề nghiệp, quỹ xã hội, quỹ từ thiện, doanh nghiệp xã hội…</td></tr></table>
