@@ -159,6 +159,14 @@ c2: `
 <tr><td>Tòa quyết định thêm</td><td>Có <b>người giám hộ</b></td><td><b>Chỉ định người giám hộ</b> + <b>xác định quyền, nghĩa vụ</b> của người giám hộ</td><td>Quyết định <b>người đại diện theo pháp luật</b> + <b>phạm vi đại diện</b></td></tr>
 <tr><td>Giao dịch</td><td>Người đại diện <b>xác lập, thực hiện thay</b></td><td>Theo phạm vi quyền, nghĩa vụ Tòa giao cho người giám hộ</td><td>Giao dịch liên quan tài sản <b>phải được người đại diện đồng ý</b>, trừ nhu cầu sinh hoạt hằng ngày</td></tr></table>
 <p class="tip"><b>Khó khăn trong nhận thức có thêm 2 điểm</b>: ① <b>chính người đó</b> được tự yêu cầu Tòa; ② Tòa <b>chỉ định người giám hộ và xác định quyền, nghĩa vụ</b> của họ. <b>Khó khăn ≠ hạn chế</b>: khó khăn do sức khỏe, cần giám định, có <b>người giám hộ</b>; hạn chế do <b>nghiện + phá tán tài sản</b>, không cần giám định, có <b>người đại diện theo pháp luật</b>.</p>
+<div class="card"><h4>Ví dụ & bẫy – khó khăn trong nhận thức (Đ23)</h4>
+<p>Đủ 3 yếu tố: <b>người thành niên</b> + do <b>thể chất hoặc tinh thần</b> (già yếu, tai biến, chậm phát triển nhẹ) + <b>không đủ</b> khả năng nhận thức, làm chủ hành vi nhưng <b>chưa đến mức mất</b> (mức ở giữa).</p>
+<p><b>VD:</b> Ông A 70 tuổi bị tai biến, nói chậm, hay quên nhưng vẫn nhận ra người thân. Con ông A (hoặc <b>chính ông A</b>) yêu cầu Tòa → Tòa cho <b>giám định pháp y tâm thần</b> → tuyên bố ông A có khó khăn trong nhận thức, <b>chỉ định con trai làm người giám hộ</b>, xác định được thay ông ký giấy tờ nhà đất.</p>
+<ul><li>"Người 16 tuổi có thể bị tuyên bố khó khăn trong nhận thức" → <b>Sai</b> (phải thành niên).</li>
+<li>"Chỉ người thân mới được yêu cầu" → <b>Sai</b> (chính người đó cũng được).</li>
+<li>"Không cần giám định" → <b>Sai</b> (chỉ hạn chế NLHVDS mới không cần).</li>
+<li>"Có người đại diện theo pháp luật như người bị hạn chế" → <b>Sai</b> (có <b>người giám hộ</b> do Tòa chỉ định).</li></ul></div>
+
 <p class="tip">Cả 3 trường hợp đặc biệt đều cần <b>quyết định của Tòa án</b>. "Người nghiện ma túy là người hạn chế NLHVDS" chưa chắc đúng nếu chưa có Tòa tuyên.</p>
 <div class="card"><h4>Lưu ý về 3 khoảng tuổi</h4><ul>
 <li>Tính bằng chữ <b>"đủ"</b>: 15 tuổi 3 tháng đã thuộc khoảng 15–&lt;18.</li>
@@ -171,14 +179,47 @@ c2: `
 
 
 <h3>3. Pháp nhân & chủ thể khác</h3>
-<p><b>4 điều kiện (Đ74)</b> – điều kiện tiên quyết là phải là một <b>tổ chức</b>:</p>
-<ol class="steps"><li>Thành lập hợp pháp</li><li>Cơ cấu tổ chức (có cơ quan điều hành)</li><li>Tài sản độc lập, tự chịu trách nhiệm bằng tài sản đó</li><li>Nhân danh mình tham gia quan hệ PL độc lập</li></ol>
-<p>✔ Pháp nhân: công ty TNHH, cổ phần, Bộ/cơ quan ngang Bộ (phi thương mại)… ✘ Không: <b>DNTN</b>, hộ kinh doanh, <b>chi nhánh, văn phòng đại diện</b>, hộ gia đình, tổ hợp tác.</p>
-<ul><li><b>Thành lập, đăng ký (Đ82)</b>: theo sáng kiến của cá nhân, pháp nhân hoặc theo quyết định của CQNN; đăng ký gồm đăng ký thành lập, thay đổi và khác; phải <b>công bố công khai</b>.</li>
-<li><b>Cơ cấu (Đ83)</b>: phải có <b>cơ quan điều hành</b> (theo điều lệ hoặc quyết định thành lập); có thể có cơ quan khác.</li>
-<li><b>Tài sản (Đ81)</b>: vốn góp của chủ sở hữu, sáng lập viên, thành viên và tài sản khác pháp nhân xác lập quyền sở hữu.</li>
-<li><b>Trách nhiệm (Đ87)</b>: pháp nhân chịu trách nhiệm về giao dịch do <b>người đại diện</b> nhân danh pháp nhân thực hiện, chịu bằng <b>tài sản của mình</b>; không chịu thay cho người của pháp nhân với nghĩa vụ họ xác lập không nhân danh pháp nhân; người của pháp nhân không chịu thay cho pháp nhân (trừ luật khác quy định).</li>
-<li><b>NLPLDS của pháp nhân (Đ86)</b>: không bị hạn chế (trừ luật quy định); phát sinh từ khi được <b>thành lập/cho phép thành lập</b>, nếu phải đăng ký thì từ khi <b>ghi vào sổ đăng ký</b>; chấm dứt khi pháp nhân chấm dứt. <b>NLHVDS</b>: thực hiện qua <b>người đại diện theo pháp luật</b>.</li></ul>
+<p><b>4 điều kiện (Đ74)</b> – điều kiện tiên quyết: trước hết phải là một <b>tổ chức</b> (cá nhân không bao giờ là pháp nhân). Thiếu 1 điều kiện là không phải pháp nhân:</p>
+<ol class="steps">
+<li><b>Được thành lập theo BLDS hoặc luật khác liên quan</b> (Đ82). Nhóm bạn tự góp tiền làm ăn, không đăng ký → không phải pháp nhân.</li>
+<li><b>Có cơ cấu tổ chức theo Đ83</b>: phải có <b>cơ quan điều hành</b> (giám đốc, hội đồng quản trị…).</li>
+<li><b>Có tài sản độc lập</b> với cá nhân, pháp nhân khác và <b>tự chịu trách nhiệm</b> bằng tài sản đó: tài sản tổ chức tách khỏi tài sản của chủ, thành viên.</li>
+<li><b>Nhân danh mình</b> tham gia quan hệ pháp luật một cách độc lập: tự đứng tên ký hợp đồng, tự kiện và bị kiện (qua người đại diện).</li></ol>
+<table><tr><th>Tổ chức</th><th>Pháp nhân?</th><th>Vì sao</th></tr>
+<tr><td>Công ty TNHH, công ty cổ phần</td><td class="yes">✔</td><td>Đủ 4 điều kiện</td></tr>
+<tr><td>Công ty TNHH 1 thành viên do 1 cá nhân làm chủ</td><td class="yes">✔</td><td>Vẫn là tổ chức, tài sản công ty tách khỏi tài sản của chủ</td></tr>
+<tr><td>Bộ, cơ quan nhà nước, trường ĐH công lập</td><td class="yes">✔</td><td>Pháp nhân phi thương mại</td></tr>
+<tr><td><b>Doanh nghiệp tư nhân</b></td><td class="no">✘</td><td>Hỏng điều kiện 3: tài sản không tách khỏi tài sản của chủ, chủ chịu trách nhiệm bằng toàn bộ tài sản</td></tr>
+<tr><td><b>Chi nhánh, văn phòng đại diện</b></td><td class="no">✘</td><td>Hỏng điều kiện 3, 4: đơn vị phụ thuộc, không có tài sản riêng, không nhân danh mình (Đ84)</td></tr>
+<tr><td>Hộ gia đình, hộ kinh doanh, tổ hợp tác</td><td class="no">✘</td><td>Không có tài sản độc lập; là "chủ thể khác"</td></tr></table>
+<p class="tip">Phương án nhiễu hay gặp ở câu "đâu <b>không</b> phải điều kiện của pháp nhân": <i>có con dấu, có trụ sở, có vốn tối thiểu, hoạt động vì lợi nhuận, do Nhà nước thành lập</i> – Đ74 <b>không</b> có các ý này. Chi nhánh có trụ sở, có giám đốc chi nhánh vẫn <b>không</b> là pháp nhân.</p>
+
+<div class="grid2">
+<div class="card"><h4>Thành lập, đăng ký (Đ82)</h4><ul>
+<li><b>2 cách thành lập</b>: theo <b>sáng kiến của cá nhân, pháp nhân</b> (vài người góp vốn mở công ty cổ phần; công ty lập công ty con; người dân lập hội, quỹ từ thiện) hoặc theo <b>quyết định của CQNN có thẩm quyền</b> (Chính phủ lập Bộ; UBND tỉnh lập bệnh viện, trường công).</li>
+<li><b>3 loại đăng ký</b>: đăng ký <b>thành lập</b>; đăng ký <b>thay đổi</b> (tên, trụ sở, người đại diện, vốn); đăng ký <b>khác</b> (tạm ngừng, giải thể…).</li>
+<li>Việc đăng ký phải <b>công bố công khai</b> để người ngoài tra cứu trước khi giao dịch.</li>
+<li>Liên hệ Đ86: pháp nhân phải đăng ký thì <b>NLPLDS phát sinh từ khi ghi vào sổ đăng ký</b>.</li></ul></div>
+<div class="card"><h4>Cơ cấu tổ chức (Đ83)</h4><ul>
+<li><b>Bắt buộc</b> có <b>cơ quan điều hành</b> (giám đốc/tổng giám đốc, HĐQT; hiệu trưởng). Tổ chức, nhiệm vụ, quyền hạn ghi trong <b>điều lệ</b> hoặc <b>quyết định thành lập</b> – không phải BLDS quy định cụ thể.</li>
+<li><b>Có thể</b> có cơ quan khác theo quyết định của pháp nhân hoặc theo luật (ban kiểm soát, đại hội đồng cổ đông của công ty cổ phần, phòng ban).</li></ul></div></div>
+<p class="tip">Bẫy: "Pháp nhân chỉ lập theo quyết định CQNN" → <b>Sai</b>. "Cá nhân không được thành lập pháp nhân" → <b>Sai</b> (được lập theo sáng kiến; chỉ là bản thân cá nhân không phải pháp nhân). "Mọi pháp nhân phải có ban kiểm soát" → <b>Sai</b>, bắt buộc chỉ có cơ quan điều hành. "Đăng ký pháp nhân chỉ gồm đăng ký thành lập" → <b>Sai</b>.</p>
+<p><b>Tài sản (Đ81)</b>: vốn góp của chủ sở hữu, sáng lập viên, thành viên và tài sản khác pháp nhân xác lập quyền sở hữu.</p>
+
+<h4>⭐ Trách nhiệm dân sự của pháp nhân (Đ87) – nhân danh ai thì người đó chịu</h4>
+<p>Tài sản của pháp nhân và tài sản của người trong pháp nhân <b>tách riêng theo cả 2 chiều</b>.</p>
+<div class="flow">
+<div class="fstep"><b>k1a – Việc người đại diện làm nhân danh pháp nhân → pháp nhân chịu.</b><br>VD: Giám đốc công ty A ký hợp đồng mua 100 laptop, bên mua ghi "Công ty A" → đến hạn <b>công ty A trả</b>, giám đốc không trả bằng tiền túi. Người đại diện chỉ là "cánh tay" của pháp nhân.</div>
+<div class="fstep"><b>k1b – Việc sáng lập viên làm để thành lập, đăng ký → pháp nhân chịu</b> (trừ có thỏa thuận khác hoặc luật khác).<br>VD: Trước khi công ty B ra đời, anh C thuê văn phòng, trả phí đăng ký, thuê luật sư làm hồ sơ. Công ty B thành lập xong thì <b>công ty B gánh</b> các nghĩa vụ này, trừ khi anh C đã cam kết tự chịu.</div>
+<div class="fstep"><b>k2 – Pháp nhân chịu bằng tài sản của mình; không gánh nợ riêng của người trong pháp nhân.</b><br>VD: Giám đốc công ty A vay ngân hàng 2 tỷ mua nhà cho gia đình, ký với tư cách cá nhân → không trả được thì ngân hàng <b>không được đòi công ty A</b>.</div>
+<div class="fstep"><b>k3 – Người của pháp nhân không gánh nợ của pháp nhân</b> (trừ luật khác).<br>VD: Công ty cổ phần D nợ 5 tỷ, tài sản chỉ còn 3 tỷ → chủ nợ <b>không được</b> lấy nhà, xe riêng của cổ đông, giám đốc để đòi 2 tỷ còn thiếu = <b>trách nhiệm hữu hạn</b>. Khác <b>DNTN</b>: chủ trả nợ bằng toàn bộ tài sản riêng (vô hạn) → DNTN không là pháp nhân.</div></div>
+<table><tr><th>Ai làm, nhân danh ai</th><th>Ai chịu</th></tr>
+<tr><td>Người đại diện làm <b>nhân danh pháp nhân</b></td><td><b>Pháp nhân</b></td></tr>
+<tr><td>Sáng lập viên làm <b>để thành lập, đăng ký</b></td><td><b>Pháp nhân</b> (trừ thỏa thuận / luật khác)</td></tr>
+<tr><td>Người của pháp nhân làm <b>việc riêng</b>, không nhân danh pháp nhân</td><td><b>Người đó tự chịu</b></td></tr>
+<tr><td><b>Pháp nhân</b> nợ</td><td>Pháp nhân trả bằng tài sản của mình; thành viên, giám đốc không trả thay</td></tr></table>
+<p class="tip">"Trừ trường hợp luật có quy định khác": VD <b>công ty hợp danh</b> vẫn là pháp nhân nhưng Luật Doanh nghiệp buộc <b>thành viên hợp danh</b> chịu trách nhiệm bằng toàn bộ tài sản với nợ công ty → ngoại lệ của k3.<br>Bẫy: "Giám đốc ký nhân danh công ty thì giám đốc chịu cá nhân" → <b>Sai</b>. "Pháp nhân trả nợ thay thành viên" → <b>Sai</b>. "Pháp nhân thiếu tài sản thì thành viên trả phần còn lại" → <b>Sai</b>. "Nghĩa vụ khi thành lập luôn do sáng lập viên tự chịu" → <b>Sai</b>.</p>
+<ul><li><b>NLPLDS của pháp nhân (Đ86)</b>: không bị hạn chế (trừ luật quy định); phát sinh từ khi được <b>thành lập/cho phép thành lập</b>, nếu phải đăng ký thì từ khi <b>ghi vào sổ đăng ký</b>; chấm dứt khi pháp nhân chấm dứt. <b>NLHVDS</b>: thực hiện qua <b>người đại diện theo pháp luật</b>.</li></ul>
 <table><tr><th>Pháp nhân thương mại (Đ75)</th><th>Pháp nhân phi thương mại (Đ76)</th></tr>
 <tr><td>Mục tiêu chính là <b>lợi nhuận</b>, lợi nhuận <b>được chia</b> cho thành viên</td><td>Không lấy lợi nhuận làm mục tiêu chính; nếu có lợi nhuận <b>không được chia</b></td></tr>
 <tr><td>Doanh nghiệp, tổ chức kinh tế khác</td><td>Cơ quan NN, đơn vị vũ trang, tổ chức chính trị, chính trị – xã hội, xã hội – nghề nghiệp, quỹ xã hội, quỹ từ thiện, doanh nghiệp xã hội…</td></tr></table>
