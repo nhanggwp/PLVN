@@ -1,30 +1,5 @@
-// Ghi chú lý thuyết theo chương + phân tích cách ra đề
+// Ghi chú lý thuyết theo chương
 window.NOTES = {
-analysis: `
-<h2>🎯 Đề ra theo kiểu gì?</h2>
-<p class="lead">Mình đã đọc và giải cả 254 câu. Đề <b>không hỏi lan man</b>: khoảng 80% câu xoay quanh 10 "lò ra đề" dưới đây. Ôn đúng 10 lò này là đủ đậu cao.</p>
-<div class="grid2">
- <div class="card"><h3>1. Bẫy "hoán đổi chủ thể"</h3><p>Lấy đặc điểm của A gắn cho B. Ví dụ: đặc điểm của <b>Đảng</b> (đội tiên phong, lực lượng lãnh đạo) gắn cho <b>MTTQ</b>; tính chất <b>HĐND</b> (cơ quan quyền lực ở địa phương) gắn cho <b>UBND</b>; đặc điểm <b>NLPLDS</b> (có từ khi sinh ra) gắn cho <b>NLHVDS</b>.</p><p class="tip">👉 Thuộc "chứng minh thư" của từng cơ quan/khái niệm (bảng ở Chương 1, 2).</p></div>
- <div class="card"><h3>2. Bẫy "đảo mệnh đề"</h3><p>"Cơ quan lập pháp <b>là</b> cơ quan đại diện" (đúng) ≠ "Cơ quan đại diện <b>là</b> cơ quan lập pháp" (sai, vì HĐND cũng là cơ quan đại diện).</p><p class="tip">👉 Nghĩ theo tập hợp: tập nhỏ ⊂ tập lớn thì chỉ nói được "nhỏ là lớn".</p></div>
- <div class="card"><h3>3. Bẫy 1 chữ</h3><p>"từ <b>đủ</b> 18" vs "từ 18"; "<b>đặc</b> xá" (CTN) vs "<b>đại</b> xá" (QH); "<b>bãi</b> nhiệm" vs "<b>miễn</b> nhiệm"; "<b>không quá</b> 60 ngày" vs "<b>ít nhất</b>"; "<b>liên tục</b>" vs "<b>cộng dồn</b>".</p><p class="tip">👉 Đọc chậm từng chữ ở đáp án, khoanh từ khóa.</p></div>
- <div class="card"><h3>4. Cơ cấu QPPL (~20 câu)</h3><p>Cho 1 điều luật, hỏi có mấy bộ phận / bộ phận nào. Có <b>mẫu cố định</b>: "hành vi bị cấm" → GĐ + QĐ; "bị phạt/phải bồi thường/kỷ luật" → GĐ + CT.</p><p class="tip">👉 Xem bảng mẫu ở Chương 1.</p></div>
- <div class="card"><h3>5. Đòi lại tài sản (~20 câu)</h3><p>Tình huống cho mượn → bán/tặng/cầm cố. Giải bằng <b>1 sơ đồ 4 câu hỏi</b>: căn cứ PL? ngay tình? động sản phải đăng ký? có đền bù + rời theo ý chí?</p></div>
- <div class="card"><h3>6. Chia thừa kế (~40 câu – nhiều nhất!)</h3><p>Luôn có 1 trong 4 "gia vị": <b>kỷ phần bắt buộc</b>, <b>thế vị / chết cùng lúc</b>, <b>xác định di sản</b> (tài sản chung, hoa lợi từ tài sản riêng), <b>di chúc vô hiệu</b> (di chúc miệng quá 3 tháng, người mất NLHVDS, &lt;15 tuổi).</p><p class="tip">👉 Làm theo thuật toán 5 bước ở Chương 2 – các đáp án nhiễu chính là kết quả khi bạn quên 1 bước.</p></div>
- <div class="card"><h3>7. Con số lao động (~50 câu)</h3><p>Chỉ cần thuộc <b>1 bảng số</b>: thử việc 6/30/60/180 ngày, 85% lương, HĐ ≤36 tháng, ký tối đa 2 lần, 30 ngày chuyển HĐ, báo trước 3/30/45 ngày, 5 ngày liên tục/cộng dồn.</p></div>
- <div class="card"><h3>8. Phân loại tội phạm</h3><p>Căn cứ <b>mức cao nhất của khung</b> trong điều luật – KHÔNG phải mức VKS đề nghị, Tòa tuyên, hay chữ "ít nghiêm trọng" ghi trong điều luật. Khoản chỉ có hình phạt bổ sung → "không phân loại".</p></div>
- <div class="card"><h3>9. Tổng hợp hình phạt (~20 câu)</h3><p>Phân biệt <b>tội cũ</b> (cộng → áp trần 30 → trừ đã chấp hành) và <b>tội mới</b> (lấy phần còn lại + án mới → áp trần). CTKGG đổi 3:1, tạm giam trừ 1:1 với tù, 1:3 với CTKGG. Án treo bị "kích hoạt" lấy mức án tù, không lấy thời gian thử thách.</p></div>
- <div class="card"><h3>10. Thời sự 2025</h3><p><b>34</b> tỉnh/thành; chính quyền <b>2 cấp</b> từ <b>01/7/2025</b>; TAND/VKSND cấp <b>khu vực</b> thay cấp huyện; Luật Ban hành VBQPPL <b>2025</b>. "BLDS 2025" là đáp án bịa.</p></div>
-</div>
-<h2>📊 Phân bố câu hỏi</h2>
-<div id="stats"></div>
-<h2>🧠 Chiến thuật làm bài</h2>
-<ol class="steps">
- <li><b>Đề lặp rất nhiều</b>: cùng 1 câu xuất hiện 2–3 lần với phương án đảo thứ tự (50/51, 54/56, 109/113, 120/145, 211/213, 219/224/241…). Học hiểu 1 câu = ăn trọn cả cụm.</li>
- <li><b>Câu tính toán</b>: tính ra số trước rồi mới nhìn đáp án. Các đáp án sai thường = kết quả khi quên áp trần 30 năm / quên cha mẹ người chết / quên kỷ phần bắt buộc / chia đôi chi phí mai táng.</li>
- <li><b>Câu "đâu KHÔNG phải"</b>: gạch chân chữ KHÔNG, loại dần 3 phương án đúng.</li>
- <li><b>Câu nhận định</b>: phương án có từ tuyệt đối ("mọi", "luôn", "duy nhất", "trong mọi trường hợp") thường sai.</li>
-</ol>`,
-
 c1: `
 <h2>Chương 1 · Nhà nước và Pháp luật</h2>
 <h3>1. Nguồn gốc nhà nước</h3>

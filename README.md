@@ -2,7 +2,6 @@
 
 Trang ôn tập môn **Pháp luật Việt Nam đại cương** (SP1007):
 
-- 🎯 **Cách ra đề** – 10 dạng câu hỏi/bẫy hay gặp và chiến thuật làm bài.
 - 📘 **Ghi chú theo chương** – Nhà nước & pháp luật, Dân sự (đòi lại tài sản, thừa kế), Lao động, Hình sự (tổng hợp hình phạt).
 - 📝 **Trắc nghiệm** – 254 câu có đáp án và giải thích, lọc theo chương/chủ đề, xáo câu, làm lại câu sai, lưu tiến độ trên trình duyệt.
 

@@ -21,19 +21,8 @@ function show(v){
 }
 document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>show(b.dataset.view));
 
-/* ---------- analysis + stats ---------- */
-$("#analysis").innerHTML = NOTES.analysis;
-(function stats(){
-  const topics = {};
-  QS.forEach(q=>{ const k = "C"+q.ch+" · "+q.t; topics[k]=(topics[k]||0)+1; });
-  const rows = Object.entries(topics).sort((a,b)=>b[1]-a[1]).slice(0,14);
-  const max = rows[0][1];
-  $("#stats").innerHTML = '<div class="bars">'+rows.map(([k,v])=>
-    `<div class="row"><span>${esc(k)}</span><div class="track"><i style="width:${v/max*100}%"></i></div><b>${v} câu</b></div>`).join("")+'</div>';
-})();
 // wrap tables for horizontal scroll on mobile
 function wrapTables(root){ root.querySelectorAll("table").forEach(t=>{ if(!t.parentElement.classList.contains("table-wrap")){ const w=document.createElement("div"); w.className="table-wrap"; t.replaceWith(w); w.appendChild(t);} }); }
-wrapTables($("#analysis"));
 
 /* ---------- notes ---------- */
 const pills = $("#notePills");
@@ -138,5 +127,5 @@ document.addEventListener("keydown",e=>{
 
 window.PLDC={practice(c){ fCh.value=c; fillTopics(); show("quiz"); build(); }};
 fillTopics(); build();
-show(["analysis","notes","quiz"].includes(location.hash.slice(1))?location.hash.slice(1):"analysis");
+show(location.hash.slice(1)==="quiz"?"quiz":"notes");
 })();
