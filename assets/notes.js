@@ -147,11 +147,20 @@ c2: `
 <tr><td>Hạn chế?</td><td>Chỉ bởi <b>Bộ luật, luật</b> (Đ18)</td><td>Tòa tuyên hạn chế</td></tr></table>
 <table><tr><th>Mức NLHVDS</th><th>Ai</th><th>Giao dịch</th></tr>
 <tr><td>Đầy đủ</td><td>Từ <b>đủ 18</b></td><td>Tự mình</td></tr>
-<tr><td>Chưa đầy đủ</td><td>&lt;6 | 6–&lt;15 | 15–&lt;18</td><td>Đại diện làm | cần đồng ý (trừ nhu cầu hằng ngày) | tự làm trừ BĐS, động sản phải đăng ký</td></tr>
+<tr><td>Chưa đầy đủ – <b>chưa đủ 6</b></td><td>Từ lúc sinh đến chưa đủ 6 tuổi</td><td>Người đại diện xác lập, thực hiện (Đ21 k2). Giao dịch đáp ứng <b>nhu cầu thiết yếu hằng ngày</b> của trẻ thì <b>không bị vô hiệu</b> (Đ125 k2a)</td></tr>
+<tr><td>Chưa đầy đủ – <b>6 đến &lt;15</b></td><td>Từ đủ 6 đến chưa đủ 15</td><td>Phải được người đại diện <b>đồng ý</b>, trừ giao dịch phục vụ <b>nhu cầu sinh hoạt hằng ngày phù hợp lứa tuổi</b></td></tr>
+<tr><td>Chưa đầy đủ – <b>15 đến &lt;18</b></td><td>Từ đủ 15 đến chưa đủ 18</td><td>Tự mình làm, trừ giao dịch về <b>BĐS, động sản phải đăng ký</b> và giao dịch khác luật quy định thì phải được người đại diện đồng ý</td></tr>
 <tr><td><b>Mất</b> (Đ22)</td><td>Tâm thần/bệnh khác → <b>không thể</b> nhận thức</td><td>Người đại diện xác lập</td></tr>
 <tr><td><b>Khó khăn nhận thức</b> (Đ23)</td><td>Thành niên, do thể chất/tinh thần, <b>chưa đến mức mất</b></td><td>Có người giám hộ</td></tr>
 <tr><td><b>Hạn chế</b> (Đ24)</td><td>Nghiện <b>ma túy, chất kích thích</b> → phá tán tài sản</td><td>Cần đồng ý của người đại diện (trừ nhu cầu hằng ngày)</td></tr></table>
 <p class="tip">Cả 3 trường hợp đặc biệt đều cần <b>quyết định của Tòa án</b>. "Người nghiện ma túy là người hạn chế NLHVDS" chưa chắc đúng nếu chưa có Tòa tuyên.</p>
+<div class="card"><h4>Lưu ý về 3 khoảng tuổi</h4><ul>
+<li>Tính bằng chữ <b>"đủ"</b>: 15 tuổi 3 tháng đã thuộc khoảng 15–&lt;18.</li>
+<li>Chưa đủ 6: người đại diện <b>xác lập thay</b>. Từ 6 trở lên: người chưa thành niên tự làm nhưng cần người đại diện <b>đồng ý</b>.</li>
+<li>Khoảng 15–&lt;18 cần đồng ý theo <b>loại tài sản</b> (BĐS, đồ phải đăng ký), không theo giá trị: tự mua laptop 30 triệu được, mua xe máy thì phải được đồng ý.</li>
+<li>Giao dịch thiếu đồng ý chỉ bị <b>Tòa tuyên vô hiệu khi người đại diện yêu cầu</b> (Đ125). Không bị vô hiệu: giao dịch đáp ứng nhu cầu thiết yếu của trẻ chưa đủ 6 tuổi; giao dịch chỉ làm phát sinh quyền hoặc miễn nghĩa vụ cho người chưa thành niên; giao dịch được người đó thừa nhận lại sau khi thành niên.</li>
+<li>Các mốc 15 tuổi khác: <b>di chúc</b> – chưa đủ 15 không được lập; 15–&lt;18 lập bằng văn bản, được cha mẹ/người giám hộ đồng ý. <b>Bồi thường (Đ586)</b> – chưa đủ 15 gây thiệt hại thì cha mẹ bồi thường; 15–&lt;18 tự bồi thường bằng tài sản của mình, thiếu thì cha mẹ bù.</li>
+<li>Đừng lẫn với mốc <b>14 / 16</b> của trách nhiệm hình sự.</li></ul></div>
 <p><b>Thủ tục tuyên bố</b> (Đ22, 23, 24): người có quyền, lợi ích liên quan hoặc cơ quan, tổ chức hữu quan yêu cầu (Đ23: cả <b>chính người đó</b> cũng được yêu cầu) → <b>Tòa án tuyên bố</b>; với Đ22, Đ23 dựa trên kết luận <b>giám định pháp y tâm thần</b>. Đ23: Tòa <b>chỉ định người giám hộ</b> và xác định quyền, nghĩa vụ của người giám hộ.</p>
 
 
