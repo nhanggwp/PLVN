@@ -125,3 +125,30 @@ kbd{font-family:ui-monospace,Menlo,monospace;font-size:12px;background:#fff;bord
   .glass{padding:18px 16px}.qtext{font-size:16px}.bars .row{grid-template-columns:100px 1fr 46px}
   nav{margin-left:0;width:100%}nav button{flex:1;padding:8px 6px;font-size:14px}
 }
+
+/* flowchart + story */
+.svgwrap{overflow-x:auto;margin:10px 0;padding:14px;background:#fff;border:1px solid var(--border);border-radius:16px}
+.fc{display:block;min-width:640px;width:100%;height:auto;font-family:inherit}
+.fc .ln path{fill:none;stroke:#5a8fd6;stroke-width:2;marker-end:url(#ar)}
+.fc .lb text{font-size:12.5px;font-weight:700;fill:#3f7ad0;text-anchor:start}
+.fc .lb text.m{text-anchor:middle}
+.fc rect.q{fill:url(#gq)} .fc rect.n{fill:url(#gn);stroke:#a9c8f2}
+.fc rect.ok{fill:url(#gok);stroke:#7fd3a8} .fc rect.no{fill:url(#gno);stroke:#f1a2b0}
+.fc text{text-anchor:middle;font-size:15px;font-weight:700}
+.fc text.s{font-size:12px;font-weight:500}
+.fc .tq text{fill:#fff} .fc .tq text.s{fill:#e3f1ff}
+.fc .tn text{fill:#0b2a5b} .fc .tn text.s{fill:#5d7392}
+.fc .tok text{fill:#0e7a4e} .fc .tno text{fill:#b4283f}
+.story{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:12px 0}
+.story .who{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:58px;height:58px;padding:0 10px;border-radius:50%;
+  font-weight:800;font-size:20px;color:#fff;background:radial-gradient(circle at 35% 30%,#9fd6ff,#1e6bff 75%);box-shadow:0 6px 14px rgba(30,107,255,.3)}
+.story .who small{font-size:10px;font-weight:600;opacity:.9}
+.story .arr{color:var(--muted);font-size:13px;font-weight:600}
+.path{display:flex;flex-direction:column;gap:6px;margin-top:8px}
+.path span{position:relative;padding:7px 12px 7px 30px;border-radius:10px;background:#f2f8ff;border:1px solid #d7e6fb;font-size:14px}
+.path span::before{content:"↓";position:absolute;left:11px;color:var(--blue2);font-weight:800}
+.path span:first-child::before{content:"●";font-size:10px;top:9px}
+.path span.hit{background:#e5f1ff;border-color:var(--blue2);font-weight:700}
+.path span.res::before{content:"⇒"}
+.path span.res.ok{background:var(--okbg);border-color:#9fdcbf;color:var(--ok);font-weight:800}
+.path span.res.no{background:var(--badbg);border-color:#f3a9b5;color:var(--bad);font-weight:800}

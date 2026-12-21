@@ -89,13 +89,108 @@ c2: `
 <p><b>BĐS</b>: đất đai; nhà, công trình gắn với đất (cầu cống); tài sản gắn với các thứ đó. Còn lại là <b>động sản</b>. Lưu thông: tự do / <b>hạn chế</b> (vàng miếng…) / cấm (ma túy, vũ khí quân dụng).</p>
 <p><b>Quyền đối với tài sản</b> = quyền sở hữu + quyền khác (BĐS liền kề, hưởng dụng, bề mặt). <b>Quyền sở hữu</b> = chiếm hữu + sử dụng + định đoạt.</p>
 
-<h3>5. ⭐ Sơ đồ ĐÒI LẠI TÀI SẢN – làm theo 4 câu hỏi</h3>
-<div class="flow">
-<div class="fstep"><b>Q1. Người đang giữ có căn cứ PL không?</b> (Đ165: chủ sở hữu; người được ủy quyền; nhận qua giao dịch hợp pháp; nhặt được đúng thủ tục) → Có: <span class="no">không đòi</span> (nếu họ đang có quyền khác hợp pháp).</div>
-<div class="fstep"><b>Q2. Ngay tình không?</b> (biết/phải biết mình không có quyền = không ngay tình) → Không ngay tình: <span class="yes">ĐÒI ĐƯỢC</span> (Đ166).</div>
-<div class="fstep"><b>Q3. Tài sản là BĐS / động sản PHẢI ĐĂNG KÝ (ô tô, xe máy)?</b> → Có: <span class="yes">ĐÒI ĐƯỢC</span> (Đ168) – trừ ngoại lệ k2 Đ133 (người thứ 3 ngay tình dựa vào đăng ký, mua qua đấu giá…).</div>
-<div class="fstep"><b>Q4. Động sản không đăng ký (điện thoại, laptop, máy ảnh, nữ trang):</b><br>• Nhận qua HĐ <b>không đền bù</b> (tặng cho) → <span class="yes">ĐÒI ĐƯỢC</span><br>• HĐ <b>có đền bù</b> + tài sản <b>rời ngoài ý chí</b> chủ (trộm, cướp, mất, lừa) → <span class="yes">ĐÒI ĐƯỢC</span><br>• HĐ có đền bù + <b>rời theo ý chí</b> (chủ tự cho mượn, gửi) → <span class="no">KHÔNG ĐÒI</span>, chỉ kiện người mượn bồi thường (Đ167).</div></div>
-<p class="tip">Tiền mặt đã tiêu: không đòi được từ người nhận, chỉ đòi người vay/mượn. Người nhận cầm cố từ người chỉ được <i>mượn</i> → không có căn cứ PL.</p>
+<h3>5. ⭐ ĐÒI LẠI TÀI SẢN – giải từng bước (theo slide)</h3>
+<p>Mọi câu đòi lại tài sản đều xoay quanh 2 khái niệm về <b>chiếm hữu</b> của người đang giữ tài sản:</p>
+<div class="grid2">
+ <div class="card"><h4>🔎 Có căn cứ pháp luật? (Đ165)</h4><p>Có căn cứ khi người giữ là: chủ sở hữu; người được chủ ủy quyền quản lý; người nhận qua <b>giao dịch hợp pháp</b> (với chính chủ hoặc người được quyền); người nhặt được tài sản đúng thủ tục… Ngoài các trường hợp đó → <b>không có căn cứ PL</b> (chiếm hữu bất hợp pháp).</p><p class="tip">Mua/nhận từ người chỉ được <i>mượn, thuê, giữ hộ</i> → không có căn cứ PL.</p></div>
+ <div class="card"><h4>🤝 Ngay tình hay không? (Đ180–181)</h4><p><b>Ngay tình</b>: có căn cứ để tin mình có quyền với tài sản.<br><b>Không ngay tình</b>: <b>biết hoặc phải biết</b> mình không có quyền (mua giá rẻ bất thường, biết là đồ của người khác, sơn lại để chủ không nhận ra…).</p></div>
+</div>
+
+<h4 style="margin-top:22px">🗺️ Sơ đồ quyết định</h4>
+<div class="svgwrap"><svg class="fc" viewBox="0 0 820 700" role="img" aria-label="Sơ đồ quyết định đòi lại tài sản">
+<defs>
+ <linearGradient id="gq" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6cbcff"/><stop offset="1" stop-color="#1e6bff"/></linearGradient>
+ <linearGradient id="gok" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eafff4"/><stop offset="1" stop-color="#c9f2dd"/></linearGradient>
+ <linearGradient id="gno" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff1f3"/><stop offset="1" stop-color="#fbd3da"/></linearGradient>
+ <linearGradient id="gn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e7f1ff"/></linearGradient>
+ <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5a8fd6"/></marker>
+ <filter id="sh" x="-10%" y="-20%" width="120%" height="150%"><feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#1e6bff" flood-opacity=".18"/></filter>
+</defs>
+<g class="ln">
+ <path d="M470 48H638"/><path d="M300 76V118"/>
+ <path d="M470 148H638"/><path d="M300 176V218"/>
+ <path d="M220 276L150 318"/><path d="M380 276L460 318"/>
+ <path d="M150 376V418"/><path d="M460 376V418"/>
+ <path d="M590 448H638"/><path d="M460 476V518"/>
+ <path d="M590 548H638"/><path d="M460 576V618"/>
+</g>
+<g class="lb">
+ <text class="m" x="554" y="40">Có</text><text x="308" y="103">Không</text>
+ <text class="m" x="554" y="140">Không ngay tình</text><text x="308" y="203">Ngay tình</text>
+ <text class="m" x="614" y="440">Không</text><text x="468" y="503">Có</text>
+ <text class="m" x="614" y="540">Có</text><text x="468" y="603">Không (tự cho mượn, gửi, thuê)</text>
+</g>
+<g filter="url(#sh)">
+ <rect class="q" x="130" y="20" width="340" height="56" rx="14"/>
+ <rect class="q" x="130" y="120" width="340" height="56" rx="14"/>
+ <rect class="q" x="130" y="220" width="340" height="56" rx="14"/>
+ <rect class="n" x="20" y="320" width="260" height="56" rx="14"/>
+ <rect class="n" x="330" y="320" width="260" height="56" rx="14"/>
+ <rect class="ok" x="20" y="420" width="260" height="56" rx="14"/>
+ <rect class="q" x="330" y="420" width="260" height="56" rx="14"/>
+ <rect class="q" x="330" y="520" width="260" height="56" rx="14"/>
+ <rect class="no" x="330" y="620" width="260" height="62" rx="14"/>
+ <rect class="no" x="640" y="20" width="170" height="56" rx="14"/>
+ <rect class="ok" x="640" y="120" width="170" height="56" rx="14"/>
+ <rect class="ok" x="640" y="420" width="170" height="56" rx="14"/>
+ <rect class="ok" x="640" y="520" width="170" height="56" rx="14"/>
+</g>
+<g class="tq">
+ <text x="300" y="44">① Người đang giữ có căn cứ PL?</text><text class="s" x="300" y="64">Điều 165</text>
+ <text x="300" y="144">② Người đang giữ có ngay tình?</text><text class="s" x="300" y="164">Điều 180 – 181</text>
+ <text x="300" y="244">③ Tài sản thuộc loại nào?</text><text class="s" x="300" y="264">Động sản hay bất động sản, có phải đăng ký?</text>
+ <text x="460" y="444">④ Hợp đồng có đền bù?</text><text class="s" x="460" y="464">mua, đổi, cầm cố = có đền bù</text>
+ <text x="460" y="544">⑤ TS rời chủ NGOÀI ý chí?</text><text class="s" x="460" y="564">trộm, cướp, đánh rơi, bị lừa…</text>
+</g>
+<g class="tn">
+ <text x="150" y="344">BĐS / ĐS phải đăng ký</text><text class="s" x="150" y="364">nhà, đất, ô tô, xe máy</text>
+ <text x="460" y="344">ĐS không phải đăng ký</text><text class="s" x="460" y="364">điện thoại, laptop, máy ảnh, xe đạp</text>
+</g>
+<g class="tok">
+ <text x="150" y="444">✔ ĐÒI ĐƯỢC – Đ168</text><text class="s" x="150" y="464">trừ ngoại lệ khoản 2 Đ133</text>
+ <text x="725" y="144">✔ ĐÒI ĐƯỢC</text><text class="s" x="725" y="164">Điều 166</text>
+ <text x="725" y="444">✔ ĐÒI ĐƯỢC</text><text class="s" x="725" y="464">Đ167 (tặng, cho)</text>
+ <text x="725" y="544">✔ ĐÒI ĐƯỢC</text><text class="s" x="725" y="564">Điều 167</text>
+</g>
+<g class="tno">
+ <text x="725" y="44">✘ KHÔNG ĐÒI</text><text class="s" x="725" y="64">họ đang có quyền hợp pháp</text>
+ <text x="460" y="644">✘ KHÔNG ĐÒI người đang giữ</text><text class="s" x="460" y="666">kiện người vi phạm bồi thường (Đ170)</text>
+</g>
+</svg></div>
+<p class="tip">Vẽ lại theo sơ đồ trong slide bài giảng (TS. Nguyễn Hồ Bích Hằng). Câu ② và ③ có thể xét theo thứ tự nào cũng được, kết quả không đổi.</p>
+
+<h4 style="margin-top:22px">🪜 Cách làm 1 câu tình huống</h4>
+<ol class="steps">
+ <li><b>Ai là chủ, ai đang giữ?</b> Vẽ đường đi của tài sản: Chủ → (cho mượn / bị trộm) → Người 1 → (bán / tặng / cầm cố) → Người 2. Người bị đòi là người <b>đang giữ cuối cùng</b>.</li>
+ <li><b>Hỏi ①:</b> người đang giữ nhận tài sản từ <b>chủ</b> hoặc người có quyền định đoạt không? Không → không có căn cứ PL.</li>
+ <li><b>Hỏi ②:</b> họ có biết/phải biết tài sản không phải của người đưa cho mình không? Biết → <span class="yes">đòi được</span> ngay.</li>
+ <li><b>Hỏi ③:</b> BĐS hoặc xe có giấy đăng ký → <span class="yes">đòi được</span>. Đồ không cần đăng ký → hỏi tiếp.</li>
+ <li><b>Hỏi ④ và ⑤:</b> tặng cho → <span class="yes">đòi được</span>; mua mà đồ bị <b>trộm/mất/lừa</b> → <span class="yes">đòi được</span>; mua mà chủ <b>tự giao</b> cho người khác (cho mượn, gửi, thuê) → <span class="no">không đòi</span>, chỉ đòi người kia bồi thường.</li>
+</ol>
+
+<h4 style="margin-top:22px">📚 Tình huống 1 (slide): chiếc xe đạp</h4>
+<p>Bà B gửi xe đạp ở bãi của ông A. A lấy cắp xe, bán cho bà C giá 1 triệu, rồi nói dối B là xe bị trộm. Ba tháng sau B thấy C đi xe của mình và đòi lại.</p>
+<div class="story"><span class="who">B<small>chủ</small></span><span class="arr">gửi xe →</span><span class="who">A<small>bãi xe</small></span><span class="arr">lấy cắp, bán 1tr →</span><span class="who">C<small>đang giữ</small></span></div>
+<div class="grid2">
+ <div class="card"><h4>a) C biết xe không phải của A, ham rẻ, còn sơn lại cho chủ khỏi nhận ra</h4>
+  <div class="path"><span>Động sản</span><span>① Không có căn cứ PL (không mua từ chủ)</span><span class="hit">② Không ngay tình (biết của người khác)</span><span class="res ok">✔ Đòi được – Đ166</span></div></div>
+ <div class="card"><h4>b) C không biết, vì A nói xe được người thân cho nên bán</h4>
+  <div class="path"><span>Động sản không phải đăng ký</span><span>① Không có căn cứ PL</span><span>② Ngay tình</span><span>④ Có đền bù (trả 1tr)</span><span class="hit">⑤ Rời ngoài ý chí (bị lấy cắp)</span><span class="res ok">✔ Đòi được – Đ167</span></div></div>
+</div>
+<p class="tip">Tiền sơn xe 200 nghìn: người chiếm hữu ngay tình có thể yêu cầu chủ thanh toán chi phí làm tăng giá trị tài sản (Đ583); còn hoa lợi, lợi tức phải hoàn trả theo Đ581 (không ngay tình: từ lúc chiếm hữu; ngay tình: từ lúc biết mình không có quyền).</p>
+
+<h4 style="margin-top:22px">📚 Tình huống 2 (slide): chiếc máy ảnh</h4>
+<p>B mượn máy ảnh của A đi du lịch, về đem tặng bạn gái C và nói là tự mua.</p>
+<div class="story"><span class="who">A<small>chủ</small></span><span class="arr">cho mượn →</span><span class="who">B</span><span class="arr">tặng →</span><span class="who">C</span><span class="arr">tặng / bán →</span><span class="who">X / Q</span></div>
+<div class="grid2">
+ <div class="card"><h4>a) A đòi C được không?</h4>
+  <div class="path"><span>Động sản không phải đăng ký</span><span>① Không có căn cứ PL</span><span>② C ngay tình</span><span class="hit">④ Không đền bù (được tặng)</span><span class="res ok">✔ Đòi được từ C – Đ167</span></div></div>
+ <div class="card"><h4>b) C tặng tiếp cho em trai X</h4>
+  <div class="path"><span>Động sản không phải đăng ký</span><span>① Không có căn cứ PL</span><span>② X ngay tình</span><span class="hit">④ Không đền bù</span><span class="res ok">✔ X phải trả – Đ167</span></div></div>
+ <div class="card"><h4>c) C bán cho Q</h4>
+  <div class="path"><span>Động sản không phải đăng ký</span><span>① Không có căn cứ PL</span><span>② Q ngay tình</span><span>④ Có đền bù (mua)</span><span class="hit">⑤ Rời THEO ý chí (A tự cho B mượn)</span><span class="res no">✘ Không đòi được Q – A kiện B bồi thường</span></div></div>
+</div>
+<p class="tip">Ghi nhớ nhanh: <b>tặng thì luôn đòi được</b>; <b>mua</b> thì chỉ đòi được khi đồ bị <b>trộm, mất, lừa</b>; nhà, đất, xe có giấy tờ thì <b>gần như luôn đòi được</b>. Tiền mặt đã tiêu thì không đòi người nhận, chỉ đòi người vay/mượn.</p>
 
 <h3>6. ⭐ THỪA KẾ – thuật toán 5 bước</h3>
 <div class="flow">
