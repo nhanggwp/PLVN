@@ -468,15 +468,127 @@ c2: `
 <p><b>Loại trách nhiệm</b>: <b>riêng rẽ</b> hoặc <b>liên đới</b> (nhiều người cùng gây thiệt hại → chia theo mức độ lỗi, không xác định được thì chia ngang nhau).</p>
 <p><b>Thiệt hại được bồi thường</b>: do tài sản bị xâm phạm; sức khỏe bị xâm phạm; tính mạng bị xâm phạm; danh dự, nhân phẩm, uy tín bị xâm phạm; thi thể bị xâm phạm; mồ mả bị xâm phạm.</p>
 
-<h3>9. ⭐ THỪA KẾ – thuật toán 5 bước</h3>
+<h3>9. ⭐ THỪA KẾ (slide 3.6)</h3>
+<p class="tip">Thừa kế chiếm <b>42/79 câu</b> chương 2 trong ngân hàng đề – phần quan trọng nhất của chương. Bố cục theo slide: <b>A</b>. Phần chung → <b>B</b>. Thừa kế theo pháp luật → <b>C</b>. Thừa kế theo di chúc → <b>D</b>. Cách chia (thuật toán).</p>
+
+<h4>A1. Quyền thừa kế (Đ609) – người để lại di sản</h4>
+<ul><li>Cá nhân có quyền <b>lập di chúc</b> định đoạt tài sản; <b>để lại</b> tài sản cho người thừa kế theo pháp luật; <b>hưởng</b> di sản theo di chúc hoặc theo pháp luật.</li>
+<li><b>Người thừa kế không là cá nhân</b> (cơ quan, tổ chức, pháp nhân) <b>chỉ được hưởng theo di chúc</b>.</li>
+<li><b>Người để lại di sản chỉ có thể là CÁ NHÂN</b> (pháp nhân không "chết", chỉ chấm dứt). Có thể là người thành niên <b>hoặc chưa thành niên có tài sản riêng</b>.</li></ul>
+
+<h4>A2. Thời điểm, địa điểm mở thừa kế</h4>
+<ul><li><b>Thời điểm mở thừa kế</b> = thời điểm người có tài sản <b>chết</b> hoặc bị Tòa <b>tuyên bố là đã chết</b> (ngày chết do Tòa xác định). Mọi thứ tính tại mốc này: di sản, ai còn sống, ai là con chưa thành niên, thời hiệu…</li>
+<li><b>Địa điểm</b> = nơi cư trú cuối cùng của người để lại di sản; không xác định được thì nơi có toàn bộ hoặc phần lớn di sản.</li>
+<li><b>Đ614</b>: kể từ thời điểm mở thừa kế, người thừa kế có các quyền, nghĩa vụ tài sản do người chết để lại.</li></ul>
+<table><tr><th>Tuyên bố chết (Đ71) khi</th><th>Mốc thời gian</th></tr>
+<tr><td>Đã bị tuyên bố mất tích</td><td><b>3 năm</b> từ ngày quyết định tuyên bố mất tích có hiệu lực</td></tr>
+<tr><td>Biệt tích trong chiến tranh</td><td><b>5 năm</b> từ ngày chiến tranh kết thúc</td></tr>
+<tr><td>Tai nạn, thảm họa, thiên tai</td><td><b>2 năm</b> từ ngày sự kiện chấm dứt</td></tr>
+<tr><td>Biệt tích</td><td><b>5 năm liền</b> trở lên</td></tr></table>
+<p class="tip">Mọi trường hợp: "không có tin tức xác thực là còn sống"; người có quyền, lợi ích liên quan yêu cầu Tòa. Đừng nhầm với <b>mất tích</b>: biệt tích <b>2 năm</b> liền.</p>
+
+<h4>A3. Di sản – tài sản có ở thời điểm mở thừa kế</h4>
+<p>Di sản = <b>tài sản riêng</b> của người chết + <b>phần</b> của người chết trong <b>tài sản chung</b> với người khác (vợ/chồng, đồng sở hữu), xác định <b>tại thời điểm mở thừa kế</b>.</p>
+<div class="card"><h4>Tài sản vợ chồng (Luật HNGĐ 2014) – để tách di sản</h4>
+<p>Vợ chồng chọn <b>chế độ luật định</b> hoặc <b>chế độ thỏa thuận</b>. Thỏa thuận (Đ47) phải lập <b>trước khi kết hôn</b>, bằng <b>văn bản có công chứng/chứng thực</b>, có hiệu lực từ ngày đăng ký kết hôn.</p>
+<table><tr><th>Tài sản CHUNG (Đ33) – sở hữu chung hợp nhất</th><th>Tài sản RIÊNG (Đ43)</th></tr>
+<tr><td>Do vợ, chồng tạo ra; thu nhập lao động, kinh doanh <b>trong thời kỳ hôn nhân</b><br><b>Hoa lợi, lợi tức từ tài sản riêng</b> phát sinh trong thời kỳ hôn nhân<br>Thu nhập hợp pháp khác: <b>tiền thưởng, trúng xổ số</b>, trợ cấp (NĐ126/2014 Đ9)<br>Được thừa kế <b>chung</b>, tặng cho <b>chung</b>; tài sản thỏa thuận là chung<br><b>Quyền sử dụng đất có được sau kết hôn</b> (trừ thừa kế riêng, tặng riêng, mua bằng tài sản riêng)</td>
+<td>Có <b>trước khi kết hôn</b><br>Được <b>thừa kế riêng, tặng cho riêng</b> trong thời kỳ hôn nhân<br>Được <b>chia riêng</b> (Đ38–40)<br>Tài sản phục vụ nhu cầu thiết yếu của mỗi người<br>Tài sản <b>hình thành từ tài sản riêng</b> (bán xe riêng mua xe khác → vẫn riêng)</td></tr></table>
+<ul><li><b>Đ46</b>: nhập tài sản riêng vào tài sản chung theo <b>thỏa thuận</b>.</li>
+<li><b>Đ38</b>: trong thời kỳ hôn nhân được thỏa thuận chia một phần hoặc toàn bộ tài sản chung (văn bản, công chứng); không thỏa thuận được thì yêu cầu Tòa.</li>
+<li><b>Đ40</b>: sau khi chia, phần được chia + hoa lợi, lợi tức từ tài sản riêng của mỗi bên là <b>tài sản riêng</b>; phần không chia vẫn là chung; không ảnh hưởng quyền, nghĩa vụ đã xác lập với người thứ ba.</li></ul></div>
+<div class="card"><h4>Cách xác định di sản (slide "Cách chia thừa kế")</h4>
+<ul><li>Tài sản chung vợ chồng → <b>chia đôi</b>, nửa của người chết là di sản.</li>
+<li>Tài sản chung với <b>người tình</b> → của người chết chỉ còn <b>1/4</b>: ông A có vợ B (tài sản chung X), sống với chị C (tài sản chung Y). Chị C lấy Y/2; nửa Y/2 của A tạo ra trong thời kỳ hôn nhân với B nên nhập vào khối chung với B → <span class="formula">Di sản của A = (X + Y/2) / 2</span><br>VD: X = 10 tỷ, Y = 4 tỷ → C lấy 2 tỷ; (10 + 2) / 2 = <b>6 tỷ</b>.</li>
+<li><b>Tiền phúng điếu</b>: phát sinh sau khi chết, cho gia đình → <b>không phải di sản</b>. <b>Trúng xổ số</b> trong thời kỳ hôn nhân → tài sản <b>chung</b>. Tài sản được hưởng thừa kế → tài sản <b>riêng</b> của vợ/chồng.</li>
+<li>Trừ <b>nghĩa vụ</b> của người chết: chi phí mai táng hợp lý, nợ… <b>trừ thẳng vào di sản</b> rồi mới chia.</li></ul></div>
+<p><b>Di sản có gồm nghĩa vụ không?</b> Slide nêu 3 quan điểm: QĐ1 = tài sản + mọi nghĩa vụ; <b>QĐ2 = tài sản + nghĩa vụ trong phạm vi di sản</b>; QĐ3 = chỉ tài sản. BLDS theo <b>QĐ2</b> (Đ615): người thừa kế trả nợ của người chết <b>trong phạm vi di sản</b> nhận được – di sản 1 tỷ, nợ 3 tỷ thì chỉ trả tối đa 1 tỷ, không phải bù bằng tiền túi.</p>
+
+<h4>A4. Người thừa kế (Đ613)</h4>
+<ul><li><b>Cá nhân</b>: phải <b>còn sống vào thời điểm mở thừa kế</b>, hoặc <b>sinh ra và còn sống sau thời điểm đó nhưng đã thành thai trước khi người để lại di sản chết</b>.</li>
+<li><b>Không là cá nhân</b>: chỉ nhận <b>theo di chúc</b>, phải <b>tồn tại</b> vào thời điểm mở thừa kế.</li></ul>
+<div class="card"><h4>Đáp án các câu hỏi "Lưu ý cá nhân" trong slide</h4>
+<ul><li><b>Thai nhi có là người thừa kế?</b> Có, nếu đã thành thai trước khi người để lại di sản chết <b>và sinh ra còn sống</b>.</li>
+<li><b>Sinh ra còn sống bao lâu?</b> Luật không đòi thời gian tối thiểu – chỉ cần sinh ra <b>còn sống</b>. Slide: chết trước khi sinh hoặc <b>chết ngay khi vừa sinh</b> → phần di chúc dành cho thai nhi chia theo pháp luật cho người thừa kế của người lập di chúc. Sinh ra sống một thời gian rồi mới chết → vẫn hưởng; phần đó thành di sản của đứa trẻ, chia cho người thừa kế của đứa trẻ.</li>
+<li><b>Sinh ra sau khi người để lại di sản chết bao nhiêu ngày?</b> Thường dùng mốc <b>300 ngày</b> (Luật HNGĐ Đ88: con sinh ra trong 300 ngày kể từ khi chấm dứt hôn nhân là con chung).</li></ul></div>
+
+<h4>A5. Từ chối, không được hưởng, Nhà nước hưởng, thời hiệu</h4>
+<table><tr><th>Chế định</th><th>Nội dung</th></tr>
+<tr><td><b>Từ chối nhận di sản (Đ620)</b></td><td>Được quyền từ chối, <b>trừ</b> khi nhằm <b>trốn tránh nghĩa vụ tài sản</b> của mình. Phải <b>bằng văn bản</b>, <b>trước thời điểm phân chia di sản</b>.</td></tr>
+<tr><td><b>Không được quyền hưởng (Đ621)</b></td><td>a) Bị <b>kết án</b> về hành vi cố ý xâm phạm tính mạng, sức khỏe, ngược đãi nghiêm trọng, hành hạ, xâm phạm nghiêm trọng danh dự, nhân phẩm người để lại di sản;<br>b) <b>Vi phạm nghiêm trọng nghĩa vụ nuôi dưỡng</b> người để lại di sản;<br>c) Bị kết án về hành vi cố ý xâm phạm tính mạng <b>người thừa kế khác</b> để hưởng phần của họ;<br>d) <b>Lừa dối, cưỡng ép, ngăn cản</b> lập di chúc; <b>giả mạo, sửa, hủy, che giấu</b> di chúc để hưởng trái ý chí người để lại di sản.<br><b>k2</b>: vẫn được hưởng nếu người để lại di sản <b>đã biết</b> hành vi đó mà <b>vẫn cho hưởng theo di chúc</b>.</td></tr>
+<tr><td><b>Nhà nước hưởng (Đ622)</b></td><td>Không có người thừa kế (theo di chúc, theo pháp luật), hoặc có nhưng không được hưởng / từ chối → tài sản còn lại sau khi thực hiện nghĩa vụ thuộc <b>Nhà nước</b>.</td></tr>
+<tr><td><b>Thời hiệu (Đ623)</b></td><td>Yêu cầu <b>chia di sản</b>: <b>30 năm</b> BĐS, <b>10 năm</b> động sản, từ thời điểm mở thừa kế. Hết hạn → di sản thuộc <b>người thừa kế đang quản lý</b>; không có → thuộc người đang chiếm hữu theo <b>Đ236</b>; không có nữa → <b>Nhà nước</b>.<br>Yêu cầu <b>xác nhận / bác bỏ quyền thừa kế</b>: <b>10 năm</b>.<br>Yêu cầu người thừa kế <b>thực hiện nghĩa vụ tài sản</b> của người chết: <b>3 năm</b>.</td></tr></table>
+
+<h4>B1. Khi nào chia theo pháp luật (Đ650)</h4>
+<ul><li><b>Không có di chúc</b> (không lập, bị hủy, thất lạc, hư hại).</li>
+<li><b>Di chúc không hợp pháp</b>.</li>
+<li>Người thừa kế theo di chúc <b>chết trước hoặc cùng thời điểm</b> với người lập di chúc (Đ643); cơ quan, tổ chức được hưởng <b>không còn tồn tại</b>.</li>
+<li>Người được chỉ định trong di chúc <b>không có quyền hưởng</b> (Đ621) hoặc <b>từ chối</b> (Đ620).</li></ul>
+<p>Cũng chia theo pháp luật đối với <b>từng phần</b> di sản: phần <b>không được định đoạt</b> trong di chúc; phần liên quan đến phần di chúc <b>không có hiệu lực</b>; phần của người được hưởng theo di chúc nhưng không có quyền hưởng, từ chối, chết trước/cùng lúc, hoặc tổ chức không còn tồn tại.</p>
+<p class="tip">⭐ <b>Nguyên tắc quan trọng (Đ643)</b>: người có tên trong di chúc mà <b>chết trước hoặc cùng thời điểm</b> với người lập → phần đó <b>chia theo pháp luật cho người thừa kế của người lập di chúc</b>. Con của người đó <b>không</b> thế vị nhận phần theo di chúc.</p>
+
+<h4>B2. Hàng thừa kế (Đ651) – còn người hàng trước thì hàng sau không hưởng; cùng hàng chia đều</h4>
+<table><tr><th>Hàng</th><th>Gồm</th></tr>
+<tr><td><b>1</b></td><td><b>Vợ, chồng; cha đẻ, mẹ đẻ, cha nuôi, mẹ nuôi; con đẻ, con nuôi</b> của người chết. (+ <b>con riêng – bố dượng, mẹ kế</b> nếu có quan hệ chăm sóc, nuôi dưỡng nhau như cha con, mẹ con – Đ654)</td></tr>
+<tr><td><b>2</b></td><td><b>Ông bà nội, ngoại; anh chị em ruột</b>; <b>cháu ruột</b> gọi người chết là ông bà nội, ngoại</td></tr>
+<tr><td><b>3</b></td><td><b>Cụ nội, cụ ngoại</b>; <b>bác, chú, cậu, cô, dì ruột</b>; <b>cháu ruột</b> gọi người chết là bác, chú, cậu, cô, dì ruột; <b>chắt ruột</b> gọi người chết là cụ nội, ngoại</td></tr></table>
+<div class="card"><h4>Vợ, chồng hợp pháp – đáp án câu hỏi trong slide</h4>
+<ul><li>Hợp pháp = có <b>đăng ký kết hôn</b>. <b>Hôn nhân thực tế (NQ 35/2000/QH10)</b>: chung sống như vợ chồng <b>trước 3/1/1987</b> chưa đăng ký → <b>vẫn là vợ chồng hợp pháp</b>; từ 3/1/1987 đến 1/1/2001 → phải đăng ký <b>trước 1/1/2003</b>, không thì không được công nhận; <b>từ 1/1/2001</b> chung sống không đăng ký → <b>không phải vợ chồng</b>.</li>
+<li><b>Nhiều vợ (NQ 02/HĐTP 1990)</b>: người bình thường lấy nhiều vợ ở miền Bắc trước 13/1/1960, miền Nam trước 25/3/1977; cán bộ, bộ đội có vợ/chồng ở miền Nam, tập kết ra Bắc lấy thêm (việc kết hôn sau không bị hủy bằng bản án) → <b>các vợ đều là hàng 1</b>.</li>
+<li>Theo <b>Đ655</b>, người còn sống <b>vẫn được thừa kế</b> khi: vợ chồng <b>đã chia tài sản chung</b> nhưng không ly hôn; <b>đang xin ly hôn</b> (chưa được Tòa cho ly hôn hoặc bản án chưa có hiệu lực) thì một bên chết; <b>ly thân</b>; <b>vợ góa, chồng góa đã lấy người khác</b> (là vợ/chồng tại thời điểm người kia chết).</li>
+<li><b>Con dâu, con rể</b> không phải người thừa kế theo pháp luật của cha mẹ chồng/vợ.</li></ul></div>
+<div class="card"><h4>Con, anh chị em ruột – đáp án câu hỏi trong slide</h4>
+<ul><li><b>Con đẻ</b>: con trong giá thú, <b>con ngoài giá thú</b> (được xác định cha, mẹ) đều như nhau.</li>
+<li><b>Con nuôi hợp pháp</b>: phải <b>đăng ký nuôi con nuôi</b> theo Luật Nuôi con nuôi 2010 (người được nhận nuôi thường dưới 16 tuổi; người nhận nuôi hơn con nuôi từ 20 tuổi…). Con nuôi và cha mẹ nuôi được thừa kế của nhau (Đ653). Con nuôi thực tế trước 1/1/2011 phải được đăng ký theo quy định chuyển tiếp mới được công nhận.</li>
+<li><b>Con nuôi có đương nhiên là cháu nội/ngoại nuôi không?</b> Không đương nhiên: quan hệ thừa kế phát sinh giữa con nuôi với <b>cha mẹ nuôi</b>; nhưng Đ653 cho con nuôi được hưởng <b>thế vị</b> (Đ652).</li>
+<li><b>Anh chị em ruột</b>: cùng cha cùng mẹ; <b>cùng cha khác mẹ</b>; <b>cùng mẹ khác cha</b>. Con riêng với các con khác của <b>cùng</b> cha (hoặc cùng mẹ) → là anh chị em ruột. Con riêng của vợ với con riêng của chồng (không chung ai) → <b>không</b>. Con nuôi với con đẻ của cùng người → <b>không</b> phải anh chị em ruột (không cùng huyết thống).</li></ul></div>
+
+<h4>B3. Thừa kế thế vị (Đ652)</h4>
+<ul><li><b>Con chết trước hoặc cùng lúc</b> với cha/mẹ → <b>cháu</b> hưởng phần mà cha/mẹ cháu lẽ ra được hưởng nếu còn sống.</li>
+<li><b>Cháu cũng chết trước hoặc cùng lúc</b> → <b>chắt</b> hưởng phần mà cha/mẹ chắt lẽ ra được hưởng.</li>
+<li>⭐ <b>Chỉ áp dụng với thừa kế theo pháp luật</b>, không áp dụng với di chúc.</li>
+<li>Khác <b>thừa kế chuyển tiếp</b>: con chết <b>sau</b> cha/mẹ (chưa kịp chia) → phần con được hưởng thành di sản của con → chia cho vợ, con, cha mẹ… của người con đó.</li></ul>
+
+<h4>C1. Di chúc – khái niệm, điều kiện có hiệu lực</h4>
+<p><b>Di chúc</b> = sự thể hiện ý chí <b>đơn phương</b> của cá nhân lúc còn sống về việc định đoạt tài sản của mình sau khi chết, một cách tự nguyện, theo một hình thức; <b>chỉ có hiệu lực sau khi người lập chết</b>.</p>
+<ol class="steps"><li><b>Người lập là cá nhân, có NLHVDS</b>: từ đủ <b>18</b> → toàn quyền (Đ625 k1); đủ <b>15 – dưới 18</b> → lập <b>bằng văn bản</b> và được <b>cha, mẹ hoặc người giám hộ đồng ý</b> (Đ625 k2, Đ630 k2); <b>chưa đủ 15</b> → <b>không được lập</b>; <b>mất NLHVDS</b> → không được lập. Người bị <b>hạn chế NLHVDS</b>, <b>khó khăn trong nhận thức</b> → có thể lập nếu <b>lúc lập minh mẫn, sáng suốt</b>.</li>
+<li><b>Tự nguyện, minh mẫn, sáng suốt</b> khi lập; không bị lừa dối, đe dọa, cưỡng ép.</li>
+<li><b>Nội dung</b> không vi phạm điều cấm, không trái đạo đức xã hội.</li>
+<li><b>Hình thức</b> đúng luật (bảng dưới).</li></ol>
+<table><tr><th>Hình thức</th><th>Yêu cầu</th></tr>
+<tr><td>Văn bản <b>không có người làm chứng</b> (Đ633)</td><td>Người lập <b>tự tay viết</b> và <b>tự ký</b> (hoặc điểm chỉ). Người lập phải bình thường, không khiếm khuyết (câm, điếc, mù, khuyết tay chân, mù chữ). Slide thảo luận: viết bằng chân, miệng đã thuần thục, chữ ổn định thì có thể chấp nhận nếu chứng minh được là chữ của người lập.</td></tr>
+<tr><td>Văn bản <b>có người làm chứng</b> (Đ634)</td><td>Không tự viết được thì tự đánh máy hoặc nhờ người viết/đánh máy hộ, có <b>2 người làm chứng</b>; người lập ký/điểm chỉ <b>trước mặt</b> người làm chứng; người làm chứng xác nhận và ký.</td></tr>
+<tr><td>Văn bản <b>có công chứng, chứng thực</b> (Đ635, 636)</td><td>Tại tổ chức hành nghề công chứng hoặc <b>UBND cấp xã</b>: người lập tuyên bố nội dung, công chứng viên/người chứng thực ghi lại; người lập ký/điểm chỉ; công chứng viên ký. Không đọc, nghe, ký được thì nhờ người làm chứng. <b>Người khiếm khuyết thể chất, mù chữ phải dùng hình thức này</b> (có người làm chứng).</td></tr>
+<tr><td><b>Di chúc miệng</b> (Đ629, Đ630 k5)</td><td>Chỉ khi <b>tính mạng bị cái chết đe dọa</b> và <b>không thể lập văn bản</b>. <b>2 người làm chứng</b> ghi chép lại, cùng ký/điểm chỉ; trong <b>5 ngày làm việc</b> phải được công chứng/chứng thực xác nhận chữ ký người làm chứng. Sau <b>3 tháng</b> người lập còn sống, minh mẫn → di chúc miệng <b>mặc nhiên bị hủy</b>.</td></tr></table>
+<p><b>Người không được làm chứng (Đ632)</b>: <b>người thừa kế</b> theo di chúc hoặc theo pháp luật của người lập; người có <b>quyền, nghĩa vụ tài sản liên quan</b> tới nội dung di chúc; <b>người chưa thành niên</b>, người <b>mất NLHVDS</b>, người <b>khó khăn trong nhận thức</b>.</p>
+
+<h4>C2. Quyền người lập, hiệu lực, người thừa kế bắt buộc</h4>
+<ul><li><b>Quyền người lập (Đ626)</b>: chỉ định người thừa kế; <b>truất quyền hưởng di sản</b>; phân định phần; dành phần để <b>di tặng, thờ cúng</b>; giao nghĩa vụ; chỉ định người giữ di chúc, quản lý và phân chia di sản.</li>
+<li><b>Truất quyền</b>: không cho người thừa kế theo pháp luật hưởng; <b>không cần nêu lý do</b>. Người bị truất <b>không được hưởng</b>, <b>trừ</b> khi thuộc diện thừa kế không phụ thuộc nội dung di chúc. ⭐ Người bị truất <b>vẫn được tính là một nhân suất</b> khi tính 2/3 suất.</li>
+<li><b>Hiệu lực (Đ643)</b>: có hiệu lực <b>từ thời điểm mở thừa kế</b>; phần không hợp pháp thì không có hiệu lực (phần còn lại vẫn có hiệu lực).</li>
+<li><b>Di sản thờ cúng (Đ645)</b>: không chia thừa kế, không dùng trả nợ – <b>trừ</b> khi toàn bộ di sản không đủ trả nghĩa vụ thì không được dành. <b>Di tặng (Đ646)</b>: người được di tặng không phải thực hiện nghĩa vụ với phần được di tặng (trừ khi toàn bộ di sản không đủ trả nghĩa vụ).</li></ul>
+<div class="card"><h4>⭐ Người thừa kế không phụ thuộc nội dung di chúc (Đ644) – thừa kế bắt buộc</h4>
+<p><b>Gồm</b>: <b>cha, mẹ, vợ, chồng</b>; <b>con chưa thành niên</b>; <b>con thành niên không có khả năng lao động</b> của người lập di chúc. Tư cách xét <b>tại thời điểm mở thừa kế</b> (con 17 tuổi lúc cha chết thì được, dù lúc chia đã 19).</p>
+<p><b>Điều kiện</b>: không từ chối (Đ620); không bị mất quyền hưởng (Đ621); còn sống vào thời điểm mở thừa kế.</p>
+<p><b>Được hưởng khi</b>: <b>không có tên</b> trong di chúc / bị ghi "<b>không cho hưởng</b>" (truất quyền) / <b>có tên nhưng được ít hơn 2/3</b> suất theo pháp luật.</p>
+<p><span class="formula">Phần bắt buộc = 2/3 × (Tổng di sản ÷ số nhân suất thừa kế theo pháp luật)</span></p>
+<p><b>Nhân suất KHÔNG gồm</b>: người thuộc Đ621; người từ chối (Đ620); người chết trước/cùng lúc mà <b>không có người thế vị</b>. Người <b>bị truất quyền vẫn tính</b>. <b>Ai trích bù</b>: người được hưởng theo di chúc (theo tỷ lệ phần họ nhận).</p></div>
+<div class="card"><h4>Bài tập 1.1 trong slide</h4>
+<p>Vợ chồng bà Thủy – ông Tài có tài sản chung 18 tỷ; ông Tài có con riêng Nhân (16 tuổi). Bà Thủy lập di chúc cho chị gái Loan hưởng toàn bộ, ghi rõ không cho ông Tài hưởng. Loan được bao nhiêu?</p>
+<ol class="steps"><li>Di sản của bà Thủy = 18 / 2 = <b>9 tỷ</b>.</li>
+<li>Giả sử chia theo pháp luật: hàng 1 của bà Thủy chỉ có <b>ông Tài</b> (Nhân là con riêng của chồng, đề không cho thấy quan hệ nuôi dưỡng như mẹ con → không tính) → 1 nhân suất = 9 tỷ.</li>
+<li>Ông Tài là chồng, bị truất quyền → thuộc Đ644: 2/3 × 9 / 1 = <b>6 tỷ</b>.</li>
+<li>Loan (người hưởng theo di chúc) trích 6 tỷ cho ông Tài → <b>Loan = 9 − 6 = 3 tỷ</b> (đáp án B).</li></ol>
+<p>Biến thể slide: a) di chúc cho ông Tài <b>1 triệu</b>; b) cho ông Tài <b>5,9 tỷ</b> → cả hai đều ít hơn 6 tỷ nên ông Tài được bù lên đủ <b>6 tỷ</b>, Loan vẫn còn <b>3 tỷ</b>.</p></div>
+
+<h4>D. ⭐ Cách chia – thuật toán (slide "Cách chia thừa kế")</h4>
 <div class="flow">
-<div class="fstep"><b>B1. Xác định di sản</b> = tài sản riêng + ½ tài sản chung vợ chồng (+ phần TS chung với người sống chung).<br>• Hoa lợi, lợi tức từ tài sản riêng <b>trong thời kỳ hôn nhân</b> = TS chung. Trước kết hôn/sau ly hôn = riêng.<br>• Tài sản riêng đổi hình thái (tiền → xe → bán) vẫn riêng.<br>• Thừa kế riêng được hưởng = riêng.<br>• <b>Chi phí mai táng trừ thẳng vào di sản</b> (không chia đôi).</div>
-<div class="fstep"><b>B2. Kiểm tra di chúc có hiệu lực?</b><br>• Người lập mất NLHVDS / chưa đủ 15 tuổi → vô hiệu. 15–&lt;18: văn bản + cha mẹ đồng ý.<br>• Di chúc miệng: người lập còn sống, minh mẫn <b>sau 3 tháng</b> → mặc nhiên hủy.<br>• Người hưởng chết <b>trước/cùng lúc</b> người lập → phần đó vô hiệu → chia theo PL (KHÔNG thế vị theo di chúc).<br>• Người hủy/giả mạo di chúc → mất quyền hưởng (Đ621), di chúc vẫn hiệu lực.</div>
-<div class="fstep"><b>B3. Phần không định đoạt / phần vô hiệu → chia theo pháp luật</b><br>• Hàng 1: <b>vợ/chồng, cha mẹ (đẻ, nuôi), con (đẻ, nuôi, ngoài giá thú)</b>.<br>• Hàng 2: ông bà, anh chị em ruột, cháu ruột. Hàng 3: cụ, bác chú cô dì cậu, chắt.<br>• Còn người hàng trước thì hàng sau không hưởng.<br>• Đang ly thân, đang chờ ly hôn = vẫn là vợ/chồng. Sống chung không đăng ký = không phải vợ/chồng. Con dâu/rể không thừa kế.<br>• Bị loại (Đ621): bị kết án xâm phạm tính mạng người để lại DS; <b>vi phạm nghiêm trọng nghĩa vụ nuôi dưỡng</b> (bỏ rơi con); hủy/giả mạo di chúc…</div>
-<div class="fstep"><b>B4. Thế vị & chuyển tiếp</b><br>• Con chết <b>trước hoặc cùng lúc</b> cha/mẹ → cháu <b>thế vị</b> nhận phần của con (chỉ theo PL).<br>• Con chết <b>sau</b> → phần con nhận trở thành di sản của con → chia cho vợ, con, cha mẹ… của người đó (thừa kế chuyển tiếp).</div>
-<div class="fstep"><b>B5. Kỷ phần bắt buộc (Đ644)</b> – cho <b>cha, mẹ, vợ/chồng, con chưa thành niên, con thành niên không có khả năng lao động</b>:<br><span class="formula">KPBB = 2/3 × (Di sản ÷ số người thừa kế theo PL)</span><br>Nếu người đó nhận chưa đủ → bù phần thiếu, lấy từ những người hưởng theo di chúc <b>theo tỷ lệ phần di chúc</b> của họ.</div></div>
-<div class="card"><h4>Ví dụ mẫu (câu 107/133)</h4><p>Vợ B, con C, D (thành niên). Di sản 720; di chúc C 300, D 300.</p><p>① Còn 120 không định đoạt → B, C, D mỗi người 40. ② KPBB của B = 2/3 × 720/3 = 160. B mới có 40 → thiếu 120. ③ Lấy từ C:D = 300:300 → mỗi người bớt 60. ⇒ <b>C = 300 + 40 − 60 = 280</b>.</p></div>
-<p class="tip">Bẫy hay gặp: quên <b>cha/mẹ của người chết</b> còn sống (câu 140, 141); quên người bị loại không được tính vào suất (câu 120: 70 chứ không phải 75); quên rằng thừa kế nhận được trước đó là tài sản riêng (câu 119, 134).</p>
+<div class="fstep"><b>B1. Xác định di sản</b>: tài sản riêng + ½ tài sản chung vợ chồng (người tình: (X + Y/2)/2) − nghĩa vụ (mai táng, nợ). Nhớ: hoa lợi, lợi tức từ tài sản riêng trong thời kỳ hôn nhân = chung; thừa kế riêng = riêng; phúng điếu không phải di sản.</div>
+<div class="fstep"><b>B2. Có di chúc → chia theo di chúc</b>: xét hiệu lực di chúc; làm đúng nội dung (trừ phần vô hiệu). <b>Không chia cho</b>: người bị truất quyền; người thuộc Đ621; người từ chối (Đ620); người có tên nhưng chết trước/cùng lúc với người lập → phần đó chia theo pháp luật.</div>
+<div class="fstep"><b>B3. Tìm người thừa kế bắt buộc (Đ644)</b>: không có tên / bị "không cho hưởng" / được ít hơn 2/3 suất → tính <span class="formula">2/3 × (di sản ÷ nhân suất TKTPL)</span> → xác định người phải trích (người hưởng theo di chúc, theo tỷ lệ).</div>
+<div class="fstep"><b>B4. Phần còn lại chia theo pháp luật</b>: ưu tiên hàng 1. Không chia cho người thuộc Đ621, người từ chối, người bị truất quyền. Người thừa kế chết <b>trước/cùng lúc</b>: có con → <b>thế vị</b>; không có con → không hưởng. Chết <b>sau</b> người để lại di sản → chia bình thường (phần đó chuyển tiếp cho người thừa kế của họ).</div></div>
+<div class="card"><h4>Ví dụ mẫu (câu 107/133)</h4><p>Vợ B, con C, D (thành niên). Di sản 720; di chúc cho C 300, D 300.</p><p>① Còn 120 không định đoạt → chia theo pháp luật cho B, C, D mỗi người 40. ② Phần bắt buộc của B = 2/3 × 720/3 = 160. B mới có 40 → thiếu 120. ③ Lấy từ C : D = 300 : 300 → mỗi người bớt 60. ⇒ <b>C = 300 + 40 − 60 = 280</b>.</p></div>
+<p class="tip">Bẫy hay gặp: quên <b>cha/mẹ của người chết</b> còn sống (câu 140, 141); người bị loại theo Đ621 <b>không</b> được tính vào nhân suất (câu 120: 70 chứ không phải 75) nhưng người <b>bị truất quyền thì vẫn tính</b>; quên rằng tài sản được thừa kế trước đó là tài sản <b>riêng</b> (câu 119, 134); thế vị <b>không</b> áp dụng cho phần theo di chúc.</p>
 
 <h3>10. Tố tụng dân sự</h3>
 <p><b>2 cấp xét xử</b>: sơ thẩm, phúc thẩm. Giám đốc thẩm, tái thẩm = thủ tục đặc biệt, không phải cấp xét xử.</p>
