@@ -319,7 +319,19 @@ c2: `
 <table><tr><th>Đại diện theo pháp luật</th><th>Đại diện theo ủy quyền</th></tr>
 <tr><td>Do <b>luật quy định</b> hoặc <b>Tòa chỉ định</b></td><td>Do <b>các bên thỏa thuận</b> (hợp đồng, giấy ủy quyền)</td></tr>
 <tr><td>Cha mẹ với con chưa thành niên; người giám hộ; giám đốc theo điều lệ công ty</td><td>A ủy quyền B bán xe hộ; công ty ủy quyền nhân viên đi ký hợp đồng</td></tr></table>
-<p class="tip">Vượt <b>phạm vi đại diện</b> → phần vượt <b>không ràng buộc</b> người được đại diện, trừ khi họ đồng ý (Đ143). Người <b>từ đủ 15 đến chưa đủ 18</b> vẫn có thể là <b>người đại diện theo ủy quyền</b>, trừ khi luật yêu cầu giao dịch phải do người đủ 18 xác lập (Đ138 k3).</p>
+<div class="card"><h4>Vượt phạm vi đại diện (Đ143) <span class="tag">ngoài slide – đọc thêm</span></h4>
+<p><b>Phạm vi đại diện (Đ141)</b>: đại diện theo pháp luật – mọi giao dịch vì lợi ích người được đại diện (trừ luật hạn chế); theo ủy quyền – chỉ trong phạm vi giấy/hợp đồng ủy quyền.</p>
+<p><b>VD:</b> A ủy quyền B mua <b>10 tấn gạo</b>, B ký với C mua <b>15 tấn</b> → phần vượt là <b>5 tấn</b>.</p>
+<ul><li><b>k1</b>: phần vượt <b>không làm phát sinh quyền, nghĩa vụ cho A</b> (A chỉ nhận, trả tiền 10 tấn). <b>Trừ</b>: a) A <b>đồng ý</b>; b) A <b>biết mà không phản đối</b> trong thời hạn hợp lý; c) A <b>có lỗi</b> khiến C không biết/không thể biết B vượt (giấy ủy quyền ghi mơ hồ "mua gạo").</li>
+<li><b>k2</b>: A không chịu thì <b>B tự chịu</b> với C về phần vượt – trừ khi C <b>biết hoặc phải biết</b> B vượt mà vẫn giao dịch (C đã đọc giấy ủy quyền ghi 10 tấn).</li>
+<li><b>k3</b>: C được <b>đơn phương chấm dứt / hủy bỏ</b> phần vượt hoặc toàn bộ giao dịch và <b>đòi bồi thường</b> – trừ khi C biết/phải biết, hoặc thuộc k1.</li>
+<li><b>k4</b>: B và C <b>cố ý</b> làm vượt gây thiệt hại cho A → <b>liên đới bồi thường</b>.</li></ul>
+<table><tr><th>Tình huống</th><th>Ai chịu phần vượt</th></tr>
+<tr><td>A đồng ý / biết mà im lặng / A có lỗi</td><td><b>A</b></td></tr>
+<tr><td>Không thuộc 3 trường hợp trên, C không biết</td><td><b>B</b> chịu với C</td></tr>
+<tr><td>C biết hoặc phải biết mà vẫn làm</td><td><b>C</b> tự gánh</td></tr>
+<tr><td>B và C cố ý thông đồng gây thiệt hại cho A</td><td><b>B, C liên đới</b> bồi thường A</td></tr></table></div>
+<p class="tip">Người <b>từ đủ 15 đến chưa đủ 18</b> vẫn có thể là <b>người đại diện theo ủy quyền</b>, trừ khi luật yêu cầu giao dịch phải do người đủ 18 xác lập (Đ138 k3).</p>
 
 <h4>Thời hạn – thời hiệu</h4>
 <table><tr><th></th><th>Thời hạn</th><th>Thời hiệu</th></tr>
