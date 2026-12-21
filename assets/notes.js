@@ -25,7 +25,7 @@ c1: `
 <tr><td><b>Chính phủ</b> (Đ94)</td><td>CQ <b>hành chính NN cao nhất</b>; thực hiện quyền <b>hành pháp</b>; CQ <b>chấp hành của QH</b></td><td>Tập thể, quyết định theo đa số. Ban hành Nghị định.</td></tr>
 <tr><td><b>HĐND</b> (Đ113)</td><td>CQ <b>quyền lực</b> NN ở địa phương; đại diện ý chí ND địa phương; do cử tri <b>trực tiếp bầu</b></td><td>Chịu trách nhiệm trước ND địa phương và CQNN cấp trên.</td></tr>
 <tr><td><b>UBND</b> (Đ114)</td><td>CQ <b>chấp hành</b> của HĐND; CQ <b>hành chính</b> NN ở địa phương</td><td>Do <b>HĐND bầu</b> (không phải dân bầu).</td></tr>
-<tr><td><b>TAND</b> (Đ102)</td><td>CQ xét xử; thực hiện quyền <b>tư pháp</b></td><td>TANDTC – cấp cao – tỉnh – <b>khu vực</b>. Xét xử độc lập. (Bộ Tư pháp thuộc CP!)</td></tr>
+<tr><td><b>TAND</b> (Đ102)</td><td>CQ xét xử; thực hiện quyền <b>tư pháp</b></td><td>TANDTC (có các Tòa phúc thẩm tại Hà Nội, Đà Nẵng, TP.HCM) – TAND cấp tỉnh – TAND <b>khu vực</b>; Tòa án quân sự. <b>Không còn TAND cấp cao, cấp huyện</b> (từ 2025). Xét xử độc lập. (Bộ Tư pháp thuộc CP!)</td></tr>
 <tr><td><b>VKSND</b> (Đ107)</td><td><b>Công tố</b> (buộc tội) + <b>kiểm sát</b> hoạt động tư pháp</td><td>Không xét xử. Kiểm sát = giám sát tính hợp pháp của hoạt động tư pháp.</td></tr>
 <tr><td><b>MTTQ</b> (Đ9)</td><td>Liên minh chính trị; <b>cơ sở chính trị</b> của chính quyền ND</td><td>Gắn kết Đảng – NN – Nhân dân. (Đội tiên phong, lực lượng lãnh đạo = <b>Đảng</b>)</td></tr></table>
 <p class="tip">Sơ đồ tập hợp: <b>Đại diện</b> = {QH, HĐND} ⊃ <b>Lập hiến/lập pháp</b> = {QH}. → "Lập pháp là đại diện" ✔; "Đại diện là lập pháp" ✘.</p>
