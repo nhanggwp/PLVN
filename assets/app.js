@@ -127,5 +127,5 @@ document.addEventListener("keydown",e=>{
 
 window.PLDC={practice(c){ fCh.value=c; fillTopics(); show("quiz"); build(); }};
 fillTopics(); build();
-show(location.hash.slice(1)==="quiz"?"quiz":"notes");
+show(location.hash.slice(1)==="notes"?"notes":"quiz");
 })();
