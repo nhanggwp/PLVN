@@ -266,9 +266,26 @@ c2: `
 <tr><td>Sử dụng</td><td>Khai thác công dụng, hưởng <b>hoa lợi, lợi tức</b>; không được gây thiệt hại cho NN, công cộng, người khác.</td></tr>
 <tr><td>Định đoạt</td><td>Chuyển giao quyền sở hữu hoặc từ bỏ quyền sở hữu. Điều kiện: có NLHVDS; tuân thủ thủ tục nếu luật quy định; người không phải chủ chỉ định đoạt theo <b>ủy quyền</b> của chủ hoặc theo luật.</td></tr></table>
 <p>Người không phải chủ sở hữu cũng có thể có một số quyền năng nhất định (VD người thuê được chiếm hữu, sử dụng). Chủ sở hữu được thực hiện mọi hành vi theo ý chí nhưng không trái luật.</p>
-<p><b>Thời điểm xác lập quyền sở hữu, quyền khác (Đ161)</b>: theo <b>thỏa thuận</b> của các bên; theo <b>quy định của luật</b>; nếu không có thì từ thời điểm <b>tài sản được chuyển giao</b>.</p>
+<p><b>Thời điểm xác lập quyền sở hữu, quyền khác (Đ161)</b> – theo thứ tự ưu tiên: ① <b>luật quy định</b>; ② luật không quy định thì theo <b>thỏa thuận</b> của các bên; ③ không có cả hai thì từ thời điểm <b>tài sản được chuyển giao</b> (mua điện thoại ở cửa hàng: cầm máy là của mình). Slide liệt kê "thỏa thuận" trước nhưng nguyên văn Đ161 đặt <b>luật trước</b>. Đ161 quy định <b>thời điểm</b>; <b>căn cứ</b> xác lập quyền sở hữu nằm ở Đ221.</p>
 <p><b>Hình thức sở hữu</b> (theo slide): sở hữu nhà nước (trước gọi là sở hữu toàn dân), sở hữu tập thể, sở hữu tư nhân, sở hữu chung (<b>hợp nhất</b> – như tài sản chung vợ chồng, hoặc <b>theo phần</b>). BLDS 2015 gom lại 3 hình thức: sở hữu toàn dân, sở hữu riêng, sở hữu chung.</p>
-<p><b>Quyền khác đối với tài sản (Đ159)</b>: quyền của chủ thể trực tiếp nắm giữ, chi phối tài sản thuộc sở hữu của người khác, gồm: <b>quyền đối với BĐS liền kề</b> (lối đi qua, cấp thoát nước…), <b>quyền hưởng dụng</b>, <b>quyền bề mặt</b>.</p>
+<h4>Quyền khác đối với tài sản (Đ159)</h4>
+<p>Là quyền của chủ thể <b>trực tiếp nắm giữ, chi phối tài sản thuộc sở hữu của người khác</b> – không phải chủ nhưng có quyền "thật" với tài sản. Gồm <b>3 loại</b>:</p>
+<table><tr><th>Quyền</th><th>Là gì</th><th>Ví dụ</th></tr>
+<tr><td><b>Đối với bất động sản liền kề</b></td><td>Dùng đất, nhà của hàng xóm để phục vụ BĐS của mình</td><td>Nhà trong hẻm cụt bị vây bọc → được <b>mở lối đi qua</b> đất hàng xóm (có đền bù, Đ254); cấp, thoát nước; mắc dây điện</td></tr>
+<tr><td><b>Hưởng dụng</b></td><td><b>Khai thác công dụng, hưởng hoa lợi, lợi tức</b> từ tài sản của người khác trong một thời hạn</td><td>Cha cho con khai thác vườn cam 10 năm; mẹ được ở căn nhà của con suốt đời</td></tr>
+<tr><td><b>Bề mặt</b></td><td>Quyền với mặt đất, mặt nước, khoảng không, lòng đất khi quyền sử dụng đất thuộc người khác; công trình tạo ra là của người có quyền bề mặt</td><td>Thuê đất 20 năm xây nhà xưởng – xưởng là của mình, đất vẫn của chủ; trạm phát sóng trên sân thượng nhà dân</td></tr></table>
+<div class="card"><h4>Ý nghĩa – "mạnh" hơn hợp đồng thuê, mượn</h4>
+<ul><li>Tách <b>quyền khai thác</b> khỏi <b>quyền sở hữu</b> → nhiều người cùng khai thác một tài sản hợp pháp (lo chỗ ở cho người thân, xây công trình trên đất người khác, giải quyết nhu cầu lối đi, nước, điện giữa hàng xóm).</li>
+<li>① <b>Chủ sở hữu không được đòi lại</b> tài sản từ người đang có quyền khác (Đ166 k2).</li>
+<li>② <b>Đi theo tài sản</b>: chủ bán tài sản thì người mua vẫn phải tôn trọng (có hiệu lực với mọi người – Đ248, Đ258).</li>
+<li>③ Người có quyền khác <b>tự đòi lại</b> tài sản từ người chiếm hữu trái phép (Đ166 k1), đòi bồi thường (Đ170).</li>
+<li>④ <b>Giao dịch được</b>: cho thuê quyền hưởng dụng; bán, thế chấp, để thừa kế công trình trên quyền bề mặt.</li>
+<li><b>Thời hạn hưởng dụng (Đ260)</b>: cá nhân tối đa <b>hết cuộc đời người hưởng dụng đầu tiên</b> (chết thì chấm dứt, không để thừa kế); pháp nhân tối đa <b>30 năm</b>.</li></ul></div>
+<div class="flow">
+<div class="fstep"><b>VD – chủ không được đòi lại</b>: Bà Lan sang tên nhà cho con Minh nhưng có quyền hưởng dụng ở suốt đời → Minh <b>không được đuổi mẹ</b>. Chị Hoa giận anh Tú, xây tường bịt lối đi đã thỏa thuận → phải <b>dỡ tường</b>. Ông Hải cho công ty X quyền bề mặt 20 năm, năm thứ 5 đòi lấy lại đất → <b>không được</b>.</div>
+<div class="fstep"><b>VD – đi theo tài sản</b>: Minh bán nhà cho anh Phúc → anh Phúc vẫn phải để bà Lan ở đến khi mất. Chị Hoa bán đất cho ông Dũng → ông Dũng vẫn phải chừa lối đi. Ông Hải bán đất cho bà Mai → công ty X vẫn dùng đủ 20 năm. Hệ quả: mua nhà đất phải kiểm tra có ai đang có quyền khác không.</div></div>
+<p class="tip">Bẫy: "Người thuê nhà có quyền hưởng dụng" → <b>Sai</b> (thuê là quan hệ hợp đồng). "Chủ được đòi lại tài sản từ người đang hưởng dụng" → <b>Sai</b>. "Quyền khác chấm dứt khi chủ bán tài sản" → <b>Sai</b>.</p>
+
 
 <h3>5. Giao dịch dân sự, đại diện, thời hạn – thời hiệu</h3>
 <p><b>Giao dịch dân sự (Đ116)</b> = <b>hợp đồng</b> (từ 2 bên thỏa thuận: mua bán, thuê nhà) hoặc <b>hành vi pháp lý đơn phương</b> (chỉ cần ý chí 1 bên: lập di chúc, hứa thưởng, từ chối nhận di sản), làm phát sinh, thay đổi, chấm dứt quyền, nghĩa vụ dân sự.</p>
@@ -450,23 +467,73 @@ c2: `
 <p class="tip">Ghi nhớ nhanh: <b>tặng thì luôn đòi được</b>; <b>mua</b> thì chỉ đòi được khi đồ bị <b>trộm, mất, lừa</b>; nhà, đất, xe có giấy tờ thì <b>gần như luôn đòi được</b>. Tiền mặt đã tiêu thì không đòi người nhận, chỉ đòi người vay/mượn.</p>
 
 <h3>7. Nghĩa vụ, biện pháp bảo đảm, hợp đồng</h3>
-<p><b>Nghĩa vụ</b>: một hoặc nhiều chủ thể phải <b>chuyển giao vật, chuyển giao quyền, trả tiền, giấy tờ có giá, thực hiện hoặc không được thực hiện công việc</b> nhất định vì lợi ích của chủ thể khác. <b>Đối tượng</b>: tài sản, công việc phải làm hoặc không được làm.</p>
-<p><b>Căn cứ phát sinh nghĩa vụ (Đ275)</b>: hợp đồng; hành vi pháp lý đơn phương; thực hiện công việc không có ủy quyền; chiếm hữu, sử dụng, được lợi về tài sản không có căn cứ PL; gây thiệt hại do hành vi trái PL; căn cứ khác do luật quy định.</p>
-<p><b>Biện pháp bảo đảm thực hiện nghĩa vụ</b>: <b>cầm cố</b> (giao tài sản cho bên kia giữ), <b>thế chấp</b> (không giao tài sản), <b>đặt cọc, ký cược, ký quỹ, bảo lãnh, tín chấp, bảo lưu quyền sở hữu, cầm giữ tài sản</b>; ngoài ra có chế tài <b>phạt vi phạm, bồi thường thiệt hại</b>.</p>
-<p><b>Hợp đồng</b> = sự <b>thỏa thuận</b> giữa các bên về việc xác lập, thay đổi, chấm dứt quyền, nghĩa vụ dân sự. Điều kiện hiệu lực: như Đ117. Hình thức: lời nói, văn bản, hành vi cụ thể. Trình tự: <b>đề nghị giao kết</b> → <b>chấp nhận đề nghị</b>; hợp đồng có hiệu lực từ <b>thời điểm giao kết</b>.</p>
+<p class="tip"><b>Vì sao học quyền xong lại học nghĩa vụ?</b> Quyền của bên này = nghĩa vụ của bên kia (A có quyền đòi nợ ↔ B có nghĩa vụ trả). Quyền sở hữu cho biết <b>ai có gì</b> (đứng yên); nghĩa vụ cho biết <b>ai phải làm gì cho ai</b> – tài sản dịch chuyển (mua bán, vay, đền bù) đều qua nghĩa vụ. Chuỗi slide: sở hữu (3.1) → nghĩa vụ (3.2) → bảo đảm nghĩa vụ (3.3) → hợp đồng (3.4) và bồi thường ngoài hợp đồng (3.5) là 2 nguồn sinh nghĩa vụ → thừa kế (3.6). Ngân hàng đề gần như <b>không có câu</b> về mục 7–8: nắm khung là đủ.</p>
+<h4>Nghĩa vụ dân sự (Đ274)</h4>
+<p>Việc một hoặc nhiều chủ thể phải làm (hoặc không được làm) một việc vì lợi ích của chủ thể khác. <b>Đối tượng</b>: tài sản, công việc phải làm hoặc không được làm.</p>
+<table><tr><th>Dạng nghĩa vụ</th><th>Ví dụ</th></tr>
+<tr><td>Chuyển giao <b>vật</b></td><td>Giao chiếc xe đã bán</td></tr>
+<tr><td>Chuyển giao <b>quyền</b></td><td>Chuyển quyền đòi nợ cho người khác</td></tr>
+<tr><td>Trả <b>tiền, giấy tờ có giá</b></td><td>Trả tiền hàng, trả nợ vay</td></tr>
+<tr><td><b>Thực hiện</b> công việc</td><td>Thợ phải sửa xong tủ lạnh</td></tr>
+<tr><td><b>Không được</b> thực hiện công việc</td><td>Cam kết không xây nhà cao che tầm nhìn hàng xóm</td></tr></table>
+<table><tr><th>Căn cứ phát sinh nghĩa vụ (Đ275)</th><th>Ví dụ</th></tr>
+<tr><td>Hợp đồng</td><td>Mua bán, vay mượn</td></tr>
+<tr><td>Hành vi pháp lý đơn phương</td><td>Hứa thưởng "ai tìm được chó trả 5 triệu"</td></tr>
+<tr><td>Thực hiện công việc không có ủy quyền</td><td>Hàng xóm đi vắng, mình sửa mái dột giúp → chủ nhà trả chi phí hợp lý</td></tr>
+<tr><td>Chiếm hữu, sử dụng, được lợi về tài sản không có căn cứ PL</td><td>Chuyển khoản nhầm 10 triệu → người nhận phải trả lại</td></tr>
+<tr><td>Gây thiệt hại do hành vi trái PL</td><td>Đụng xe người khác → bồi thường</td></tr>
+<tr><td>Căn cứ khác do luật quy định</td><td></td></tr></table>
+
+<h4>Biện pháp bảo đảm thực hiện nghĩa vụ (Đ292 – 9 biện pháp)</h4>
+<table><tr><th>Biện pháp</th><th>Bản chất</th><th>Ví dụ</th></tr>
+<tr><td><b>Cầm cố</b></td><td><b>Giao tài sản</b> cho bên nhận</td><td>Đem xe ra tiệm cầm đồ</td></tr>
+<tr><td><b>Thế chấp</b></td><td><b>Không giao tài sản</b>, vẫn giữ và dùng</td><td>Thế chấp sổ hồng vay ngân hàng, vẫn ở trong nhà</td></tr>
+<tr><td><b>Đặt cọc</b></td><td>Giao tiền, tài sản bảo đảm giao kết/thực hiện hợp đồng</td><td>Cọc 50 triệu mua nhà</td></tr>
+<tr><td><b>Ký cược</b></td><td>Bên <b>thuê động sản</b> giao tiền để bảo đảm trả lại tài sản thuê</td><td>Thuê xe máy đi du lịch, đặt 2 triệu</td></tr>
+<tr><td><b>Ký quỹ</b></td><td>Gửi tiền, tài sản vào <b>tài khoản phong tỏa</b> tại ngân hàng</td><td>Doanh nghiệp ký quỹ để được cấp phép đưa lao động đi nước ngoài</td></tr>
+<tr><td><b>Bảo lưu quyền sở hữu</b></td><td>Bên bán giữ quyền sở hữu đến khi bên mua trả đủ</td><td>Mua xe trả góp</td></tr>
+<tr><td><b>Bảo lãnh</b></td><td><b>Người thứ ba</b> cam kết trả thay</td><td>Cha mẹ bảo lãnh cho con vay ngân hàng</td></tr>
+<tr><td><b>Tín chấp</b></td><td><b>Tổ chức chính trị – xã hội ở cơ sở</b> bảo đảm bằng uy tín</td><td>Hội Phụ nữ xã tín chấp cho hộ nghèo vay Ngân hàng Chính sách</td></tr>
+<tr><td><b>Cầm giữ tài sản</b></td><td>Bên đang giữ tài sản được giữ lại khi bên kia không thanh toán</td><td>Tiệm sửa xe giữ xe đến khi khách trả tiền sửa</td></tr></table>
+<p class="tip"><b>Phạt cọc (Đ328)</b>: bên <b>đặt cọc</b> đổi ý → <b>mất cọc</b>; bên <b>nhận cọc</b> đổi ý → <b>trả cọc + một khoản bằng tiền cọc</b> (cọc 50 triệu → trả 100 triệu), trừ thỏa thuận khác.<br>Slide có nhắc "chế tài phạt vi phạm, bồi thường thiệt hại" nhưng 2 cái này <b>không thuộc 9 biện pháp bảo đảm</b> của Đ292 – đó là trách nhiệm khi vi phạm.<br>Bẫy: cầm cố ≠ thế chấp ở chỗ <b>có giao tài sản không</b>; ký cược <b>chỉ</b> cho thuê động sản; tín chấp <b>chỉ</b> do tổ chức chính trị – xã hội.</p>
+
+<h4>Hợp đồng dân sự (Đ385)</h4>
+<p><b>Hợp đồng</b> = sự <b>thỏa thuận</b> giữa các bên về việc xác lập, thay đổi, chấm dứt quyền, nghĩa vụ dân sự. Điều kiện hiệu lực: như <b>Đ117</b>. Hình thức: lời nói, văn bản, hành vi cụ thể.</p>
+<p><b>Trình tự</b>: <b>đề nghị</b> giao kết → bên kia <b>chấp nhận</b>. VD: A nhắn "bán xe cho ông 20 triệu, trả lời trước thứ 6"; B trả lời "ok" trước thứ 6 → hợp đồng giao kết. <b>Im lặng không phải là chấp nhận</b>, trừ khi đã thỏa thuận trước.</p>
+<table><tr><th>Thời điểm giao kết (Đ400)</th><th>Khi</th></tr>
+<tr><td>Qua tin nhắn, thư</td><td>Bên đề nghị <b>nhận được</b> chấp nhận</td></tr>
+<tr><td>Nói miệng</td><td>Các bên <b>thỏa thuận xong</b> nội dung</td></tr>
+<tr><td>Văn bản</td><td>Bên <b>sau cùng ký</b></td></tr></table>
+<p><b>Hiệu lực (Đ401)</b>: từ <b>thời điểm giao kết</b>, <b>trừ</b> thỏa thuận khác hoặc luật quy định khác:</p>
+<table><tr><th>Ngoại lệ</th><th>Có hiệu lực từ</th><th>Ví dụ</th></tr>
+<tr><td>Thỏa thuận thời điểm muộn hơn</td><td>Thời điểm thỏa thuận</td><td>Ký thuê nhà 1/12, ghi "hiệu lực từ 1/1"</td></tr>
+<tr><td>Giao dịch có điều kiện (Đ120)</td><td>Khi điều kiện xảy ra</td><td>"Nếu con đậu Bách khoa thì cha cho xe máy"</td></tr>
+<tr><td>Hợp đồng phải công chứng, chứng thực</td><td>Thời điểm <b>công chứng, chứng thực</b></td><td>Mua bán nhà ở</td></tr>
+<tr><td>Tặng cho động sản (Đ458)</td><td>Khi bên được tặng <b>nhận tài sản</b>; phải đăng ký thì từ khi <b>đăng ký</b></td><td>Tặng xe đạp; tặng xe máy</td></tr>
+<tr><td>Tặng cho bất động sản (Đ459)</td><td>Thời điểm <b>đăng ký</b> (không phải đăng ký thì từ khi chuyển giao)</td><td>Tặng nhà đất</td></tr></table>
+<div class="card"><h4>Hứa tặng chưa phải là tặng</h4><p>Ngày 1, A nói "tặng mày chiếc xe đạp", B đồng ý (đã <b>giao kết</b>); hẹn ngày 5 giao. Ngày 3 A đổi ý → B <b>không đòi được</b>, vì tặng cho động sản chỉ có hiệu lực khi B nhận xe. Nếu là <b>mua bán</b> thì hiệu lực ngay ngày 1 → A đổi ý là <b>vi phạm hợp đồng</b>.</p></div>
+<p class="tip">Thời điểm <b>giao kết</b> (hợp đồng hình thành) ≠ thời điểm <b>có hiệu lực</b> (bắt đầu ràng buộc) – thường trùng nhau, các ngoại lệ trên làm chúng tách ra. Bẫy: "Hợp đồng luôn có hiệu lực từ khi giao kết" → <b>Sai</b>. "Không trả lời đề nghị là đồng ý" → <b>Sai</b>. Di chúc <b>không phải</b> hợp đồng (đơn phương, hiệu lực khi mở thừa kế).</p>
 
 <h3>8. Bồi thường thiệt hại ngoài hợp đồng</h3>
 <p>Trách nhiệm phát sinh giữa các chủ thể <b>trước đó không có hợp đồng</b>, hoặc có hợp đồng nhưng thiệt hại <b>không xuất phát từ việc thực hiện hợp đồng</b>.</p>
-<div class="grid2">
-<div class="card"><h4>3 căn cứ phát sinh</h4><ol class="steps"><li>Có <b>thiệt hại thực tế</b> xảy ra</li><li>Có <b>hành vi gây thiệt hại</b></li><li>Có <b>quan hệ nhân quả</b> giữa hành vi và thiệt hại</li></ol><p class="tip">Lưu ý yếu tố lỗi: BLDS 2015 không đặt lỗi làm căn cứ bắt buộc; có trường hợp phải bồi thường cả khi không có lỗi (VD nguồn nguy hiểm cao độ). Lỗi ảnh hưởng đến mức bồi thường.</p></div>
-<div class="card"><h4>5 nguyên tắc bồi thường</h4><ol class="steps">
-<li><b>Toàn bộ và kịp thời</b>; các bên được thỏa thuận mức, hình thức (tiền, hiện vật, làm công việc), phương thức (một lần/nhiều lần).</li>
-<li>Được <b>giảm mức bồi thường</b> khi có đủ 2 điều kiện: không có lỗi hoặc lỗi vô ý <b>và</b> thiệt hại quá lớn so với khả năng kinh tế.</li>
-<li>Được <b>thay đổi mức bồi thường</b> khi không còn phù hợp thực tế.</li>
-<li>Bên bị thiệt hại <b>có lỗi</b> thì không được bồi thường phần thiệt hại do lỗi của mình.</li>
-<li>Không được bồi thường nếu thiệt hại do bên bị thiệt hại <b>không áp dụng biện pháp cần thiết, hợp lý</b> để ngăn chặn, hạn chế.</li></ol></div></div>
-<p><b>Loại trách nhiệm</b>: <b>riêng rẽ</b> hoặc <b>liên đới</b> (nhiều người cùng gây thiệt hại → chia theo mức độ lỗi, không xác định được thì chia ngang nhau).</p>
-<p><b>Thiệt hại được bồi thường</b>: do tài sản bị xâm phạm; sức khỏe bị xâm phạm; tính mạng bị xâm phạm; danh dự, nhân phẩm, uy tín bị xâm phạm; thi thể bị xâm phạm; mồ mả bị xâm phạm.</p>
+<p><b>VD</b>: tài xế tông người đi đường (không có hợp đồng nào); người thuê nhà <b>đánh</b> chủ nhà bị thương (có hợp đồng thuê, nhưng hành vi đánh người không liên quan đến thực hiện hợp đồng).</p>
+<div class="card"><h4>3 căn cứ phát sinh (Đ584)</h4><ol class="steps"><li>Có <b>thiệt hại thực tế</b> xảy ra</li><li>Có <b>hành vi gây thiệt hại</b> (trái pháp luật)</li><li>Có <b>quan hệ nhân quả</b> giữa hành vi và thiệt hại</li></ol>
+<p class="tip"><b>Lưu ý yếu tố lỗi</b>: BLDS 2015 <b>không bắt buộc có lỗi</b>. Người gây thiệt hại vẫn phải bồi thường cả khi không có lỗi; chỉ được miễn nếu do <b>sự kiện bất khả kháng</b> hoặc <b>hoàn toàn do lỗi bên bị thiệt hại</b>. VD điển hình: <b>nguồn nguy hiểm cao độ</b> (ô tô, điện cao thế, hóa chất) – chủ sở hữu bồi thường <b>dù không có lỗi</b> (Đ601). Lỗi vẫn quan trọng khi <b>chia trách nhiệm</b> và <b>giảm mức bồi thường</b>.</p></div>
+<table><tr><th>5 nguyên tắc bồi thường (Đ585)</th><th>Ví dụ</th></tr>
+<tr><td>① <b>Toàn bộ và kịp thời</b>. Các bên được thỏa thuận mức, hình thức (tiền, hiện vật, làm một việc), phương thức (một lần/nhiều lần); không thỏa thuận được thì căn cứ từng loại thiệt hại, mức độ lỗi</td><td>Làm vỡ điện thoại 10 triệu → đền 10 triệu hoặc mua cái mới đền</td></tr>
+<tr><td>② <b>Được giảm mức bồi thường</b> khi có <b>đủ cả 2</b>: (i) <b>không có lỗi hoặc lỗi vô ý</b>; (ii) thiệt hại <b>quá lớn</b> so với khả năng kinh tế trước mắt và lâu dài</td><td>Sinh viên <b>vô ý</b> làm cháy xe 3 tỷ, cả đời không đủ tiền đền → được giảm. <b>Cố ý</b> → <b>không</b> được giảm</td></tr>
+<tr><td>③ <b>Thay đổi mức bồi thường</b> khi không còn phù hợp thực tế (luật cho cả bên bị thiệt hại lẫn bên gây thiệt hại yêu cầu)</td><td>Đang bồi thường hằng tháng cho người bị thương, giá cả, thu nhập thay đổi nhiều → yêu cầu Tòa điều chỉnh</td></tr>
+<tr><td>④ Bên bị thiệt hại <b>có lỗi</b> → <b>không được bồi thường phần do lỗi của mình</b></td><td>Xe máy <b>vượt đèn đỏ</b> bị ô tô <b>chạy quá tốc độ</b> tông → chia trách nhiệm theo mức độ lỗi</td></tr>
+<tr><td>⑤ <b>Không được bồi thường</b> phần thiệt hại do bên bị thiệt hại <b>không áp dụng biện pháp cần thiết, hợp lý</b> để ngăn chặn, hạn chế</td><td>Ống nước nhà trên vỡ, chủ nhà dưới <b>thấy mà không bê đồ lên</b> → phần đồ hư do bỏ mặc không được đền</td></tr></table>
+<p><b>Loại trách nhiệm</b>: <b>riêng rẽ</b> (ai gây phần nào chịu phần đó) hoặc <b>liên đới</b> (Đ587 – nhiều người <b>cùng gây</b> một thiệt hại): người bị hại được <b>đòi bất kỳ ai trả toàn bộ</b>, người đã trả đòi lại phần của người khác; phần mỗi người theo <b>mức độ lỗi</b>, không xác định được thì <b>chia đều</b>.<br>VD: 3 người cùng đánh B, chi phí chữa trị 30 triệu → B đòi 1 người trả đủ 30 triệu; lỗi ngang nhau thì người đó đòi lại 2 người kia mỗi người 10 triệu.</p>
+<table><tr><th>6 loại thiệt hại được bồi thường</th><th>Gồm (vật chất)</th><th>Tổn thất tinh thần tối đa*</th></tr>
+<tr><td><b>Tài sản</b> (Đ589)</td><td>Tài sản bị mất, hủy hoại, hư hỏng; lợi ích gắn với việc sử dụng, khai thác bị mất, giảm; chi phí ngăn chặn, khắc phục</td><td>—</td></tr>
+<tr><td><b>Sức khỏe</b> (Đ590)</td><td>Chi phí cứu chữa, phục hồi; thu nhập bị mất, giảm; chi phí và thu nhập mất của người chăm sóc</td><td><b>50</b> lần lương cơ sở</td></tr>
+<tr><td><b>Tính mạng</b> (Đ591)</td><td>Chi phí cứu chữa trước khi chết; <b>mai táng</b>; <b>cấp dưỡng</b> cho người mà người chết có nghĩa vụ cấp dưỡng</td><td><b>100</b> lần (cho người thân thích)</td></tr>
+<tr><td><b>Danh dự, nhân phẩm, uy tín</b> (Đ592)</td><td>Chi phí hạn chế, khắc phục; thu nhập bị mất, giảm</td><td><b>10</b> lần</td></tr>
+<tr><td><b>Thi thể</b> (Đ606)</td><td>Chi phí hợp lý để hạn chế, khắc phục</td><td><b>30</b> lần</td></tr>
+<tr><td><b>Mồ mả</b> (Đ607)</td><td>Chi phí hợp lý để hạn chế, khắc phục</td><td><b>10</b> lần</td></tr></table>
+<p class="tip">(*) Khi các bên không thỏa thuận được. <b>Thời hiệu khởi kiện</b> đòi bồi thường ngoài hợp đồng: <b>3 năm</b> từ ngày người có quyền yêu cầu <b>biết hoặc phải biết</b> quyền, lợi ích bị xâm phạm (Đ588). VD: bị tông xe ngày 1/3/2024 → phải kiện trước 1/3/2027.<br>Bẫy: "Không có lỗi thì không phải bồi thường" → <b>Sai</b>. "Cố ý nhưng nghèo thì được giảm mức bồi thường" → <b>Sai</b> (phải không lỗi/vô ý <b>và</b> thiệt hại quá lớn). "Liên đới = mỗi người chỉ trả phần mình" → <b>Sai</b>.</p>
 
 <h3>9. ⭐ THỪA KẾ (slide 3.6)</h3>
 <p class="tip">Thừa kế chiếm <b>42/79 câu</b> chương 2 trong ngân hàng đề – phần quan trọng nhất của chương. Bố cục theo slide: <b>A</b>. Phần chung → <b>B</b>. Thừa kế theo pháp luật → <b>C</b>. Thừa kế theo di chúc → <b>D</b>. Cách chia (thuật toán).</p>
