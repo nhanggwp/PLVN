@@ -150,9 +150,15 @@ c2: `
 <tr><td>Chưa đầy đủ – <b>chưa đủ 6</b></td><td>Từ lúc sinh đến chưa đủ 6 tuổi</td><td>Người đại diện xác lập, thực hiện (Đ21 k2). Giao dịch đáp ứng <b>nhu cầu thiết yếu hằng ngày</b> của trẻ thì <b>không bị vô hiệu</b> (Đ125 k2a)</td></tr>
 <tr><td>Chưa đầy đủ – <b>6 đến &lt;15</b></td><td>Từ đủ 6 đến chưa đủ 15</td><td>Phải được người đại diện <b>đồng ý</b>, trừ giao dịch phục vụ <b>nhu cầu sinh hoạt hằng ngày phù hợp lứa tuổi</b></td></tr>
 <tr><td>Chưa đầy đủ – <b>15 đến &lt;18</b></td><td>Từ đủ 15 đến chưa đủ 18</td><td>Tự mình làm, trừ giao dịch về <b>BĐS, động sản phải đăng ký</b> và giao dịch khác luật quy định thì phải được người đại diện đồng ý</td></tr>
-<tr><td><b>Mất</b> (Đ22)</td><td>Tâm thần/bệnh khác → <b>không thể</b> nhận thức</td><td>Người đại diện xác lập</td></tr>
-<tr><td><b>Khó khăn nhận thức</b> (Đ23)</td><td>Thành niên, do thể chất/tinh thần, <b>chưa đến mức mất</b></td><td>Có người giám hộ</td></tr>
-<tr><td><b>Hạn chế</b> (Đ24)</td><td>Nghiện <b>ma túy, chất kích thích</b> → phá tán tài sản</td><td>Cần đồng ý của người đại diện (trừ nhu cầu hằng ngày)</td></tr></table>
+</table>
+<h4>3 trường hợp đặc biệt – phải có quyết định của Tòa án</h4>
+<table><tr><th></th><th>Mất NLHVDS (Đ22)</th><th>Khó khăn trong nhận thức, làm chủ hành vi (Đ23)</th><th>Hạn chế NLHVDS (Đ24)</th></tr>
+<tr><td>Ai</td><td><b>Bệnh tâm thần hoặc bệnh khác</b>, <b>không thể</b> nhận thức, làm chủ hành vi</td><td><b>Người thành niên</b>, do tình trạng <b>thể chất hoặc tinh thần</b> mà <b>không đủ</b> khả năng nhận thức, làm chủ hành vi, <b>chưa đến mức mất</b></td><td>Nghiện <b>ma túy, chất kích thích khác</b> dẫn đến <b>phá tán tài sản của gia đình</b></td></tr>
+<tr><td>Ai được yêu cầu</td><td>Người có quyền, lợi ích liên quan; cơ quan, tổ chức hữu quan</td><td><b>Chính người đó</b> + người có quyền, lợi ích liên quan + cơ quan, tổ chức hữu quan</td><td>Người có quyền, lợi ích liên quan; cơ quan, tổ chức hữu quan</td></tr>
+<tr><td>Giám định pháp y tâm thần</td><td><b>Có</b></td><td><b>Có</b></td><td><b>Không</b></td></tr>
+<tr><td>Tòa quyết định thêm</td><td>Có <b>người giám hộ</b></td><td><b>Chỉ định người giám hộ</b> + <b>xác định quyền, nghĩa vụ</b> của người giám hộ</td><td>Quyết định <b>người đại diện theo pháp luật</b> + <b>phạm vi đại diện</b></td></tr>
+<tr><td>Giao dịch</td><td>Người đại diện <b>xác lập, thực hiện thay</b></td><td>Theo phạm vi quyền, nghĩa vụ Tòa giao cho người giám hộ</td><td>Giao dịch liên quan tài sản <b>phải được người đại diện đồng ý</b>, trừ nhu cầu sinh hoạt hằng ngày</td></tr></table>
+<p class="tip"><b>Khó khăn trong nhận thức có thêm 2 điểm</b>: ① <b>chính người đó</b> được tự yêu cầu Tòa; ② Tòa <b>chỉ định người giám hộ và xác định quyền, nghĩa vụ</b> của họ. <b>Khó khăn ≠ hạn chế</b>: khó khăn do sức khỏe, cần giám định, có <b>người giám hộ</b>; hạn chế do <b>nghiện + phá tán tài sản</b>, không cần giám định, có <b>người đại diện theo pháp luật</b>.</p>
 <p class="tip">Cả 3 trường hợp đặc biệt đều cần <b>quyết định của Tòa án</b>. "Người nghiện ma túy là người hạn chế NLHVDS" chưa chắc đúng nếu chưa có Tòa tuyên.</p>
 <div class="card"><h4>Lưu ý về 3 khoảng tuổi</h4><ul>
 <li>Tính bằng chữ <b>"đủ"</b>: 15 tuổi 3 tháng đã thuộc khoảng 15–&lt;18.</li>
@@ -161,7 +167,7 @@ c2: `
 <li>Giao dịch thiếu đồng ý chỉ bị <b>Tòa tuyên vô hiệu khi người đại diện yêu cầu</b> (Đ125). Không bị vô hiệu: giao dịch đáp ứng nhu cầu thiết yếu của trẻ chưa đủ 6 tuổi; giao dịch chỉ làm phát sinh quyền hoặc miễn nghĩa vụ cho người chưa thành niên; giao dịch được người đó thừa nhận lại sau khi thành niên.</li>
 <li>Các mốc 15 tuổi khác: <b>di chúc</b> – chưa đủ 15 không được lập; 15–&lt;18 lập bằng văn bản, được cha mẹ/người giám hộ đồng ý. <b>Bồi thường (Đ586)</b> – chưa đủ 15 gây thiệt hại thì cha mẹ bồi thường; 15–&lt;18 tự bồi thường bằng tài sản của mình, thiếu thì cha mẹ bù.</li>
 <li>Đừng lẫn với mốc <b>14 / 16</b> của trách nhiệm hình sự.</li></ul></div>
-<p><b>Thủ tục tuyên bố</b> (Đ22, 23, 24): người có quyền, lợi ích liên quan hoặc cơ quan, tổ chức hữu quan yêu cầu (Đ23: cả <b>chính người đó</b> cũng được yêu cầu) → <b>Tòa án tuyên bố</b>; với Đ22, Đ23 dựa trên kết luận <b>giám định pháp y tâm thần</b>. Đ23: Tòa <b>chỉ định người giám hộ</b> và xác định quyền, nghĩa vụ của người giám hộ.</p>
+
 
 
 <h3>3. Pháp nhân & chủ thể khác</h3>
