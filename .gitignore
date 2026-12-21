@@ -1,0 +1,5 @@
+# Tài liệu gốc của môn học – không đưa lên repo công khai
+*.pdf
+*.pptx
+.DS_Store
+.claude/

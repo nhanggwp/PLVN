@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PLĐC SP1007 · Ôn thi trắc nghiệm</title>
+<meta name="description" content="Ghi chú theo chương, phân tích cách ra đề và 254 câu trắc nghiệm Pháp luật Việt Nam đại cương có đáp án, giải thích.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚖️</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header><div class="bar">
+  <a class="logo" href="#"><span class="dot">⚖</span>PLĐC · SP1007</a>
+  <nav>
+    <button data-view="analysis">🎯 Cách ra đề</button>
+    <button data-view="notes">📘 Ghi chú</button>
+    <button data-view="quiz">📝 Trắc nghiệm</button>
+  </nav>
+</div></header>
+
+<main>
+  <section id="v-analysis" class="view">
+    <div class="hero"><h1>Ôn thi Pháp luật Việt Nam đại cương</h1>
+      <p>254 câu trắc nghiệm có đáp án + giải thích, ghi chú 4 chương và mẹo né bẫy đề.</p></div>
+    <div class="glass" id="analysis"></div>
+  </section>
+
+  <section id="v-notes" class="view hide">
+    <div class="pills" id="notePills"></div>
+    <div class="glass" id="note"></div>
+  </section>
+
+  <section id="v-quiz" class="view hide">
+    <div class="glass">
+      <div class="controls">
+        <select id="fCh"></select>
+        <select id="fTopic"></select>
+        <label><input type="checkbox" id="fShuffle"> Xáo câu</label>
+        <label><input type="checkbox" id="fWrong"> Chỉ câu đã sai</label>
+        <button class="btn" id="start">Bắt đầu</button>
+        <button class="btn ghost" id="reset" title="Xóa lịch sử làm bài">Làm lại từ đầu</button>
+      </div>
+      <div class="progress"><i id="prog"></i></div>
+      <div class="meta"><span id="pos"></span><span class="score" id="score"></span></div>
+    </div>
+    <div class="glass qcard" id="qbox"></div>
+    <div class="glass hide" id="jumpBox"><b>Đi tới câu</b><div class="jump" id="jump"></div></div>
+  </section>
+</main>
+<footer>Ôn tập cá nhân · Căn cứ HP 2013, BLDS 2015, BLLĐ 2019, BLHS 2015 (sđ 2017), Luật BHVBQPPL 2025. Phím tắt: <kbd>A</kbd>–<kbd>D</kbd> chọn, <kbd>←</kbd> <kbd>→</kbd> chuyển câu.</footer>
+
+<script src="assets/q1.js"></script>
+<script src="assets/q2.js"></script>
+<script src="assets/q3.js"></script>
+<script src="assets/q4.js"></script>
+<script src="assets/notes.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
