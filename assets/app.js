@@ -25,15 +25,122 @@ document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>show(b.dataset.
 function wrapTables(root){ root.querySelectorAll("table").forEach(t=>{ if(!t.parentElement.classList.contains("table-wrap")){ const w=document.createElement("div"); w.className="table-wrap"; t.replaceWith(w); w.appendChild(t);} }); }
 
 /* ---------- notes ---------- */
+const noteEl = $("#note");
+let curCh = 1;
 const pills = $("#notePills");
 [1,2,3,4].forEach(c=>{
   const b = document.createElement("button");
   b.className="pill"; b.textContent = "Chương "+c+" · "+CH[c];
   b.onclick=()=>{ pills.querySelectorAll(".pill").forEach(p=>p.classList.remove("on")); b.classList.add("on");
-    $("#note").innerHTML = NOTES["c"+c] + `<p style="margin-top:24px"><button class="btn" onclick="PLDC.practice(${c})">Luyện ${QS.filter(q=>q.ch===c).length} câu chương ${c} →</button></p>`;
-    wrapTables($("#note")); };
+    curCh=c; hideTb();
+    noteEl.innerHTML = NOTES["c"+c] + `<p style="margin-top:24px"><button class="btn" onclick="PLDC.practice(${c})">Luyện ${QS.filter(q=>q.ch===c).length} câu chương ${c} →</button></p>`;
+    wrapTables(noteEl); restoreHl(); };
   pills.appendChild(b);
 });
+
+/* ---------- highlights (localStorage) ---------- */
+const HL_KEY="pldc-hl";
+const hlAll=(()=>{ try{ return JSON.parse(localStorage.getItem(HL_KEY)||"{}"); }catch(e){ return {}; } })();
+const hlSave=()=>{ try{ localStorage.setItem(HL_KEY, JSON.stringify(hlAll)); }catch(e){} };
+const hlList=()=>hlAll["c"+curCh]||(hlAll["c"+curCh]=[]);
+const COLORS=[["y","Vàng"],["g","Xanh lá"],["p","Hồng"],["b","Xanh dương"]];
+const INLINE=/^(P|LI|TD|TH|B|I|EM|STRONG|SPAN|MARK|A|H3|H4|S|SMALL|CODE|KBD)$/;
+
+function textNodes(){ const w=document.createTreeWalker(noteEl,NodeFilter.SHOW_TEXT), a=[]; let n; while((n=w.nextNode())) a.push(n); return a; }
+function offsetOf(node,off){ const r=document.createRange(); r.setStart(noteEl,0); r.setEnd(node,off); return r.toString().length; }
+function paint(h){
+  let pos=0;
+  for(const n of textNodes()){
+    const len=n.data.length, a=pos, b=pos+len; pos=b;
+    if(!len||b<=h.s||a>=h.e) continue;
+    if(!n.data.trim() && !INLINE.test(n.parentNode.nodeName)) continue;
+    let node=n; const from=Math.max(h.s,a)-a, to=Math.min(h.e,b)-a;
+    if(to<len) node.splitText(to);
+    if(from>0) node=node.splitText(from);
+    const m=document.createElement("mark"); m.className="hl hl-"+h.c; m.dataset.id=h.id;
+    node.replaceWith(m); m.appendChild(node);
+  }
+}
+function unpaint(id){ noteEl.querySelectorAll(`mark.hl[data-id="${id}"]`).forEach(m=>m.replaceWith(...m.childNodes)); noteEl.normalize(); }
+function restoreHl(){
+  const txt=noteEl.textContent, list=hlList();
+  for(let i=list.length-1;i>=0;i--){            // re-anchor if notes text shifted
+    const h=list[i];
+    if(txt.slice(h.s,h.e)!==h.t){
+      let best=-1, d=Infinity, k=txt.indexOf(h.t);
+      while(k>=0){ if(Math.abs(k-h.s)<d){d=Math.abs(k-h.s);best=k;} k=txt.indexOf(h.t,k+1); }
+      if(best<0){ list.splice(i,1); continue; }
+      h.s=best; h.e=best+h.t.length;
+    }
+  }
+  list.forEach(paint); hlSave(); renderHlBar();
+}
+
+// floating toolbar
+const tb=document.createElement("div"); tb.id="hlTb"; tb.className="hide";
+tb.innerHTML=COLORS.map(([k,n])=>`<button class="sw hl-${k}" data-c="${k}" title="Tô ${n}" aria-label="Tô ${n}"></button>`).join("")+
+  `<button class="del" title="Bỏ tô" aria-label="Bỏ tô">✕ Bỏ tô</button>`;
+document.body.appendChild(tb);
+let tbMode=null, tbId=null;
+tb.addEventListener("mousedown",e=>e.preventDefault());          // giữ vùng chọn
+function placeTb(rect){
+  tb.classList.remove("hide");
+  const w=tb.offsetWidth, x=Math.min(Math.max(8, rect.left+rect.width/2-w/2), innerWidth-w-8);
+  tb.style.left=x+scrollX+"px"; tb.style.top=rect.bottom+scrollY+8+"px";
+}
+function hideTb(){ tb.classList.add("hide"); tbMode=tbId=null; }
+function selRange(){
+  const sel=getSelection();
+  if(!sel.rangeCount||sel.isCollapsed||$("#v-notes").classList.contains("hide")) return null;
+  const r=sel.getRangeAt(0); return noteEl.contains(r.commonAncestorContainer)?r:null;
+}
+let selT;
+document.addEventListener("selectionchange",()=>{ clearTimeout(selT); selT=setTimeout(()=>{
+  const r=selRange();
+  if(r){ tbMode="new"; tbId=null; tb.querySelector(".del").classList.add("hide"); placeTb(r.getBoundingClientRect()); }
+  else if(tbMode==="new") hideTb();
+},120); });
+noteEl.addEventListener("click",e=>{
+  const m=e.target.closest("mark.hl");
+  if(!m||!getSelection().isCollapsed) return;
+  tbMode="edit"; tbId=m.dataset.id; tb.querySelector(".del").classList.remove("hide"); placeTb(m.getBoundingClientRect());
+});
+document.addEventListener("click",e=>{ if(tbMode==="edit"&&!tb.contains(e.target)&&!e.target.closest("mark.hl")) hideTb(); });
+tb.addEventListener("click",e=>{
+  const b=e.target.closest("button"); if(!b) return;
+  const list=hlList();
+  if(tbMode==="edit"){
+    const h=list.find(x=>x.id===tbId); if(!h) return hideTb();
+    if(b.classList.contains("del")){ list.splice(list.indexOf(h),1); unpaint(h.id); }
+    else { h.c=b.dataset.c; noteEl.querySelectorAll(`mark.hl[data-id="${h.id}"]`).forEach(m=>m.className="hl hl-"+h.c); }
+  } else if(tbMode==="new" && b.dataset.c){
+    const r=selRange(); if(!r) return hideTb();
+    const txt=noteEl.textContent;
+    let s=offsetOf(r.startContainer,r.startOffset), en=offsetOf(r.endContainer,r.endOffset);
+    while(s<en&&/\s/.test(txt[s])) s++; while(en>s&&/\s/.test(txt[en-1])) en--;
+    if(en<=s) return hideTb();
+    list.filter(h=>h.s<en&&h.e>s).forEach(h=>{ s=Math.min(s,h.s); en=Math.max(en,h.e); unpaint(h.id); list.splice(list.indexOf(h),1); });
+    const h={id:Date.now().toString(36)+Math.random().toString(36).slice(2,6), s, e:en, t:txt.slice(s,en), c:b.dataset.c};
+    list.push(h); paint(h); getSelection().removeAllRanges();
+  }
+  hlSave(); renderHlBar(); hideTb();
+});
+
+// thanh tóm tắt + danh sách đoạn đã tô
+const hlBar=document.createElement("div"); hlBar.className="hlbar"; noteEl.before(hlBar);
+function renderHlBar(){
+  const list=hlList().slice().sort((a,b)=>a.s-b.s);
+  hlBar.innerHTML=`<span>🖍 Bôi đen chữ trong ghi chú để tô sáng · lưu trên trình duyệt này</span>`+
+    (list.length?`<details><summary>${list.length} đoạn đã tô ở chương ${curCh}</summary><ol>${list.map(h=>
+      `<li><a href="#" data-id="${h.id}"><i class="dot hl-${h.c}"></i>${esc(h.t.length>110?h.t.slice(0,110)+"…":h.t)}</a></li>`).join("")}</ol>
+      <button class="btn ghost sm" id="hlClear">Xóa hết tô ở chương ${curCh}</button></details>`:"");
+  hlBar.querySelectorAll("a[data-id]").forEach(a=>a.onclick=e=>{ e.preventDefault();
+    const m=noteEl.querySelector(`mark.hl[data-id="${a.dataset.id}"]`); if(!m) return;
+    scrollTo({top:m.getBoundingClientRect().top+scrollY-120,behavior:"smooth"});
+    noteEl.querySelectorAll(`mark.hl[data-id="${a.dataset.id}"]`).forEach(x=>{x.classList.remove("flash");void x.offsetWidth;x.classList.add("flash");}); });
+  const c=hlBar.querySelector("#hlClear");
+  if(c) c.onclick=()=>{ if(confirm(`Xóa toàn bộ ${list.length} đoạn tô ở chương ${curCh}?`)){ hlList().forEach(h=>unpaint(h.id)); hlAll["c"+curCh]=[]; hlSave(); renderHlBar(); } };
+}
 pills.firstChild.click();
 
 /* ---------- quiz ---------- */
