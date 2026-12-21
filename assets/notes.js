@@ -241,14 +241,25 @@ c2: `
 
 
 <h3>4. Tài sản & quyền sở hữu</h3>
-<p>Tài sản = <b>vật, tiền, giấy tờ có giá, quyền tài sản</b> (Đ105). Bộ phận cơ thể người không phải tài sản.</p>
-<table><tr><th>Phân loại tài sản</th><th>Ghi nhớ</th></tr>
-<tr><td>Bất động sản / động sản</td><td><b>BĐS</b>: đất đai; nhà, công trình gắn liền với đất; tài sản khác gắn liền với đất, nhà, công trình. <b>Động sản</b>: tài sản không phải BĐS.</td></tr>
-<tr><td>Hiện có / hình thành trong tương lai</td><td>VD căn hộ đang xây là tài sản hình thành trong tương lai</td></tr>
-<tr><td>Phải đăng ký / không phải đăng ký quyền sở hữu</td><td>Ô tô, xe máy, nhà đất phải đăng ký</td></tr>
-<tr><td>Tự do / hạn chế / cấm lưu thông</td><td>Hạn chế: vàng miếng…; cấm: ma túy, vũ khí quân dụng</td></tr>
-<tr><td>Hoa lợi / lợi tức</td><td>Hoa lợi = sản vật tự nhiên tài sản mang lại (trái cây, con vật sinh ra); lợi tức = khoản lợi thu từ khai thác tài sản (tiền thuê nhà, lãi)</td></tr></table>
-<p><b>Phân loại vật</b>: vật chính – vật phụ; chia được – không chia được; tiêu hao – không tiêu hao; cùng loại – đặc định; vật đồng bộ.</p>
+<p>Tài sản = <b>vật, tiền, giấy tờ có giá, quyền tài sản</b> (Đ105).</p>
+<table><tr><th>Loại</th><th>Ví dụ</th><th>Bẫy</th></tr>
+<tr><td><b>Vật</b></td><td>Nhà, xe, điện thoại, con bò</td><td>Tiền cổ mua để sưu tầm là <b>vật</b>, không phải tiền</td></tr>
+<tr><td><b>Tiền</b></td><td>Tiền Việt Nam đang lưu hành</td><td></td></tr>
+<tr><td><b>Giấy tờ có giá</b></td><td>Cổ phiếu, trái phiếu, séc, hối phiếu, kỳ phiếu</td><td><b>Sổ đỏ, giấy đăng ký xe, CCCD không phải tài sản</b> – chỉ là giấy chứng nhận quyền; chính quyền đó mới là tài sản</td></tr>
+<tr><td><b>Quyền tài sản</b></td><td>Quyền sử dụng đất, quyền đòi nợ, quyền tài sản đối với quyền tác giả</td><td>Phải <b>trị giá được bằng tiền</b></td></tr></table>
+<p class="tip"><b>Bộ phận cơ thể người không phải tài sản.</b></p>
+<table><tr><th>Phân loại tài sản</th><th>Ghi nhớ & ví dụ</th></tr>
+<tr><td>Bất động sản / động sản (Đ107)</td><td><b>BĐS</b>: đất đai; nhà, công trình gắn liền với đất; tài sản khác gắn liền với đất, nhà, công trình (cây lâu năm trên đất, hệ thống điện nước âm tường); tài sản khác theo luật. <b>Động sản</b>: mọi tài sản không phải BĐS.<br>Bẫy: cây <b>đã chặt</b> → động sản; nhà lắp ghép <b>chưa gắn vào đất</b> → động sản; <b>xe máy, ô tô dù phải đăng ký vẫn là động sản</b>.</td></tr>
+<tr><td>Hiện có / hình thành trong tương lai (Đ108)</td><td>Căn hộ chung cư bán khi chưa xây xong; lúa sẽ thu hoạch vụ tới</td></tr>
+<tr><td>Phải đăng ký / không phải đăng ký quyền sở hữu</td><td>Nhà đất, ô tô, xe máy, tàu bay phải đăng ký; điện thoại, laptop thì không. Dùng ở: người 15–&lt;18 giao dịch <b>động sản phải đăng ký</b> cần người đại diện đồng ý; sơ đồ đòi lại tài sản (Đ167 động sản không đăng ký – Đ168 có đăng ký, BĐS)</td></tr>
+<tr><td>Tự do / hạn chế / cấm lưu thông</td><td>Tự do: gạo, quần áo. Hạn chế (cần giấy phép, điều kiện): vũ khí thể thao, thuốc gây nghiện dùng trong y tế, vàng miếng. Cấm: ma túy, vũ khí quân dụng → mua bán thì giao dịch <b>vô hiệu</b> (vi phạm điều cấm)</td></tr>
+<tr><td>Hoa lợi / lợi tức (Đ109)</td><td><b>Hoa lợi</b> = sản vật tự nhiên tài sản mang lại (trứng gà, bê con, trái cây). <b>Lợi tức</b> = khoản lợi thu được từ khai thác tài sản (tiền cho thuê nhà, lãi tiết kiệm). Mẹo: hoa lợi <b>tự sinh ra</b>, lợi tức do <b>con người khai thác</b> mà có.</td></tr></table>
+<table><tr><th>Phân loại vật</th><th>Ví dụ</th><th>Ý nghĩa</th></tr>
+<tr><td>Vật chính / vật phụ (Đ110)</td><td>Tivi – điều khiển; điện thoại – sạc</td><td>Giao vật chính thì phải giao kèm vật phụ, trừ có thỏa thuận khác</td></tr>
+<tr><td>Chia được / không chia được (Đ111)</td><td>Gạo, xăng / con trâu, chiếc xe</td><td>Vật không chia được mà cần chia thì trị giá thành tiền để chia</td></tr>
+<tr><td>Tiêu hao / không tiêu hao (Đ112)</td><td>Xăng, thức ăn / nhà, xe</td><td><b>Vật tiêu hao không thể là đối tượng của hợp đồng cho thuê, cho mượn</b></td></tr>
+<tr><td>Cùng loại / đặc định (Đ113)</td><td>10 kg gạo ST25 / bức tranh gốc, xe có số khung riêng</td><td>Vật cùng loại thay thế được; vật đặc định phải giao <b>đúng vật đó</b></td></tr>
+<tr><td>Vật đồng bộ (Đ114)</td><td>Bộ bàn ghế, đôi giày, bộ cờ vua</td><td>Thiếu một phần thì mất hoặc giảm giá trị → phải giao đủ bộ</td></tr></table>
 <p><b>Quyền đối với tài sản</b> = <b>quyền sở hữu</b> + <b>quyền khác</b> đối với tài sản.</p>
 <table><tr><th>Quyền năng (Đ158)</th><th>Nội dung</th></tr>
 <tr><td>Chiếm hữu</td><td>Nắm giữ, chi phối tài sản trực tiếp hoặc gián tiếp. Có căn cứ PL / không có căn cứ PL; ngay tình / không ngay tình.</td></tr>
@@ -260,12 +271,64 @@ c2: `
 <p><b>Quyền khác đối với tài sản (Đ159)</b>: quyền của chủ thể trực tiếp nắm giữ, chi phối tài sản thuộc sở hữu của người khác, gồm: <b>quyền đối với BĐS liền kề</b> (lối đi qua, cấp thoát nước…), <b>quyền hưởng dụng</b>, <b>quyền bề mặt</b>.</p>
 
 <h3>5. Giao dịch dân sự, đại diện, thời hạn – thời hiệu</h3>
-<p><b>Giao dịch dân sự (Đ116)</b> = <b>hợp đồng</b> hoặc <b>hành vi pháp lý đơn phương</b> (VD lập di chúc, hứa thưởng) làm phát sinh, thay đổi, chấm dứt quyền, nghĩa vụ dân sự.</p>
-<div class="flow"><div class="fstep"><b>Điều kiện có hiệu lực (Đ117)</b> – đủ cả 3 (+1):<br>a) Chủ thể có <b>NLPLDS, NLHVDS phù hợp</b> với giao dịch;<br>b) Chủ thể tham gia <b>hoàn toàn tự nguyện</b>;<br>c) Mục đích, nội dung <b>không vi phạm điều cấm</b> của luật, <b>không trái đạo đức xã hội</b>;<br>+ <b>Hình thức</b> chỉ là điều kiện có hiệu lực khi <b>luật có quy định</b>.</div></div>
-<p><b>Hình thức (Đ119)</b>: lời nói, văn bản hoặc hành vi cụ thể. Giao dịch điện tử dưới dạng thông điệp dữ liệu = <b>văn bản</b>. Luật buộc công chứng, chứng thực, đăng ký thì phải tuân theo.</p>
-<p><b>Giao dịch vô hiệu</b>: không tuân thủ điều kiện có hiệu lực → <b>không làm phát sinh, thay đổi, chấm dứt</b> quyền, nghĩa vụ từ thời điểm xác lập; các bên hoàn trả cho nhau những gì đã nhận.</p>
-<p><b>Đại diện</b>: cá nhân, pháp nhân (người đại diện) <b>nhân danh và vì lợi ích</b> của người khác (người được đại diện) xác lập, thực hiện giao dịch. Gồm <b>đại diện theo pháp luật</b> (cha mẹ với con chưa thành niên, giám đốc với công ty…) và <b>đại diện theo ủy quyền</b>.</p>
-<p><b>Thời hạn</b> = khoảng thời gian xác định từ thời điểm này đến thời điểm khác. <b>Thời hiệu</b> = thời hạn do <b>luật</b> quy định mà khi kết thúc thì phát sinh hậu quả pháp lý (được hưởng quyền, được miễn nghĩa vụ, mất quyền khởi kiện…).</p>
+<p><b>Giao dịch dân sự (Đ116)</b> = <b>hợp đồng</b> (từ 2 bên thỏa thuận: mua bán, thuê nhà) hoặc <b>hành vi pháp lý đơn phương</b> (chỉ cần ý chí 1 bên: lập di chúc, hứa thưởng, từ chối nhận di sản), làm phát sinh, thay đổi, chấm dứt quyền, nghĩa vụ dân sự.</p>
+<table><tr><th>Điều kiện có hiệu lực (Đ117)</th><th>Ví dụ vi phạm</th></tr>
+<tr><td>a) Chủ thể có <b>NLPLDS, NLHVDS phù hợp</b></td><td>Trẻ 10 tuổi tự bán xe máy của nhà</td></tr>
+<tr><td>b) <b>Hoàn toàn tự nguyện</b></td><td>Bị <b>lừa dối, đe dọa, cưỡng ép</b>, hoặc <b>nhầm lẫn</b></td></tr>
+<tr><td>c) Mục đích, nội dung <b>không vi phạm điều cấm, không trái đạo đức xã hội</b></td><td>Mua bán ma túy; hợp đồng thuê người đi đánh ghen</td></tr>
+<tr><td>k2) <b>Hình thức</b> – chỉ khi <b>luật có quy định</b></td><td>Chuyển nhượng nhà đất <b>không công chứng, chứng thực</b></td></tr></table>
+
+<h4>Điều kiện hình thức (Đ117 k2, Đ119, Đ129)</h4>
+<p><b>Nguyên tắc tự do hình thức</b>: lời nói, văn bản hoặc hành vi cụ thể (bỏ tiền vào máy bán nước). Email, tin nhắn điện tử (thông điệp dữ liệu) = <b>văn bản</b>. Phần lớn giao dịch (mua bánh mì, mua laptop, mua xe máy) không có điều kiện hình thức.</p>
+<table><tr><th>Giao dịch luật bắt buộc hình thức</th><th>Hình thức</th></tr>
+<tr><td>Chuyển nhượng, tặng cho, thế chấp <b>quyền sử dụng đất</b>; mua bán, tặng cho <b>nhà ở</b></td><td>Văn bản <b>có công chứng hoặc chứng thực</b>, và đăng ký</td></tr>
+<tr><td><b>Di chúc</b></td><td>Văn bản; di chúc miệng chỉ khi tính mạng bị đe dọa và đủ điều kiện (Đ629, 630)</td></tr>
+<tr><td><b>Hợp đồng lao động</b></td><td>Văn bản; HĐ dưới 1 tháng có thể bằng lời nói</td></tr></table>
+<div class="flow">
+<div class="fstep"><b>Vi phạm hình thức → nguyên tắc: vô hiệu (Đ129).</b></div>
+<div class="fstep"><b>Ngoại lệ "đã thực hiện ít nhất 2/3 nghĩa vụ"</b>: luật buộc văn bản mà văn bản không đúng quy định, hoặc buộc công chứng, chứng thực mà không làm, nhưng một bên/các bên đã thực hiện <b>ít nhất 2/3 nghĩa vụ</b> → theo yêu cầu, <b>Tòa công nhận hiệu lực</b> (không phải công chứng, chứng thực nữa).</div>
+<div class="fstep"><b>VD:</b> A bán nhà cho B bằng giấy viết tay. B đã trả <b>80%</b> tiền, A đổi ý → B yêu cầu Tòa công nhận → hợp đồng <b>có hiệu lực</b>. Nếu B mới trả <b>30%</b> → <b>vô hiệu</b>, hai bên hoàn trả.</div></div>
+
+<h4>Ngoại lệ của từng điều kiện</h4>
+<div class="card"><h4>a) Năng lực chủ thể (Đ125)</h4>
+<p>Giao dịch của người chưa thành niên, mất NLHVDS, khó khăn nhận thức, hạn chế NLHVDS → <b>Tòa tuyên vô hiệu khi người đại diện yêu cầu</b>. Không ai yêu cầu → vẫn có hiệu lực.</p>
+<p><b>Không bị tuyên vô hiệu (Đ125 k2)</b>:</p>
+<ul><li>Người <b>chưa đủ 6 tuổi</b>, người <b>mất NLHVDS</b> giao dịch đáp ứng <b>nhu cầu thiết yếu hằng ngày</b> (bé 5 tuổi mua bánh).</li>
+<li>Giao dịch <b>chỉ làm phát sinh quyền</b> hoặc <b>chỉ miễn trừ nghĩa vụ</b> cho họ (trẻ 10 tuổi được tặng 1 triệu).</li>
+<li>Được <b>chính người đó thừa nhận</b> sau khi thành niên / khôi phục NLHVDS (16 tuổi lén bán xe, đủ 18 xác nhận đồng ý).</li></ul>
+<p>Liên quan <b>Đ128</b>: người có NLHVDS nhưng <b>lúc giao dịch không nhận thức, làm chủ được hành vi</b> (say xỉn, bị chuốc thuốc) → được yêu cầu Tòa tuyên vô hiệu.</p></div>
+<div class="card"><h4>b) Tự nguyện (Đ124, 126, 127)</h4>
+<p>Nhầm lẫn, lừa dối, đe dọa, cưỡng ép → <b>vô hiệu theo yêu cầu của bên bị hại</b>; không yêu cầu thì vẫn có hiệu lực.</p>
+<ul><li><b>Nhầm lẫn (Đ126 k2)</b>: <b>không vô hiệu</b> nếu mục đích <b>đã đạt được</b> hoặc các bên <b>khắc phục ngay</b> (đưa nhầm size áo, đổi lại liền).</li>
+<li><b>Lừa dối</b> có thể do <b>bên kia hoặc người thứ ba</b>. <b>Đe dọa</b> có thể nhằm vào <b>người thân</b> ("không ký thì tao đánh con mày").</li>
+<li><b>Giả tạo (Đ124)</b>: giả tạo để <b>che giấu giao dịch khác</b> → giao dịch giả tạo vô hiệu, <b>giao dịch bị che giấu vẫn có hiệu lực</b> (trừ khi nó cũng vô hiệu). VD ký "tặng cho" để che mua bán nhà né thuế. Giả tạo để <b>trốn nghĩa vụ với người thứ ba</b> (bán giả nhà né thi hành án) → <b>vô hiệu</b>.</li></ul></div>
+<div class="card"><h4>c) Điều cấm, đạo đức xã hội (Đ123)</h4>
+<p><b>Vô hiệu tuyệt đối</b>: không cần ai yêu cầu, các bên <b>không thể đồng ý cho có hiệu lực</b>, <b>không giới hạn thời hiệu</b>.</p>
+<p>Ngoại lệ cần nhớ: <b>vô hiệu từng phần (Đ130)</b> – chỉ phần vi phạm vô hiệu. VD hợp đồng vay lãi 50%/năm: phần lãi <b>vượt 20%/năm</b> không có hiệu lực (Đ468), <b>hợp đồng vay vẫn có hiệu lực</b>.</p></div>
+<p class="tip"><b>Ngoại lệ chung – người thứ ba ngay tình (Đ133)</b>: giao dịch đầu vô hiệu vì bất kỳ lý do nào, nhưng tài sản đã chuyển cho người thứ ba ngay tình → giao dịch với người thứ ba có thể <b>vẫn có hiệu lực</b> (xem sơ đồ đòi lại tài sản, mục 6).</p>
+<table><tr><th></th><th>Vi phạm a, b, hình thức (Đ125–129)</th><th>Vi phạm c, giả tạo (Đ123, 124)</th></tr>
+<tr><td>Loại</td><td><b>Vô hiệu tương đối</b></td><td><b>Vô hiệu tuyệt đối</b></td></tr>
+<tr><td>Ai được yêu cầu</td><td>Chỉ người được luật bảo vệ (người đại diện, bên bị lừa, ép, nhầm)</td><td>Bất kỳ ai có quyền, lợi ích liên quan</td></tr>
+<tr><td>Không ai yêu cầu</td><td><b>Vẫn có hiệu lực</b></td><td>Vẫn vô hiệu</td></tr>
+<tr><td>Thời hiệu yêu cầu tuyên vô hiệu (Đ132)</td><td><b>2 năm</b>: từ ngày xác lập; bị lừa dối – từ khi <b>biết/phải biết</b>; bị đe dọa, cưỡng ép – từ khi <b>chấm dứt</b> đe dọa</td><td><b>Không giới hạn</b></td></tr></table>
+<p><b>Hậu quả giao dịch vô hiệu (Đ131)</b>: không làm phát sinh, thay đổi, chấm dứt quyền, nghĩa vụ <b>từ thời điểm xác lập</b>; các bên <b>hoàn trả</b> cho nhau những gì đã nhận.</p>
+<p class="tip">Bẫy: "Hình thức luôn là điều kiện có hiệu lực" → <b>Sai</b>. "Mọi giao dịch phải bằng văn bản" → <b>Sai</b>. "Vi phạm hình thức luôn vô hiệu" → <b>Sai</b> (quy tắc 2/3). "Mua xe máy, điện thoại bắt buộc công chứng" → <b>Sai</b>. "Giao dịch của người chưa thành niên luôn vô hiệu" → <b>Sai</b>. "Vi phạm điều cấm có thể có hiệu lực nếu các bên đồng ý" → <b>Sai</b>. "Bị lừa, quá 2 năm từ khi biết mới kiện thì Tòa vẫn tuyên vô hiệu" → <b>Sai</b> (hết thời hiệu).</p>
+
+<h4>Đại diện</h4>
+<p><b>Đại diện</b> = người đại diện <b>nhân danh và vì lợi ích</b> của người được đại diện xác lập, thực hiện giao dịch dân sự.</p>
+<table><tr><th>Đại diện theo pháp luật</th><th>Đại diện theo ủy quyền</th></tr>
+<tr><td>Do <b>luật quy định</b> hoặc <b>Tòa chỉ định</b></td><td>Do <b>các bên thỏa thuận</b> (hợp đồng, giấy ủy quyền)</td></tr>
+<tr><td>Cha mẹ với con chưa thành niên; người giám hộ; giám đốc theo điều lệ công ty</td><td>A ủy quyền B bán xe hộ; công ty ủy quyền nhân viên đi ký hợp đồng</td></tr></table>
+<p class="tip">Vượt <b>phạm vi đại diện</b> → phần vượt <b>không ràng buộc</b> người được đại diện, trừ khi họ đồng ý (Đ143). Người <b>từ đủ 15 đến chưa đủ 18</b> vẫn có thể là <b>người đại diện theo ủy quyền</b>, trừ khi luật yêu cầu giao dịch phải do người đủ 18 xác lập (Đ138 k3).</p>
+
+<h4>Thời hạn – thời hiệu</h4>
+<table><tr><th></th><th>Thời hạn</th><th>Thời hiệu</th></tr>
+<tr><td>Là gì</td><td>Khoảng thời gian từ thời điểm này đến thời điểm khác</td><td>Thời hạn <b>do luật quy định</b>, hết thì <b>phát sinh hậu quả pháp lý</b></td></tr>
+<tr><td>Ai định</td><td>Luật, Tòa <b>hoặc các bên thỏa thuận</b></td><td><b>Chỉ luật</b>, các bên <b>không được thỏa thuận</b> khác</td></tr>
+<tr><td>Ví dụ</td><td>Thuê nhà 1 năm; hẹn trả nợ trong 6 tháng</td><td>Khởi kiện tranh chấp hợp đồng 3 năm; chia di sản 30 năm (BĐS) / 10 năm (động sản)</td></tr></table>
+<p><b>4 loại thời hiệu (Đ150)</b>: ① <b>hưởng quyền dân sự</b> (chiếm hữu ngay tình, liên tục, công khai 10 năm động sản / 30 năm BĐS → thành chủ sở hữu, Đ236); ② <b>miễn trừ nghĩa vụ dân sự</b>; ③ <b>khởi kiện</b> (hết thì mất quyền khởi kiện); ④ <b>yêu cầu giải quyết việc dân sự</b>.</p>
+<p class="tip">Tòa <b>chỉ áp dụng thời hiệu khi một bên yêu cầu</b>, trước khi Tòa cấp sơ thẩm ra bản án (Đ149 k2) – Tòa không tự áp dụng.</p>
+
 
 <h3>6. ⭐ ĐÒI LẠI TÀI SẢN – giải từng bước (theo slide)</h3>
 <p>Mọi câu đòi lại tài sản đều xoay quanh 2 khái niệm về <b>chiếm hữu</b> của người đang giữ tài sản:</p>
