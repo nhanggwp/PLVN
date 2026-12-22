@@ -1295,7 +1295,8 @@ c4: `
 <div class="fstep"><b>A. Phạm nhiều tội, xét xử 1 lần (Đ55)</b>: cộng các án (đổi CTKGG ra tù) → áp trần 30 → trừ tạm giam.<br>VD câu 232: 3 năm CTKGG (=1 năm) + 15 = 16 → trừ 4 tháng tạm giam = <b>15n8t</b>.</div>
 <div class="fstep"><b>B. Tội CŨ – Đ56 k1</b> (bị xét xử về tội đã phạm <b>trước</b> khi có bản án đang chấp hành): B1 quyết định HP tội đang xét xử → B2 tổng hợp theo Đ55 → B3 trừ thời gian đã chấp hành.<br><span class="formula">min(Án 1 + Án 2, 30) − thời gian đã chấp hành án 1</span><br>VD slide: A 5 năm tù (cướp), chấp hành 3 năm, bị xử tội giết người phạm trước đó 8 năm → (5 + 8) − 3 = <b>10 năm</b>. VD câu 245: 15n7t + 18 = 33n7t → 30 → − 1n2t = <b>28n10t</b>.</div>
 <div class="fstep"><b>C. Tội MỚI – Đ56 k2</b> (phạm tội trong khi đang chấp hành): B1 quyết định HP tội mới → B2 tổng hợp với <b>phần chưa chấp hành</b> của án trước.<br><span class="formula">min((Án 1 − đã chấp hành) + Án 2, 30)</span><br>VD slide: B 10 năm (lừa đảo), chấp hành 3 năm thì giết người, bị 6 năm → (10 − 3) + 6 = <b>13 năm</b>. VD câu 233: (20 − 3) + 15 = 32 → <b>30</b>.</div>
-<div class="fstep"><b>D. Đang hưởng án treo mà bị xét xử tội khác</b>: buộc chấp hành <b>mức án tù</b> của bản án treo (không lấy thời gian thử thách, không trừ thời gian thử thách đã qua) + án mới; tạm giam trước đó được trừ.<br>VD câu 206: 2n9t + (2 năm CTKGG = 8 tháng) = <b>3n5t</b>.</div></div>
+<div class="fstep"><b>D. Đang hưởng án treo mà phạm tội MỚI</b> (trong thời gian thử thách, slide 129, k5 Đ65): buộc chấp hành <b>mức án tù</b> của bản án treo (không lấy thời gian thử thách, không trừ thời gian thử thách đã qua) + án mới; tạm giam trước đó được trừ (slide 127, 134).<br>VD câu 221: 2n6t + (2 năm CTKGG = 8 tháng) + 3 năm = <b>6n2t</b>; câu 243 trừ thêm 45 ngày tạm giam → <b>6 năm 15 ngày</b>.</div>
+<div class="fstep"><b>E. Đang hưởng án treo mà bị xét xử tội CŨ</b> (làm <b>trước</b> khi được hưởng án treo, slide 131, Điều 7 NQ 02/2018/NQ-HĐTP): <b>KHÔNG tổng hợp</b> → <b>chấp hành đồng thời 2 bản án</b>.<br>VD câu 206 → "Chấp hành đồng thời 2 bản án"; câu 234 → "Không tổng hợp hình phạt của Y và bản án treo của X". Bẫy: cộng như trường hợp D (3n5t, 5 năm).</div></div>
 
 <h3>12. Án treo</h3>
 <p><b>Án treo</b> = biện pháp <b>miễn chấp hành hình phạt tù có điều kiện</b>, áp dụng với người bị phạt tù <b>không quá 3 năm</b>, căn cứ nhân thân và tình tiết giảm nhẹ, xét thấy không cần bắt chấp hành hình phạt tù.</p>
@@ -1308,7 +1309,8 @@ c4: `
 <p><b>Không được hưởng án treo</b>: người phạm tội bỏ trốn đã bị truy nã; người được hưởng án treo <b>phạm tội mới</b> trong thời gian thử thách; người đang hưởng án treo bị xét xử về tội khác thực hiện trước đó; người bị xét xử cùng lúc về <b>nhiều tội</b> hoặc phạm tội <b>nhiều lần</b> (trừ người dưới 18 tuổi); <b>tái phạm, tái phạm nguy hiểm</b>.</p>
 <ul><li><b>Thời gian thử thách</b> = <b>2 lần mức án tù</b>, không dưới <b>1 năm</b>, không quá <b>5 năm</b>. VD: 3 năm tù cho hưởng án treo → 3 × 2 = 6 nhưng tối đa 5 → thử thách <b>5 năm</b>.</li>
 <li>Thời gian đã tạm giữ, tạm giam <b>không trừ</b> vào mức án để tính thời gian thử thách; chỉ được trừ khi sau này bị buộc chấp hành hình phạt tù.</li>
-<li>Phạm tội mới trong thời gian thử thách → Tòa quyết định hình phạt tội mới và <b>tổng hợp với hình phạt tù của bản án treo</b> theo Đ55, Đ56.</li></ul>
+<li>Phạm tội mới trong thời gian thử thách → Tòa quyết định hình phạt tội mới và <b>tổng hợp với hình phạt tù của bản án treo</b> theo Đ55, Đ56.</li>
+<li>Bị phát hiện <b>tội làm trước</b> khi được hưởng án treo → <b>không tổng hợp</b>, chấp hành <b>đồng thời 2 bản án</b> (slide 131).</li></ul>
 
 <h3>13. Miễn, hoãn, tạm đình chỉ chấp hành hình phạt – xóa án tích</h3>
 <table><tr><th>Chế định</th><th>Nội dung</th></tr>
