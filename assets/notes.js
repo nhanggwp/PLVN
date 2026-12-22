@@ -785,6 +785,22 @@ c3: `
 <p><b>Vì sao luật bắt như vậy?</b> Để công ty không ký HĐ ngắn hạn liên tục, giữ NLĐ trong tình trạng bấp bênh mãi. Ký 2 lần rồi mà vẫn cần người thì phải cho họ <b>ổn định lâu dài</b>.</p>
 <p class="tip">Bẫy: "Tên là 'hợp đồng dịch vụ' thì không phải HĐLĐ" → sai (xem nội dung). "HĐ 2 tuần với người giúp việc nhà được nói miệng" → sai. "HĐ xác định thời hạn tối đa 48 tháng" → sai (36). "Hết hạn, quá 30 ngày không ký thì HĐ chấm dứt" → sai (thành không xác định thời hạn). "Được ký HĐ xác định thời hạn tối đa 3 lần" → sai (2 lần). "Làm bán thời gian thì không cần HĐLĐ" → sai. "BLLĐ 2019 có 3 loại HĐLĐ" → sai (2 loại).</p>
 
+<div class="card"><h4>🔗 Các quy định này liên quan với nhau thế nào?</h4>
+<p>Mục 3, 4, 6 trông như nhiều quy định rời rạc, nhưng thật ra chỉ xoay quanh <b>4 ý tưởng</b>. Nắm 4 ý này thì gặp câu lạ vẫn tự suy ra được.</p>
+<table><tr><th>Ý tưởng chung</th><th>Các quy định thể hiện nó</th><th>Câu</th></tr>
+<tr><td><b>① Xem nội dung, không xem tên, không xem giấy</b><br>Có <b>trả lương</b> + <b>chịu quản lý</b> → là quan hệ lao động</td><td>"Hợp đồng cộng tác viên", "hợp đồng dịch vụ" mà có chấm công, lương tháng → vẫn là HĐLĐ · Phụ quán cơm không ký giấy → vẫn có quan hệ lao động · Part-time theo ca → vẫn phải ký HĐLĐ · Định nghĩa NLĐ không có chữ "hợp đồng"</td><td>160, 166, 176, 184, 197, 201</td></tr>
+<tr><td><b>② Công ty im lặng mà vẫn cho làm = chấp nhận giữ người</b></td><td>Hết <b>thử việc</b>, không báo kết quả, vẫn cho làm → coi như <b>đạt</b> · HĐ xác định thời hạn <b>hết hạn</b>, vẫn cho làm, quá <b>30 ngày</b> không ký → thành <b>không xác định thời hạn</b></td><td>154, 165, 172, 177, 183, 195</td></tr>
+<tr><td><b>③ Chống lách luật bằng hợp đồng ngắn</b></td><td>Bỏ <b>HĐ mùa vụ</b>, chỉ còn 2 loại · HĐ xác định thời hạn tối đa <b>36 tháng</b>, ký tối đa <b>2 lần</b> · Thử việc chỉ <b>1 lần</b>, HĐ <b>dưới 1 tháng</b> không thử việc · Hết học nghề đủ điều kiện → <b>phải</b> ký HĐLĐ</td><td>161, 164, 167, 191</td></tr>
+<tr><td><b>④ Bảo vệ bên yếu hơn</b></td><td>3 trường hợp dưới 1 tháng vẫn phải viết giấy: <b>Nhóm – Nhỏ – Nhà</b> · NLĐ nghỉ <b>không cần lý do</b>, công ty cho nghỉ <b>phải có căn cứ</b> · Đ37: không được cho nghỉ người đang ốm, đang nghỉ phép, mang thai, nuôi con dưới 12 tháng · Lương thử việc ≥ <b>85%</b></td><td>157, 163, 175, 178, 187, 194</td></tr></table>
+<h4>Một người lao động đi qua các quy định theo thứ tự</h4>
+<div class="flow">
+<div class="fstep"><b>Học nghề / tập nghề</b> (hợp đồng đào tạo nghề, tập nghề ≤ 3 tháng) → hết thời gian, đủ điều kiện → <b>phải ký HĐLĐ</b></div>
+<div class="fstep"><b>Thử việc</b> (1 lần, 180/60/30/6 ngày, lương ≥ 85%) → hết hạn: báo đạt / không đạt · <b>im lặng mà vẫn cho làm = đạt</b> (ý ②)</div>
+<div class="fstep"><b>HĐ xác định thời hạn lần 1</b> (≤ 36 tháng; từ 1 tháng trở lên phải văn bản; không có văn bản vẫn là HĐLĐ – ý ①)</div>
+<div class="fstep">Hết hạn mà vẫn làm → trong <b>30 ngày</b> ký mới; quá 30 ngày không ký → <b>không xác định thời hạn</b> (ý ②)</div>
+<div class="fstep"><b>HĐ xác định thời hạn lần 2</b> → hết hạn mà vẫn giữ người → lần 3 <b>bắt buộc không xác định thời hạn</b> (ý ③)</div>
+<div class="fstep"><b>Chấm dứt</b>: hết hạn, thỏa thuận, NLĐ đơn phương (báo trước), công ty đơn phương (căn cứ + báo trước + không rơi Đ37), sa thải… (ý ④)</div></div></div>
+
 <h3>5. Giao kết, thực hiện HĐLĐ</h3>
 <table><tr><th>Nội dung</th><th>Quy định</th></tr>
 <tr><td>Chủ thể bên NLĐ</td><td>Công dân VN <b>đủ 15 tuổi</b> trở lên có năng lực hành vi; người nước ngoài phải đáp ứng điều kiện luật định. NLĐ <b>trực tiếp</b> giao kết</td></tr>
