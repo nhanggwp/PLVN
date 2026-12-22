@@ -46,9 +46,9 @@ c1: `
 <li><b>Chính phủ – chức năng</b>: tổ chức thi hành HP và PL; hoạch định chính sách quốc gia, trình dự án luật, pháp lệnh.</li>
 <li><b>HĐND</b>: là cơ quan <b>duy nhất ở địa phương do cử tri trực tiếp bầu</b>, đại diện tiêu biểu nhất cho ý chí Nhân dân địa phương; quyết định vấn đề quan trọng của địa phương, giám sát việc tuân theo HP, PL và hoạt động của CQNN ở địa phương. Nhiệm kỳ <b>5 năm</b>. Hoạt động theo <b>chế độ hội nghị</b>, quyết định theo <b>đa số</b>.</li>
 <li><b>UBND</b>: do <b>HĐND cùng cấp bầu</b>; chịu trách nhiệm trước Nhân dân địa phương, <b>HĐND cùng cấp</b> và <b>cơ quan hành chính NN cấp trên</b>. Hoạt động theo <b>chế độ tập thể</b>, quyết định theo đa số, đồng thời đề cao thẩm quyền của <b>Chủ tịch UBND</b>. Nhiệm kỳ theo HĐND; HĐND hết nhiệm kỳ thì UBND tiếp tục làm việc đến khi HĐND khóa mới bầu UBND mới.</li>
-<li><b>Sơ đồ BMNN (từ 2025)</b>: Trung ương – <b>cấp tỉnh – cấp xã</b> (chính quyền địa phương 2 cấp). TAND: TANDTC (có Tòa phúc thẩm tại Hà Nội, Đà Nẵng, TP.HCM) → TAND cấp tỉnh → TAND khu vực; Tòa án quân sự (trung ương, quân khu, khu vực); tòa án chuyên biệt. VKSND: tối cao → cấp tỉnh → khu vực; VKS quân sự.</li>
+<li><b>Sơ đồ BMNN (từ 2025)</b>: Trung ương – <b>cấp tỉnh – cấp xã</b> (chính quyền địa phương 2 cấp). TAND: TANDTC (có Tòa phúc thẩm tại Hà Nội, Đà Nẵng, TP.HCM) → TAND cấp tỉnh → TAND khu vực; Tòa án quân sự (trung ương, quân khu, khu vực); tòa án chuyên biệt. VKSND: tối cao → cấp tỉnh → khu vực; VKS quân sự.<br><i>Bẫy:</i> từ 1/7/2025 <b>không còn TAND/VKSND cấp cao và cấp huyện</b> (cấp cao → Tòa phúc thẩm của TANDTC; cấp huyện → TAND khu vực). Phương án có "cấp cao", "cấp huyện" là cấu trúc cũ.</li>
 <li><b>Cơ quan hiến định độc lập</b>: <b>Hội đồng bầu cử quốc gia</b> và <b>Kiểm toán nhà nước</b>.</li>
-<li><b>Hệ thống chính trị</b> = Nhà nước, Đảng, các đoàn thể, tổ chức chính trị – xã hội hoạt động trong khuôn khổ pháp luật. <b>MTTQ</b> = tổ chức <b>liên minh chính trị, liên hiệp tự nguyện</b> của tổ chức chính trị, tổ chức chính trị – xã hội, tổ chức xã hội và cá nhân tiêu biểu trong các giai cấp, tầng lớp, dân tộc, tôn giáo, người Việt Nam ở nước ngoài.</li>
+<li><b>Hệ thống chính trị</b> = Nhà nước, Đảng, các đoàn thể, tổ chức chính trị – xã hội hoạt động trong khuôn khổ pháp luật. <b>MTTQ</b> = tổ chức <b>liên minh chính trị, liên hiệp tự nguyện</b> của tổ chức chính trị, tổ chức chính trị – xã hội, tổ chức xã hội và cá nhân tiêu biểu trong các giai cấp, tầng lớp, dân tộc, tôn giáo, người Việt Nam ở nước ngoài; là <b>cơ sở chính trị của chính quyền Nhân dân</b>, giám sát và phản biện xã hội. <b>5 tổ chức chính trị – xã hội</b> trực thuộc MTTQ: <b>Công đoàn VN, Hội Nông dân VN, Đoàn TNCS HCM, Hội LHPN VN, Hội Cựu chiến binh VN</b>.</li>
 </ul>
 
 
@@ -102,6 +102,8 @@ c1: `
 <tr><td>Đoàn Chủ tịch UBTW MTTQ</td><td>Nghị quyết liên tịch (cùng UBTVQH hoặc Chính phủ)</td></tr></table>
 <p class="tip">Bảng trong slide ghi Tổng KTNN ban hành "Quyết định", nhưng Đ4 của Luật ghi <b>Thông tư</b>. Khi làm bài, theo Đ4.</p>
 <p>Không phải VBQPPL: văn bản của Đảng, điều lệ tổ chức xã hội, nội quy doanh nghiệp, <b>công văn</b>, bản án.</p>
+<p><b>Mối liên hệ giữa các VBQPPL</b>: ① về <b>hiệu lực pháp lý</b> – xếp theo trật tự thứ bậc từ cao xuống thấp (Hiến pháp cao nhất, văn bản dưới luật thấp hơn văn bản luật); ② về <b>nội dung</b> – phải thống nhất, không chồng chéo, xung đột giữa ngành luật, chế định, quy phạm.</p>
+<p><b>Hiệu lực của VBQPPL</b> theo 3 mặt: <b>thời gian</b> (từ lúc bắt đầu áp dụng đến khi chấm dứt), <b>không gian</b> (phạm vi lãnh thổ tác động), <b>đối tượng</b> (cá nhân, tổ chức chịu tác động).</p>
 
 <h3>7. Cơ cấu quy phạm pháp luật ⭐</h3>
 <table><tr><th>Bộ phận</th><th>Trả lời câu hỏi</th><th>Dấu hiệu chữ</th></tr>
@@ -122,7 +124,27 @@ c1: `
 <tr><td>Kỷ luật (lao động)</td><td>Khiển trách, kéo dài nâng lương ≤ 6 tháng, cách chức, sa thải, bồi hoàn chi phí đào tạo…</td></tr></table>
 <p>Ngoài chế tài, NN còn dùng <b>biện pháp tác động khác</b> để bảo đảm thực hiện: khen thưởng, khuyến khích vật chất – tinh thần, biện pháp pháp lý bất lợi nhưng không mang tính trừng phạt.</p>
 <p>Ví dụ trong slide: Đ155 BLHS ("Người nào xúc phạm nghiêm trọng nhân phẩm… thì bị phạt…") → GĐ + CT; Đ19 k1 Luật HN&GĐ ("Vợ chồng có nghĩa vụ thương yêu, chung thủy…") → GĐ + QĐ; Đ33 HP ("Mọi người có quyền tự do kinh doanh trong ngành nghề PL không cấm") → GĐ + QĐ; Đ168 BLHS (cướp tài sản, tù 3–10 năm) → GĐ + CT.</p>
-<p class="tip">Một điều luật không nhất thiết đủ 3 bộ phận; một QPPL có thể nằm ở nhiều điều luật.</p>`,
+<p class="tip">Một điều luật không nhất thiết đủ 3 bộ phận; một QPPL có thể nằm ở nhiều điều luật.</p>
+
+<h3>8. Quan hệ pháp luật</h3>
+<p><b>Quan hệ pháp luật (QHPL)</b> = quan hệ xã hội được <b>pháp luật điều chỉnh</b>.</p>
+<ul><li><b>Đặc điểm</b>: có <b>tính ý chí</b>; có <b>cơ cấu chủ thể</b> nhất định; nội dung là <b>quyền và nghĩa vụ pháp lý</b> của chủ thể; được <b>Nhà nước bảo đảm</b> thực hiện.</li>
+<li><b>Phân loại</b>: theo ngành luật (hình sự, dân sự, hành chính…); theo nội dung (QHPL <b>nội dung</b> và QHPL <b>hình thức</b>, tức thủ tục, tố tụng).</li></ul>
+<table><tr><th>Chủ thể QHPL cần</th><th>Nội dung</th></tr>
+<tr><td><b>Năng lực pháp luật</b></td><td>Khả năng <b>được hưởng</b> quyền và nghĩa vụ pháp lý. Có từ khi <b>sinh ra</b>, chấm dứt khi <b>chết</b></td></tr>
+<tr><td><b>Năng lực hành vi</b></td><td>Khả năng <b>bằng chính hành vi của mình</b> thực hiện quyền, nghĩa vụ và tự chịu trách nhiệm. Với cá nhân xét theo <b>độ tuổi, khả năng nhận thức, sức khỏe – thể lực</b></td></tr></table>
+<p class="tip">Năng lực pháp luật là <b>điều kiện cần</b>, năng lực hành vi là <b>điều kiện đủ</b>. Chỉ có năng lực pháp luật thì không tự mình chủ động tham gia QHPL được. Chủ thể gồm <b>cá nhân</b> và <b>pháp nhân</b> (Đ74 BLDS).</p>
+<p><b>Sự kiện pháp lý</b> = điều kiện, hoàn cảnh, tình huống được dự liệu trong QPPL, khi xảy ra thì làm <b>phát sinh, thay đổi hoặc chấm dứt</b> QHPL. VD: sinh ra (phát sinh quan hệ cha mẹ – con), kết hôn, người để lại di sản chết (phát sinh thừa kế).</p>
+
+<h3>9. Thực hiện pháp luật – vi phạm pháp luật – trách nhiệm pháp lý</h3>
+<p><b>Thực hiện pháp luật</b> = quá trình hoạt động có mục đích, đưa quy định pháp luật vào cuộc sống, thành <b>hành vi thực tế hợp pháp</b>. Đặc điểm: là hành vi hợp pháp; đưa QPPL vào thực tiễn; do nhiều chủ thể, nhiều cách thức khác nhau.</p>
+<p><b>Vi phạm pháp luật</b> = hành vi nguy hiểm cho xã hội, trái pháp luật, có lỗi, do người có năng lực hành vi thực hiện, xâm hại quan hệ xã hội được NN bảo vệ. <b>4 dấu hiệu</b>:</p>
+<ol class="steps"><li>Là <b>hành vi xác định</b> (hành động hoặc không hành động), nguy hiểm cho xã hội. Suy nghĩ chưa thể hiện ra ngoài thì không vi phạm.</li>
+<li><b>Trái pháp luật</b>: làm việc pháp luật <b>cấm</b>; dùng quyền <b>vượt quá giới hạn</b> (VD vượt quá phòng vệ chính đáng); <b>không làm nghĩa vụ</b> bắt buộc.</li>
+<li>Có <b>lỗi</b> (cố ý hoặc vô ý).</li>
+<li>Do người có <b>năng lực hành vi pháp lý</b> thực hiện.</li></ol>
+<p><b>Trách nhiệm pháp lý</b> = Nhà nước bằng <b>ý chí đơn phương</b> buộc chủ thể vi phạm gánh chịu hậu quả bất lợi, biện pháp cưỡng chế quy định ở bộ phận <b>chế tài</b>. <b>4 loại</b>: hình sự, hành chính, dân sự, kỷ luật.</p>
+<p class="tip">Chuỗi để nhớ: <b>QPPL</b> (giả định – quy định – chế tài) → <b>QHPL</b> phát sinh khi có <b>sự kiện pháp lý</b> → làm đúng = <b>thực hiện PL</b>; làm sai = <b>vi phạm PL</b> → bị áp <b>chế tài</b> = <b>trách nhiệm pháp lý</b>.</p>`,
 
 c2: `
 <h2>Chương 2 · Pháp luật dân sự</h2>
