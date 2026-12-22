@@ -796,6 +796,34 @@ c3: `
 <tr><td>Sửa đổi, bổ sung (Đ33)</td><td>Báo bên kia trước <b>ít nhất 03 ngày làm việc</b>. Thỏa thuận được → ký <b>phụ lục</b> hoặc <b>HĐ mới</b>. Không thỏa thuận được → <b>tiếp tục HĐ cũ</b></td></tr>
 <tr><td>Phụ lục HĐLĐ (Đ22)</td><td>Là bộ phận của HĐLĐ, hiệu lực như HĐLĐ. Được chi tiết, sửa đổi, bổ sung một số điều khoản nhưng <b>không được sửa thời hạn</b> HĐ. Phụ lục hiểu khác HĐ → <b>theo HĐ</b></td></tr>
 <tr><td>Thực hiện HĐ</td><td><b>Do chính NLĐ</b> thực hiện; địa điểm theo HĐ; trên cơ sở tự nguyện; đúng HĐ, pháp luật, thỏa ước. Có <b>tạm thời điều chuyển</b> sang việc khác (Đ29) và <b>tạm hoãn</b> HĐ (Đ30, 31)</td></tr></table>
+<div class="card"><h4>Tạm thời điều chuyển (Đ29) và tạm hoãn HĐ (Đ30, 31)</h4>
+<p>Ví dụ chung: <b>chị Ngân</b>, nhân viên kinh doanh Công ty Phát Đạt, HĐ 2 năm, lương 12 triệu, làm ở chi nhánh Quận 1. HĐ phải <b>do chính NLĐ</b> làm (Đ28): chị Ngân nhờ em gái đi làm thay 1 tuần → <b>không được</b>.</p>
+<h4>Tạm thời điều chuyển sang công việc khác (Đ29)</h4>
+<p>VD: kho hàng bị <b>ngập do mưa bão</b>, công ty tạm chuyển chị Ngân xuống <b>kiểm kê, phân loại hàng</b> trong 3 tuần.</p>
+<table><tr><th>Quy định <span class="tag">chi tiết ngoài slide</span></th><th>Trong ví dụ</th></tr>
+<tr><td>Chỉ khi có lý do: <b>thiên tai, hỏa hoạn, dịch bệnh</b>, áp dụng biện pháp ngăn ngừa tai nạn lao động, bệnh nghề nghiệp, <b>sự cố điện, nước</b>, hoặc <b>nhu cầu sản xuất, kinh doanh</b> (nêu trong nội quy)</td><td>Bão ngập kho ✅</td></tr>
+<tr><td>Tối đa <b>60 ngày làm việc cộng dồn trong 1 năm</b>, trừ khi NLĐ đồng ý bằng văn bản</td><td>3 tuần ✅</td></tr>
+<tr><td>Báo trước <b>ít nhất 03 ngày làm việc</b> (nói rõ thời hạn, công việc mới)</td><td>Công ty phải báo chị Ngân trước</td></tr>
+<tr><td>Lương việc mới thấp hơn → <b>giữ lương cũ 30 ngày làm việc</b> đầu; sau đó ít nhất <b>85%</b> lương cũ, không thấp hơn lương tối thiểu</td><td>Chị vẫn nhận 12 triệu</td></tr>
+<tr><td>NLĐ <b>không đồng ý</b> làm quá 60 ngày mà phải ngừng việc → NSDLĐ trả <b>lương ngừng việc</b></td><td></td></tr></table>
+<h4>Tạm hoãn thực hiện HĐ (Đ30, 31)</h4>
+<p>HĐ bị <b>"đóng băng"</b>: NLĐ tạm không làm, công ty tạm không trả lương và quyền lợi (trừ khi thỏa thuận khác), nhưng <b>HĐ không chấm dứt</b>.</p>
+<table><tr><th>Ví dụ</th><th>Lý do tạm hoãn</th></tr>
+<tr><td>Anh Tuấn (em trai chị Ngân, cùng công ty) <b>đi nghĩa vụ quân sự</b> 2 năm</td><td>Thực hiện nghĩa vụ quân sự, dân quân tự vệ</td></tr>
+<tr><td>Nhân viên bị <b>tạm giam</b> để điều tra</td><td>Bị tạm giữ, tạm giam</td></tr>
+<tr><td>Nhân viên bị đưa vào trường giáo dưỡng, cơ sở cai nghiện bắt buộc</td><td>Áp dụng biện pháp xử lý hành chính</td></tr>
+<tr><td>Lao động nữ mang thai, bác sĩ yêu cầu nghỉ</td><td>Mang thai (Đ138)</td></tr>
+<tr><td>Chị Ngân xin <b>nghỉ 6 tháng đi du học ngắn hạn</b>, công ty đồng ý</td><td><b>Hai bên thỏa thuận</b></td></tr></table>
+<div class="flow">
+<div class="fstep"><b>Hết tạm hoãn (Đ31)</b>: trong <b>15 ngày</b>, NLĐ <b>phải có mặt</b> để làm lại; NSDLĐ <b>phải nhận lại</b> nếu HĐ còn thời hạn</div>
+<div class="fstep">Anh Tuấn xuất ngũ mà <b>quá 15 ngày</b> không quay lại → công ty được <b>đơn phương chấm dứt, không cần báo trước</b> (Đ36 điểm d – chính là "anh D" ở mục 6)</div></div>
+<table><tr><th></th><th>Tạm điều chuyển (Đ29)</th><th>Tạm hoãn (Đ30)</th></tr>
+<tr><td>NLĐ có đi làm không?</td><td>✅ Có, nhưng làm <b>việc khác</b></td><td>❌ Không làm</td></tr>
+<tr><td>Có lương không?</td><td>✅ Có (giữ lương cũ 30 ngày, sau đó ≥ 85%)</td><td>❌ Không (trừ thỏa thuận)</td></tr>
+<tr><td>Ai quyết định?</td><td><b>NSDLĐ</b> (khi có lý do luật định)</td><td>Theo <b>sự kiện luật định</b> hoặc <b>hai bên thỏa thuận</b></td></tr>
+<tr><td>HĐ có chấm dứt không?</td><td>❌ Không</td><td>❌ Không</td></tr></table>
+<p class="tip">Bẫy: "Trong thời gian tạm hoãn, HĐLĐ chấm dứt" → sai (chỉ tạm dừng). "Công ty được điều chuyển NLĐ sang việc khác bất cứ lúc nào" → sai (phải có lý do, tối đa 60 ngày làm việc/năm, báo trước 3 ngày làm việc). "NLĐ được nhờ người khác làm thay" → sai. "Hết tạm hoãn, NLĐ có 30 ngày để quay lại" → sai (<b>15 ngày</b>).</p></div>
+
 <div class="card"><h4>NSDLĐ không được làm khi giao kết, thực hiện HĐ (Đ17) <span class="tag">ngoài slide – đọc thêm</span></h4>
 <p>① <b>Giữ bản chính</b> giấy tờ tùy thân, văn bằng, chứng chỉ của NLĐ; ② yêu cầu NLĐ <b>đặt cọc</b> bằng tiền hoặc tài sản để bảo đảm thực hiện HĐ; ③ buộc NLĐ làm việc <b>để trả nợ</b>. Câu 155, 174 hỏi đúng ý ①.</p></div>
 
