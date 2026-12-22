@@ -139,7 +139,7 @@ function renderHlBar(){
     scrollTo({top:m.getBoundingClientRect().top+scrollY-120,behavior:"smooth"});
     noteEl.querySelectorAll(`mark.hl[data-id="${a.dataset.id}"]`).forEach(x=>{x.classList.remove("flash");void x.offsetWidth;x.classList.add("flash");}); });
   const c=hlBar.querySelector("#hlClear");
-  if(c) c.onclick=()=>{ if(confirm(`Xóa toàn bộ ${list.length} đoạn tô ở chương ${curCh}?`)){ hlList().forEach(h=>unpaint(h.id)); hlAll["c"+curCh]=[]; hlSave(); renderHlBar(); } };
+  if(c) c.onclick=()=>askTwice(c,`Bấm lần nữa để xóa ${list.length} đoạn tô`,()=>{ hlList().forEach(h=>unpaint(h.id)); hlAll["c"+curCh]=[]; hlSave(); renderHlBar(); });
 }
 pills.firstChild.click();
 
@@ -154,7 +154,13 @@ function fillTopics(){
 fCh.onchange=()=>{fillTopics();build();}; fTopic.onchange=build;
 $("#fShuffle").onchange=build; $("#fWrong").onchange=build;
 $("#start").onclick=()=>{build(); idx=list.findIndex(q=>!hist[q.id]); if(idx<0) idx=0; render();};
-$("#reset").onclick=()=>{ if(confirm("Xóa toàn bộ lịch sử làm bài?")){ hist={}; store.set(hist); build(); } };
+$("#reset").onclick=e=>askTwice(e.currentTarget,"Bấm lần nữa để xóa lịch sử",()=>{ hist={}; store.set(hist); build(); });
+/* hỏi xác nhận ngay trên nút (không dùng confirm() vì một số trình duyệt nhúng tự bấm Hủy) */
+function askTwice(btn,msg,yes){
+  if(btn.dataset.armed){ clearTimeout(btn._t); btn.textContent=btn.dataset.label; delete btn.dataset.armed; btn.classList.remove("danger"); yes(); return; }
+  btn.dataset.label=btn.textContent; btn.dataset.armed=1; btn.textContent=msg; btn.classList.add("danger");
+  btn._t=setTimeout(()=>{ if(btn.dataset.armed){ btn.textContent=btn.dataset.label; delete btn.dataset.armed; btn.classList.remove("danger"); } },4000);
+}
 
 function build(){
   const c=+fCh.value, t=fTopic.value, onlyWrong=$("#fWrong").checked;

@@ -173,3 +173,4 @@ mark.hl.flash{animation:hlflash 1.4s ease}
 .hlbar a:hover{text-decoration:underline}
 .hlbar .dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:middle}
 .btn.sm{padding:6px 12px;font-size:13px}
+.btn.danger,.btn.ghost.danger{background:#e5484d;color:#fff;border-color:#e5484d}
