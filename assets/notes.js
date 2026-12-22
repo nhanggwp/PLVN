@@ -119,6 +119,10 @@ c1: `
 <p class="tip">Bảng trong slide ghi Tổng KTNN ban hành "Quyết định", nhưng Đ4 của Luật ghi <b>Thông tư</b>. Khi làm bài, theo Đ4.</p>
 <p>Không phải VBQPPL: văn bản của Đảng, điều lệ tổ chức xã hội, nội quy doanh nghiệp, <b>công văn</b>, bản án.</p>
 <p><b>Mối liên hệ giữa các VBQPPL</b>: ① về <b>hiệu lực pháp lý</b> – xếp theo trật tự thứ bậc từ cao xuống thấp (Hiến pháp cao nhất, văn bản dưới luật thấp hơn văn bản luật); ② về <b>nội dung</b> – phải thống nhất, không chồng chéo, xung đột giữa ngành luật, chế định, quy phạm.</p>
+<table><tr><th>Mối liên hệ</th><th>Hiểu là</th><th>Ví dụ</th></tr>
+<tr><td><b>Về hiệu lực pháp lý</b> (thứ bậc)</td><td>Văn bản cấp dưới phải <b>phù hợp, không trái</b> văn bản cấp trên; văn bản dưới luật ban hành để <b>hướng dẫn, chi tiết hóa</b> luật. Văn bản trái văn bản cấp trên thì bị cơ quan có thẩm quyền <b>đình chỉ, bãi bỏ</b></td><td>Luật Giao thông (QH) → Nghị định 100/2019 (CP) quy định mức phạt → Thông tư (Bộ trưởng) hướng dẫn chi tiết. Nghị định không được đặt ra điều trái Luật</td></tr>
+<tr><td><b>Về nội dung</b> (thống nhất)</td><td>Các văn bản phải <b>thống nhất, không chồng chéo, mâu thuẫn</b> giữa các ngành luật, chế định, quy phạm</td><td>BLDS quy định tuổi thành niên 18 thì các luật khác cũng phải dùng thống nhất mốc đó khi nói về năng lực hành vi đầy đủ</td></tr></table>
+<p class="tip"><b>Các VBQPPL quy định khác nhau về cùng một vấn đề thì áp dụng văn bản nào?</b> ① Văn bản có <b>hiệu lực pháp lý cao hơn</b>. ② Cùng một cơ quan ban hành → văn bản <b>ban hành sau</b>. ③ Luật chuyên ngành, văn bản quy định chi tiết thì ưu tiên theo quy định của luật. ④ Văn bản mới <b>không quy định trách nhiệm pháp lý</b> hoặc quy định trách nhiệm <b>nhẹ hơn</b> cho hành vi xảy ra trước khi văn bản có hiệu lực → áp dụng văn bản mới (<b>có lợi cho người vi phạm</b>).</p>
 <p><b>Hiệu lực của VBQPPL</b> theo 3 mặt: <b>thời gian</b> (từ lúc bắt đầu áp dụng đến khi chấm dứt), <b>không gian</b> (phạm vi lãnh thổ tác động), <b>đối tượng</b> (cá nhân, tổ chức chịu tác động).</p>
 
 <h3>7. Cơ cấu quy phạm pháp luật ⭐</h3>
@@ -159,6 +163,18 @@ c1: `
 <li><b>Trái pháp luật</b>: làm việc pháp luật <b>cấm</b>; dùng quyền <b>vượt quá giới hạn</b> (VD vượt quá phòng vệ chính đáng); <b>không làm nghĩa vụ</b> bắt buộc.</li>
 <li>Có <b>lỗi</b> (cố ý hoặc vô ý).</li>
 <li>Do người có <b>năng lực hành vi pháp lý</b> thực hiện.</li></ol>
+<table><tr><th>4 dấu hiệu VPPL</th><th>Ví dụ CÓ vi phạm</th><th>Ví dụ KHÔNG vi phạm (thiếu dấu hiệu)</th></tr>
+<tr><td>① Hành vi xác định</td><td>Vượt đèn đỏ (hành động); thấy người sắp chết mà không cứu dù có điều kiện (<b>không hành động</b>, Đ132 BLHS)</td><td>Chỉ <b>nghĩ</b> muốn trộm xe nhưng không làm gì</td></tr>
+<tr><td>② Trái pháp luật</td><td>Bán hàng cấm; đánh trả quá tay khi bị tấn công (<b>vượt quá phòng vệ</b>); không đóng thuế</td><td>Từ chối đi đám cưới bạn → chỉ trái đạo đức, phong tục, không trái pháp luật</td></tr>
+<tr><td>③ Có lỗi</td><td>Cố ý đánh người; cẩu thả để cháy nhà hàng xóm</td><td>Lái xe đúng luật, người đi bộ bất ngờ lao vào → <b>sự kiện bất ngờ</b>, không có lỗi</td></tr>
+<tr><td>④ Chủ thể có năng lực hành vi pháp lý</td><td>Người 20 tuổi tỉnh táo đánh người</td><td>Trẻ <b>5 tuổi</b> làm vỡ kính; người bị <b>tâm thần</b> mất khả năng nhận thức gây thương tích</td></tr></table>
+<p><b>Cấu thành vi phạm pháp luật</b> (4 yếu tố): <b>mặt khách quan</b> (hành vi trái PL, hậu quả, quan hệ nhân quả, thời gian, địa điểm, công cụ); <b>mặt chủ quan</b> (lỗi, động cơ, mục đích); <b>chủ thể</b> (cá nhân, tổ chức có năng lực trách nhiệm pháp lý); <b>khách thể</b> (quan hệ xã hội được PL bảo vệ bị xâm hại).</p>
+<table><tr><th>Loại VPPL</th><th>Mức nguy hiểm</th><th>Ví dụ</th><th>Trách nhiệm tương ứng</th></tr>
+<tr><td>Hình sự (tội phạm)</td><td><b>Cao nhất</b>, quy định trong <b>BLHS</b></td><td>Giết người, trộm tài sản từ 2 triệu</td><td>Hình sự – chỉ <b>Tòa án</b> áp dụng</td></tr>
+<tr><td>Hành chính</td><td>Thấp hơn tội phạm, xâm phạm quy tắc quản lý NN</td><td>Vượt đèn đỏ, không đội mũ bảo hiểm</td><td>Hành chính – phạt tiền, cảnh cáo</td></tr>
+<tr><td>Dân sự</td><td>Xâm phạm quan hệ tài sản, nhân thân</td><td>Vay không trả, vi phạm hợp đồng</td><td>Dân sự – bồi thường, trả nợ</td></tr>
+<tr><td>Kỷ luật</td><td>Vi phạm nội quy, kỷ luật lao động, công vụ</td><td>Công nhân đi trễ nhiều lần, viên chức vi phạm quy chế</td><td>Kỷ luật – khiển trách, cảnh cáo, cách chức, sa thải</td></tr></table>
+<p class="tip">Bẫy: ① có hành vi trái pháp luật <b>chưa chắc</b> là vi phạm pháp luật (thiếu lỗi hoặc thiếu năng lực hành vi → không vi phạm). ② Một hành vi có thể chịu <b>nhiều loại trách nhiệm</b> cùng lúc: say rượu gây tai nạn chết người → <b>hình sự</b> (phạt tù) + <b>dân sự</b> (bồi thường cho gia đình nạn nhân). ③ Trách nhiệm pháp lý chỉ áp dụng khi <b>có vi phạm pháp luật</b> – vi phạm là cơ sở, trách nhiệm là hậu quả.</p>
 <p><b>Trách nhiệm pháp lý</b> = Nhà nước bằng <b>ý chí đơn phương</b> buộc chủ thể vi phạm gánh chịu hậu quả bất lợi, biện pháp cưỡng chế quy định ở bộ phận <b>chế tài</b>. <b>4 loại</b>: hình sự, hành chính, dân sự, kỷ luật.</p>
 <p class="tip">Chuỗi để nhớ: <b>QPPL</b> (giả định – quy định – chế tài) → <b>QHPL</b> phát sinh khi có <b>sự kiện pháp lý</b> → làm đúng = <b>thực hiện PL</b>; làm sai = <b>vi phạm PL</b> → bị áp <b>chế tài</b> = <b>trách nhiệm pháp lý</b>.</p>`,
 
