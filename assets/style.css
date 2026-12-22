@@ -174,3 +174,9 @@ mark.hl.flash{animation:hlflash 1.4s ease}
 .hlbar .dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:middle}
 .btn.sm{padding:6px 12px;font-size:13px}
 .btn.danger,.btn.ghost.danger{background:#e5484d;color:#fff;border-color:#e5484d}
+
+/* ---------- tô sẵn ý quan trọng ---------- */
+#note b.key{background:linear-gradient(transparent 38%,#ffd08a 38%,#ffd08a 92%,transparent 92%);border-radius:2px;padding:0 1px}
+#note.nokey b.key{background:none;padding:0}
+.hlbar .keytog{display:inline-flex;align-items:center;gap:4px;margin-left:12px;font-weight:700;color:#b5651d;cursor:pointer;white-space:nowrap}
+.hlbar .keydot{background:#ffd08a;margin-right:2px}

@@ -6,39 +6,39 @@ c1: `
 <table><tr><th>Học thuyết</th><th>Nhà nước sinh ra do…</th></tr>
 <tr><td>Thần quyền</td><td>Thượng đế sáng tạo ra để bảo vệ trật tự chung</td></tr><tr><td>Gia trưởng</td><td>Phát triển từ quan hệ gia đình</td></tr>
 <tr><td>Khế ước xã hội (Rousseau)</td><td>Hợp đồng ký kết giữa các thành viên trong xã hội</td></tr><tr><td>Bạo lực</td><td>Chiến tranh giữa thị tộc – bộ lạc; vũ lực là cơ sở thống trị</td></tr>
-<tr class="hl"><td><b>Mác – Lênin</b></td><td>Tiền đề KT: <b>tư hữu</b>; tiền đề XH: <b>phân chia giai cấp, mâu thuẫn không điều hòa được, đấu tranh giai cấp</b></td></tr></table>
+<tr class="hl"><td><b>Mác – Lênin</b></td><td>Tiền đề KT: <b class="key">tư hữu</b>; tiền đề XH: <b>phân chia giai cấp, mâu thuẫn không điều hòa được, đấu tranh giai cấp</b></td></tr></table>
 <p><b>Đánh giá các học thuyết phi Mác-xít</b> – hạn chế: chưa giải quyết triệt để cội nguồn và cơ sở tồn tại của NN; đa số <b>tách rời điều kiện vật chất</b>; hầu hết dựa trên <b>chủ nghĩa duy tâm</b>; cố tình <b>che giấu bản chất giai cấp</b> của NN.</p>
 <div class="flow">
 <div class="fstep"><b>Chế độ công xã nguyên thủy</b> (tổ chức thị tộc – bộ lạc): sở hữu chung, chưa có giai cấp, quyền lực xã hội chưa tách khỏi xã hội.</div>
-<div class="fstep"><b>3 lần phân công lao động xã hội</b>: ① chăn nuôi tách khỏi trồng trọt → ② thủ công nghiệp tách khỏi nông nghiệp → ③ thương nghiệp ra đời.</div>
+<div class="fstep"><b class="key">3 lần phân công lao động xã hội</b>: ① chăn nuôi tách khỏi trồng trọt → ② thủ công nghiệp tách khỏi nông nghiệp → ③ thương nghiệp ra đời.</div>
 <div class="fstep">CXNT tan rã → <b>tư hữu</b> → <b>giai cấp & mâu thuẫn giai cấp</b> (chủ nô – nô lệ) → <b>đấu tranh giai cấp</b> → <b>NN ra đời</b>.</div></div>
-<p>Theo Mác – Lênin, NN là lực lượng nảy sinh từ xã hội, là <b>phạm trù lịch sử</b>: xuất hiện khách quan nhưng <b>không vĩnh cửu, không bất biến</b>.</p>
+<p>Theo Mác – Lênin, NN là lực lượng nảy sinh từ xã hội, là <b class="key">phạm trù lịch sử</b>: xuất hiện khách quan nhưng <b>không vĩnh cửu, không bất biến</b>.</p>
 <p><b>Khái niệm</b>: Nhà nước là tổ chức có <b>quyền lực chính trị đặc biệt</b>, có quyền quyết định cao nhất trong phạm vi lãnh thổ, quản lý xã hội bằng <b>pháp luật</b>, bộ máy được duy trì bằng <b>thuế</b> đóng góp từ xã hội.</p>
 <p><b>Bản chất</b>: <b>tính giai cấp</b> (công cụ bảo vệ lợi ích giai cấp cầm quyền) + <b>tính xã hội</b> (giải quyết công việc chung của xã hội).</p>
-<p><b>5 đặc trưng NN</b>: (1) thiết lập <b>quyền lực công cộng đặc biệt</b>, tách khỏi xã hội và áp đặt lên toàn xã hội; (2) phân chia dân cư theo <b>đơn vị hành chính lãnh thổ</b>; (3) có <b>chủ quyền quốc gia</b>; (4) <b>ban hành pháp luật</b>, xác lập trật tự pháp luật; (5) quy định và <b>thu thuế</b> bắt buộc.</p>
+<p><b class="key">5 đặc trưng NN</b>: (1) thiết lập <b class="key">quyền lực công cộng đặc biệt</b>, tách khỏi xã hội và áp đặt lên toàn xã hội; (2) phân chia dân cư theo <b>đơn vị hành chính lãnh thổ</b>; (3) có <b>chủ quyền quốc gia</b>; (4) <b>ban hành pháp luật</b>, xác lập trật tự pháp luật; (5) quy định và <b>thu thuế</b> bắt buộc.</p>
 <p><b>Quyền lực nhà nước</b> = khả năng, sức mạnh của NN buộc tổ chức, cá nhân phục tùng ý chí của nó, dựa vào bộ máy cưỡng chế. 2 yếu tố hình thức: <b>chỉ huy và phục tùng</b>.</p>
 <p><b>Chức năng NN</b>: theo phạm vi → đối nội/đối ngoại; theo hình thức pháp lý thực hiện quyền lực → lập pháp/hành pháp/tư pháp.</p>
 
 <h3>2. Bộ máy nhà nước & 5 nguyên tắc tổ chức (HP 2013)</h3>
 <p><b>Bộ máy nhà nước</b> = hệ thống các cơ quan NN từ trung ương xuống địa phương, tổ chức theo nguyên tắc chung thống nhất, tạo cơ chế đồng bộ để thực hiện chức năng, nhiệm vụ của NN. <b>Cơ quan nhà nước</b> = bộ phận cấu thành BMNN, có tính chất, chức năng, nhiệm vụ, quyền hạn, cơ cấu và hình thức riêng, phân biệt được với tổ chức khác.</p>
-<p><b>Đ1 HP</b>: Việt Nam là nước độc lập, có chủ quyền, thống nhất, toàn vẹn lãnh thổ (đất liền, hải đảo, vùng biển, vùng trời). <b>Đ2</b>: NN pháp quyền XHCN <b>của Nhân dân, do Nhân dân, vì Nhân dân</b>; nền tảng là liên minh <b>công nhân – nông dân – đội ngũ trí thức</b>.</p>
+<p><b>Đ1 HP</b>: Việt Nam là nước độc lập, có chủ quyền, thống nhất, toàn vẹn lãnh thổ (đất liền, hải đảo, vùng biển, vùng trời). <b>Đ2</b>: NN pháp quyền XHCN <b class="key">của Nhân dân, do Nhân dân, vì Nhân dân</b>; nền tảng là liên minh <b>công nhân – nông dân – đội ngũ trí thức</b>.</p>
 <ol class="steps">
-<li><b>Tất cả QLNN thuộc về Nhân dân</b> (Đ2) – <span class="mark">quan trọng nhất</span>. Thực hiện qua dân chủ trực tiếp (bầu cử, trưng cầu ý dân) + dân chủ đại diện (QH, HĐND). Bầu cử ĐBQH, ĐB HĐND theo 4 nguyên tắc: <b>phổ thông, bình đẳng, trực tiếp, bỏ phiếu kín</b> (Đ7). Đại biểu không còn xứng đáng → bị <b>cử tri hoặc QH/HĐND bãi nhiệm</b>.</li>
-<li><b>QLNN thống nhất, có phân công – phối hợp – kiểm soát</b> trong thực hiện lập pháp, hành pháp, tư pháp (Đ2 k3). 4 nội dung: QLNN <b>thống nhất, không phân chia</b>; được <b>phân công</b> cho các cơ quan; các cơ quan phải <b>phối hợp</b>; có cơ chế <b>kiểm soát</b> quyền lực. Không theo tam quyền phân lập.</li>
+<li><b class="key">Tất cả QLNN thuộc về Nhân dân</b> (Đ2) – <span class="mark">quan trọng nhất</span>. Thực hiện qua dân chủ trực tiếp (bầu cử, trưng cầu ý dân) + dân chủ đại diện (QH, HĐND). Bầu cử ĐBQH, ĐB HĐND theo 4 nguyên tắc: <b class="key">phổ thông, bình đẳng, trực tiếp, bỏ phiếu kín</b> (Đ7). Đại biểu không còn xứng đáng → bị <b>cử tri hoặc QH/HĐND bãi nhiệm</b>.</li>
+<li><b>QLNN thống nhất, có phân công – phối hợp – kiểm soát</b> trong thực hiện lập pháp, hành pháp, tư pháp (Đ2 k3). 4 nội dung: QLNN <b class="key">thống nhất, không phân chia</b>; được <b>phân công</b> cho các cơ quan; các cơ quan phải <b>phối hợp</b>; có cơ chế <b>kiểm soát</b> quyền lực. Không theo tam quyền phân lập.</li>
 <li><b>Đảng lãnh đạo</b> (Đ4): Đảng là đội tiên phong của giai cấp công nhân, đồng thời của nhân dân lao động và dân tộc; lực lượng lãnh đạo NN và xã hội. Cách lãnh đạo: ① cương lĩnh, đường lối, chủ trương, chính sách lớn; ② giới thiệu, đào tạo, bồi dưỡng nhân sự; ③ kiểm tra, giám sát; ④ phương pháp dân chủ, giáo dục, thuyết phục.</li>
 <li><b>Tổ chức, hoạt động, quản lý xã hội bằng HP và PL</b> (Đ8): pháp luật là <b>chuẩn mực cao nhất</b> trong tổ chức, hoạt động của BMNN; nhà chức trách phải dùng pháp luật để quản lý xã hội.</li>
-<li><b>Tập trung dân chủ</b>: ① cơ quan đại diện quyền lực do <b>Nhân dân trực tiếp bầu</b>; ② quyết định của CQNN trung ương bắt buộc với địa phương, cấp trên bắt buộc với cấp dưới; ③ chế độ tập thể → thiểu số phục tùng đa số; chế độ thủ trưởng → nhân viên phục tùng thủ trưởng.</li></ol>
+<li><b class="key">Tập trung dân chủ</b>: ① cơ quan đại diện quyền lực do <b>Nhân dân trực tiếp bầu</b>; ② quyết định của CQNN trung ương bắt buộc với địa phương, cấp trên bắt buộc với cấp dưới; ③ chế độ tập thể → thiểu số phục tùng đa số; chế độ thủ trưởng → nhân viên phục tùng thủ trưởng.</li></ol>
 
 <h3>3. "Chứng minh thư" các cơ quan (học thuộc để né bẫy hoán đổi)</h3>
 <table><tr><th>Cơ quan</th><th>Tính chất (Hiến pháp)</th><th>Ghi nhớ</th></tr>
-<tr><td><b>Quốc hội</b> (Đ69)</td><td>CQ đại biểu cao nhất của ND; CQ <b>quyền lực NN cao nhất</b>; lập hiến, lập pháp; quyết định vấn đề quan trọng; <b>giám sát tối cao</b></td><td>Nhiệm kỳ 5 năm. BẦU Chủ tịch nước, Thủ tướng, Chánh án TANDTC, Viện trưởng VKSNDTC. Quyết định <b>đại xá</b>.</td></tr>
+<tr><td><b>Quốc hội</b> (Đ69)</td><td>CQ đại biểu cao nhất của ND; CQ <b class="key">quyền lực NN cao nhất</b>; lập hiến, lập pháp; quyết định vấn đề quan trọng; <b class="key">giám sát tối cao</b></td><td>Nhiệm kỳ 5 năm. BẦU Chủ tịch nước, Thủ tướng, Chánh án TANDTC, Viện trưởng VKSNDTC. Quyết định <b>đại xá</b>.</td></tr>
 <tr><td><b>Chủ tịch nước</b> (Đ86)</td><td>Người đứng đầu NN, thay mặt nước về đối nội, đối ngoại</td><td>Công bố luật; <b>đề nghị</b> QH bầu TTg, Chánh án, Viện trưởng; <b>bổ nhiệm</b> Phó TTg, Bộ trưởng theo NQ QH; quyết định <b>đặc xá</b> (tư pháp). Ban hành Lệnh, Quyết định.</td></tr>
-<tr><td><b>Chính phủ</b> (Đ94)</td><td>CQ <b>hành chính NN cao nhất</b>; thực hiện quyền <b>hành pháp</b>; CQ <b>chấp hành của QH</b></td><td>Tập thể, quyết định theo đa số. Ban hành Nghị định.</td></tr>
+<tr><td><b>Chính phủ</b> (Đ94)</td><td>CQ <b class="key">hành chính NN cao nhất</b>; thực hiện quyền <b>hành pháp</b>; CQ <b class="key">chấp hành của QH</b></td><td>Tập thể, quyết định theo đa số. Ban hành Nghị định.</td></tr>
 <tr><td><b>HĐND</b> (Đ113)</td><td>CQ <b>quyền lực</b> NN ở địa phương; đại diện ý chí ND địa phương; do cử tri <b>trực tiếp bầu</b></td><td>Chịu trách nhiệm trước ND địa phương và CQNN cấp trên.</td></tr>
 <tr><td><b>UBND</b> (Đ114)</td><td>CQ <b>chấp hành</b> của HĐND; CQ <b>hành chính</b> NN ở địa phương</td><td>Do <b>HĐND bầu</b> (không phải dân bầu).</td></tr>
-<tr><td><b>TAND</b> (Đ102)</td><td>CQ xét xử; thực hiện quyền <b>tư pháp</b></td><td>TANDTC (có các Tòa phúc thẩm tại Hà Nội, Đà Nẵng, TP.HCM) – TAND cấp tỉnh – TAND <b>khu vực</b>; Tòa án quân sự. <b>Không còn TAND cấp cao, cấp huyện</b> (từ 2025). Xét xử độc lập. (Bộ Tư pháp thuộc CP!)</td></tr>
-<tr><td><b>VKSND</b> (Đ107)</td><td><b>Công tố</b> (buộc tội) + <b>kiểm sát</b> hoạt động tư pháp</td><td>Không xét xử. Kiểm sát = giám sát tính hợp pháp của hoạt động tư pháp.</td></tr>
-<tr><td><b>MTTQ</b> (Đ9)</td><td>Liên minh chính trị; <b>cơ sở chính trị</b> của chính quyền ND</td><td>Gắn kết Đảng – NN – Nhân dân. (Đội tiên phong, lực lượng lãnh đạo = <b>Đảng</b>)</td></tr></table>
+<tr><td><b>TAND</b> (Đ102)</td><td>CQ xét xử; thực hiện quyền <b>tư pháp</b></td><td>TANDTC (có các Tòa phúc thẩm tại Hà Nội, Đà Nẵng, TP.HCM) – TAND cấp tỉnh – TAND <b>khu vực</b>; Tòa án quân sự. <b class="key">Không còn TAND cấp cao, cấp huyện</b> (từ 2025). Xét xử độc lập. (Bộ Tư pháp thuộc CP!)</td></tr>
+<tr><td><b>VKSND</b> (Đ107)</td><td><b class="key">Công tố</b> (buộc tội) + <b>kiểm sát</b> hoạt động tư pháp</td><td>Không xét xử. Kiểm sát = giám sát tính hợp pháp của hoạt động tư pháp.</td></tr>
+<tr><td><b>MTTQ</b> (Đ9)</td><td>Liên minh chính trị; <b class="key">cơ sở chính trị</b> của chính quyền ND</td><td>Gắn kết Đảng – NN – Nhân dân. (Đội tiên phong, lực lượng lãnh đạo = <b>Đảng</b>)</td></tr></table>
 <p class="tip">Sơ đồ tập hợp: <b>Đại diện</b> = {QH, HĐND} ⊃ <b>Lập hiến/lập pháp</b> = {QH}. → "Lập pháp là đại diện" ✔; "Đại diện là lập pháp" ✘.</p>
 <h4>⚖️ VKSND – 2 chức năng (Đ107 HP 2013): THỰC HÀNH QUYỀN CÔNG TỐ + KIỂM SÁT HOẠT ĐỘNG TƯ PHÁP</h4>
 <table><tr><th></th><th>Quyền công tố</th><th>Kiểm sát hoạt động tư pháp</th></tr>
@@ -50,7 +50,7 @@ c1: `
 <ul>
 <li><b>Quốc hội – 3 chức năng</b>: ① lập hiến, lập pháp; ② quyết định các vấn đề quan trọng; ③ <b>giám sát tối cao</b>. Đ70: QH <b>bầu, miễn nhiệm, bãi nhiệm</b> Chủ tịch nước, Phó CTN, Chủ tịch QH, Phó CTQH, Ủy viên UBTVQH, Chủ tịch Hội đồng dân tộc, Chủ nhiệm Ủy ban của QH, Thủ tướng, Chánh án TANDTC, Viện trưởng VKSNDTC, Chủ tịch Hội đồng bầu cử quốc gia, Tổng Kiểm toán NN; <b>phê chuẩn</b> đề nghị bổ nhiệm, miễn nhiệm, cách chức Phó Thủ tướng, Bộ trưởng, thành viên khác của CP, Thẩm phán TANDTC.</li>
 <li><b>Chính phủ – chức năng</b>: tổ chức thi hành HP và PL; hoạch định chính sách quốc gia, trình dự án luật, pháp lệnh.</li>
-<li><b>HĐND</b>: là cơ quan <b>duy nhất ở địa phương do cử tri trực tiếp bầu</b>, đại diện tiêu biểu nhất cho ý chí Nhân dân địa phương; quyết định vấn đề quan trọng của địa phương, giám sát việc tuân theo HP, PL và hoạt động của CQNN ở địa phương. Nhiệm kỳ <b>5 năm</b>. Hoạt động theo <b>chế độ hội nghị</b>, quyết định theo <b>đa số</b>.</li>
+<li><b>HĐND</b>: là cơ quan <b class="key">duy nhất ở địa phương do cử tri trực tiếp bầu</b>, đại diện tiêu biểu nhất cho ý chí Nhân dân địa phương; quyết định vấn đề quan trọng của địa phương, giám sát việc tuân theo HP, PL và hoạt động của CQNN ở địa phương. Nhiệm kỳ <b>5 năm</b>. Hoạt động theo <b>chế độ hội nghị</b>, quyết định theo <b>đa số</b>.</li>
 <li><b>UBND</b>: do <b>HĐND cùng cấp bầu</b>; chịu trách nhiệm trước Nhân dân địa phương, <b>HĐND cùng cấp</b> và <b>cơ quan hành chính NN cấp trên</b>. Hoạt động theo <b>chế độ tập thể</b>, quyết định theo đa số, đồng thời đề cao thẩm quyền của <b>Chủ tịch UBND</b>. Nhiệm kỳ theo HĐND; HĐND hết nhiệm kỳ thì UBND tiếp tục làm việc đến khi HĐND khóa mới bầu UBND mới.</li>
 <li><b>Sơ đồ BMNN (từ 2025)</b>: Trung ương – <b>cấp tỉnh – cấp xã</b> (chính quyền địa phương 2 cấp). TAND: TANDTC (có Tòa phúc thẩm tại Hà Nội, Đà Nẵng, TP.HCM) → TAND cấp tỉnh → TAND khu vực; Tòa án quân sự (trung ương, quân khu, khu vực); tòa án chuyên biệt. VKSND: tối cao → cấp tỉnh → khu vực; VKS quân sự.<br><i>Bẫy:</i> từ 1/7/2025 <b>không còn TAND/VKSND cấp cao và cấp huyện</b> (cấp cao → Tòa phúc thẩm của TANDTC; cấp huyện → TAND khu vực). Phương án có "cấp cao", "cấp huyện" là cấu trúc cũ.</li>
 <li><b>Cơ quan hiến định độc lập</b>: <b>Hội đồng bầu cử quốc gia</b> và <b>Kiểm toán nhà nước</b>.</li>
@@ -59,26 +59,26 @@ c1: `
 
 
 <h3>4. Pháp luật: nguồn gốc, khái niệm, 3 thuộc tính</h3>
-<p><b>Nguồn gốc</b>: mặt khách quan – cùng tiền đề kinh tế, xã hội với NN; mặt chủ quan – NN <b>ban hành hoặc thừa nhận</b>.</p>
+<p><b>Nguồn gốc</b>: mặt khách quan – cùng tiền đề kinh tế, xã hội với NN; mặt chủ quan – NN <b class="key">ban hành hoặc thừa nhận</b>.</p>
 <p><b>Khái niệm</b>: Pháp luật là hệ thống <b>quy tắc xử sự chung</b> do NN <b>ban hành (hoặc thừa nhận)</b> để điều chỉnh các quan hệ xã hội, phù hợp ý chí giai cấp thống trị và được NN <b>bảo đảm thực hiện</b>.</p>
-<ul><li><b>Tính quy phạm phổ biến</b>: quy phạm = đặt ra khuôn mẫu, chuẩn mực, giới hạn xử sự; phổ biến = hiệu lực với <b>tất cả</b> cá nhân, tổ chức (VD: phải đội mũ bảo hiểm khi đi xe máy).</li>
+<ul><li><b class="key">Tính quy phạm phổ biến</b>: quy phạm = đặt ra khuôn mẫu, chuẩn mực, giới hạn xử sự; phổ biến = hiệu lực với <b>tất cả</b> cá nhân, tổ chức (VD: phải đội mũ bảo hiểm khi đi xe máy).</li>
 <li><b>Tính xác định chặt chẽ về hình thức</b>: thể hiện bằng ngôn ngữ pháp lý; cụ thể, chính xác, rõ ràng, <b>một nghĩa</b>, áp dụng trực tiếp được.</li>
-<li><b>Tính được NN bảo đảm thực hiện</b> – điểm đặc biệt quan trọng để <b>phân biệt pháp luật với quy phạm xã hội khác</b>; chỉ QPPL mới được NN bảo đảm bằng nhiều hình thức, biện pháp.</li></ul>
+<li><b>Tính được NN bảo đảm thực hiện</b> – điểm đặc biệt quan trọng để <b class="key">phân biệt pháp luật với quy phạm xã hội khác</b>; chỉ QPPL mới được NN bảo đảm bằng nhiều hình thức, biện pháp.</li></ul>
 <table><tr><th>Thuộc tính</th><th>Ví dụ pháp luật</th><th>Đối chiếu (không có thuộc tính này)</th></tr>
 <tr><td><b>Quy phạm</b> (khuôn mẫu, giới hạn)</td><td>Đèn đỏ <b>phải dừng</b>; không được chạy quá tốc độ</td><td rowspan="2">Nội quy KTX (về trước 23h): có khuôn mẫu nhưng <b>chỉ áp dụng cho SV ở KTX đó</b> → không phổ biến</td></tr>
 <tr><td><b>Phổ biến</b> (tất cả)</td><td>Ai đi xe máy cũng phải đội mũ bảo hiểm: SV, giám đốc, người nước ngoài</td></tr>
 <tr><td><b>Xác định chặt chẽ về hình thức</b></td><td>Nằm trong Hiến pháp, Luật, Nghị định…; câu chữ một nghĩa: k1 Đ173 trộm tài sản "<b>từ 2.000.000 đồng</b>… phạt tù 6 tháng đến 3 năm"</td><td>Đạo đức: "phải hiếu thảo", "sống tử tế" → chung chung, mỗi người hiểu một kiểu</td></tr>
 <tr><td><b>NN bảo đảm thực hiện</b></td><td>Vượt đèn đỏ → CSGT phạt tiền; trộm → phạt tù; nợ không trả → Tòa buộc trả, thi hành án kê biên tài sản</td><td>Không chào người lớn, bỏ đám giỗ → chỉ bị <b>dư luận</b> chê; vi phạm điều lệ Đoàn → Đoàn kỷ luật, không phải NN cưỡng chế</td></tr></table>
-<p class="tip">Bẫy câu 52 ("tính quy phạm phổ biến thể hiện ở…"): chọn <b>"hiệu lực bắt buộc với tất cả cá nhân, tổ chức"</b>. Loại "ngôn ngữ rõ ràng, <b>đa nghĩa</b>" (thuộc tính 2, mà còn sai chữ "đa nghĩa") và "đảm bảo bằng cưỡng chế" (thuộc tính 3). Mẹo: "tất cả, mọi người" → phổ biến; "ngôn ngữ, một nghĩa, văn bản" → hình thức; "cưỡng chế, NN bảo đảm" → NN bảo đảm.</p>
+<p class="tip">Bẫy câu 52 ("tính quy phạm phổ biến thể hiện ở…"): chọn <b class="key">"hiệu lực bắt buộc với tất cả cá nhân, tổ chức"</b>. Loại "ngôn ngữ rõ ràng, <b>đa nghĩa</b>" (thuộc tính 2, mà còn sai chữ "đa nghĩa") và "đảm bảo bằng cưỡng chế" (thuộc tính 3). Mẹo: "tất cả, mọi người" → phổ biến; "ngôn ngữ, một nghĩa, văn bản" → hình thức; "cưỡng chế, NN bảo đảm" → NN bảo đảm.</p>
 <h3>5. Hình thức pháp luật</h3>
 <p><b>Hình thức bên trong</b> = cấu trúc của pháp luật: <b>ngành luật, chế định pháp luật, quy phạm pháp luật</b>. <b>Hình thức bên ngoài</b> = phương thức tồn tại của pháp luật, cách NN chuyển ý chí thành pháp luật. Thế giới có 3 hình thức bên ngoài:</p>
 <table><tr><th>Hình thức</th><th>Con đường</th><th>Ở VN</th></tr>
 <tr><td>Tập quán pháp</td><td>NN <b>thừa nhận</b></td><td>Có (vụ "cây chà 19 tiếng" ở Bà Rịa – Vũng Tàu)</td></tr>
 <tr><td>Tiền lệ pháp = <b>án lệ</b></td><td>NN thừa nhận</td><td>NQ 04/2019/NQ-HĐTP: án lệ là lập luận, phán quyết trong bản án, quyết định <b>đã có hiệu lực</b>, được <b>HĐTP TANDTC lựa chọn</b> và <b>Chánh án TANDTC công bố</b>. Thẩm phán, Hội thẩm <b>phải nghiên cứu, áp dụng</b>; không áp dụng phải nêu rõ lý do; có thể trích dẫn toàn bộ hoặc một phần.</td></tr>
-<tr class="hl"><td>VBQPPL</td><td>NN <b>ban hành</b></td><td><b>Hình thức chủ yếu</b>; phương tiện thể chế hóa đường lối, chính sách của Đảng</td></tr></table>
+<tr class="hl"><td>VBQPPL</td><td>NN <b>ban hành</b></td><td><b class="key">Hình thức chủ yếu</b>; phương tiện thể chế hóa đường lối, chính sách của Đảng</td></tr></table>
 <p><b>Tập quán ≠ tập quán pháp</b>: tập quán là thói quen lặp đi lặp lại lâu dài trong cộng đồng, <b>không mang tính cưỡng chế</b>; tập quán pháp là tập quán được NN thừa nhận, nâng thành quy tắc chung và bảo đảm thực hiện.</p>
 <table><tr><th>Án lệ trong Thông luật (case law)</th><th>Án lệ trong Dân luật (như VN)</th></tr>
-<tr><td>Nguồn luật độc lập, chính thức</td><td>Nguồn luật <b>thứ cấp</b></td></tr>
+<tr><td>Nguồn luật độc lập, chính thức</td><td>Nguồn luật <b class="key">thứ cấp</b></td></tr>
 <tr><td>Có giá trị <b>bắt buộc</b></td><td><b>Không</b> được thừa nhận là nguồn có giá trị bắt buộc</td></tr>
 <tr><td>Nguyên tắc tiền lệ bắt buộc (stare decisis)</td><td>Nguyên tắc nhất quán tiền lệ tư pháp (jurisprudence constante)</td></tr></table>
 <p class="tip">Thảo luận trong slide: "VN chỉ thừa nhận VBQPPL" → <b>Sai</b> (còn tập quán pháp, án lệ). "Án lệ ở VN có hiệu lực bắt buộc như VBQPPL" → <b>Sai</b> (án lệ là nguồn thứ cấp; Tòa phải nghiên cứu, áp dụng nhưng có thể không áp dụng nếu nêu rõ lý do).</p>
@@ -106,7 +106,7 @@ c1: `
 <li>VBQPPL của chính quyền địa phương ở đơn vị hành chính – kinh tế đặc biệt</li>
 <li>Nghị quyết HĐND cấp huyện (theo slide)</li>
 <li>Quyết định UBND cấp huyện (theo slide)</li></ol>
-<p class="tip">Bẫy: <b>Pháp lệnh, nghị quyết của UBTVQH</b> là văn bản <b>dưới luật</b> (UBTVQH không phải Quốc hội). <b>Nghị quyết của Quốc hội</b> là văn bản <b>luật</b>. Cùng tên "nghị quyết" nhưng khác chủ thể → khác loại: NQ của QH = luật; NQ của UBTVQH, Chính phủ, HĐTP TANDTC, HĐND = dưới luật.</p>
+<p class="tip">Bẫy: <b class="key">Pháp lệnh, nghị quyết của UBTVQH</b> là văn bản <b>dưới luật</b> (UBTVQH không phải Quốc hội). <b class="key">Nghị quyết của Quốc hội</b> là văn bản <b>luật</b>. Cùng tên "nghị quyết" nhưng khác chủ thể → khác loại: NQ của QH = luật; NQ của UBTVQH, Chính phủ, HĐTP TANDTC, HĐND = dưới luật.</p>
 <p class="tip">Slide còn ghi cấp huyện ở mục 13–14, nhưng từ 01/7/2025 không còn cấp huyện (chính quyền 2 cấp). Nếu đề hỏi theo mô hình mới thì văn bản địa phương là của cấp tỉnh và cấp xã.</p>
 <table><tr><th>Chủ thể</th><th>Văn bản</th></tr>
 <tr class="hl"><td>Quốc hội</td><td>Hiến pháp, Bộ luật, Luật, Nghị quyết → <b>văn bản LUẬT</b></td></tr>
@@ -122,7 +122,7 @@ c1: `
 <table><tr><th>Mối liên hệ</th><th>Hiểu là</th><th>Ví dụ</th></tr>
 <tr><td><b>Về hiệu lực pháp lý</b> (thứ bậc)</td><td>Văn bản cấp dưới phải <b>phù hợp, không trái</b> văn bản cấp trên; văn bản dưới luật ban hành để <b>hướng dẫn, chi tiết hóa</b> luật. Văn bản trái văn bản cấp trên thì bị cơ quan có thẩm quyền <b>đình chỉ, bãi bỏ</b></td><td>Luật Giao thông (QH) → Nghị định 100/2019 (CP) quy định mức phạt → Thông tư (Bộ trưởng) hướng dẫn chi tiết. Nghị định không được đặt ra điều trái Luật</td></tr>
 <tr><td><b>Về nội dung</b> (thống nhất)</td><td>Các văn bản phải <b>thống nhất, không chồng chéo, mâu thuẫn</b> giữa các ngành luật, chế định, quy phạm</td><td>BLDS quy định tuổi thành niên 18 thì các luật khác cũng phải dùng thống nhất mốc đó khi nói về năng lực hành vi đầy đủ</td></tr></table>
-<p class="tip"><b>Các VBQPPL quy định khác nhau về cùng một vấn đề thì áp dụng văn bản nào?</b> ① Văn bản có <b>hiệu lực pháp lý cao hơn</b>. ② Cùng một cơ quan ban hành → văn bản <b>ban hành sau</b>. ③ Luật chuyên ngành, văn bản quy định chi tiết thì ưu tiên theo quy định của luật. ④ Văn bản mới <b>không quy định trách nhiệm pháp lý</b> hoặc quy định trách nhiệm <b>nhẹ hơn</b> cho hành vi xảy ra trước khi văn bản có hiệu lực → áp dụng văn bản mới (<b>có lợi cho người vi phạm</b>).</p>
+<p class="tip"><b>Các VBQPPL quy định khác nhau về cùng một vấn đề thì áp dụng văn bản nào?</b> ① Văn bản có <b class="key">hiệu lực pháp lý cao hơn</b>. ② Cùng một cơ quan ban hành → văn bản <b class="key">ban hành sau</b>. ③ Luật chuyên ngành, văn bản quy định chi tiết thì ưu tiên theo quy định của luật. ④ Văn bản mới <b>không quy định trách nhiệm pháp lý</b> hoặc quy định trách nhiệm <b>nhẹ hơn</b> cho hành vi xảy ra trước khi văn bản có hiệu lực → áp dụng văn bản mới (<b>có lợi cho người vi phạm</b>).</p>
 <p><b>Hiệu lực của VBQPPL</b> theo 3 mặt: <b>thời gian</b> (từ lúc bắt đầu áp dụng đến khi chấm dứt), <b>không gian</b> (phạm vi lãnh thổ tác động), <b>đối tượng</b> (cá nhân, tổ chức chịu tác động).</p>
 
 <h3>7. Cơ cấu quy phạm pháp luật ⭐</h3>
@@ -131,8 +131,8 @@ c1: `
 <tr><td><b>Quy định</b></td><td>Được/phải/cấm làm GÌ?</td><td>"có quyền", "có nghĩa vụ", "phải", "không được", "bị cấm", "không có quyền"</td></tr>
 <tr><td><b>Chế tài</b></td><td>Hậu quả BẤT LỢI nếu vi phạm?</td><td>"bị phạt", "phạt tù", "phải bồi thường", "bị xử phạt", "kỷ luật", "khiển trách"</td></tr></table>
 <p><b>Mẫu ra đề thường gặp:</b></p>
-<ul><li>"Các hành vi bị cấm: …" → <b>Giả định + Quy định</b> (câu 50, 51, 66)</li>
-<li>"… thì bị phạt tù/phạt tiền/kỷ luật/bồi thường" → <b>Giả định + Chế tài</b> (47, 57, 67, 69)</li>
+<ul><li>"Các hành vi bị cấm: …" → <b class="key">Giả định + Quy định</b> (câu 50, 51, 66)</li>
+<li>"… thì bị phạt tù/phạt tiền/kỷ luật/bồi thường" → <b class="key">Giả định + Chế tài</b> (47, 57, 67, 69)</li>
 <li>"Chủ sở hữu không có quyền đòi lại… nếu…" → GĐ + QĐ, <b>ẩn chế tài</b> (54, 56)</li>
 <li>Câu hỏi "bộ phận quy định là gì" → chỉ lấy phần <b>cách xử sự</b>, chủ thể thuộc giả định (71).</li>
 <li>Câu hỏi "giả định là gì" → lấy <b>toàn bộ</b> điều kiện trước chữ "thì" (62).</li></ul>
@@ -153,8 +153,8 @@ c1: `
 <table><tr><th>Chủ thể QHPL cần</th><th>Nội dung</th></tr>
 <tr><td><b>Năng lực pháp luật</b></td><td>Khả năng <b>được hưởng</b> quyền và nghĩa vụ pháp lý. Có từ khi <b>sinh ra</b>, chấm dứt khi <b>chết</b></td></tr>
 <tr><td><b>Năng lực hành vi</b></td><td>Khả năng <b>bằng chính hành vi của mình</b> thực hiện quyền, nghĩa vụ và tự chịu trách nhiệm. Với cá nhân xét theo <b>độ tuổi, khả năng nhận thức, sức khỏe – thể lực</b></td></tr></table>
-<p class="tip">Năng lực pháp luật là <b>điều kiện cần</b>, năng lực hành vi là <b>điều kiện đủ</b>. Chỉ có năng lực pháp luật thì không tự mình chủ động tham gia QHPL được. Chủ thể gồm <b>cá nhân</b> và <b>pháp nhân</b> (Đ74 BLDS).</p>
-<p><b>Sự kiện pháp lý</b> = điều kiện, hoàn cảnh, tình huống được dự liệu trong QPPL, khi xảy ra thì làm <b>phát sinh, thay đổi hoặc chấm dứt</b> QHPL. VD: sinh ra (phát sinh quan hệ cha mẹ – con), kết hôn, người để lại di sản chết (phát sinh thừa kế).</p>
+<p class="tip">Năng lực pháp luật là <b class="key">điều kiện cần</b>, năng lực hành vi là <b class="key">điều kiện đủ</b>. Chỉ có năng lực pháp luật thì không tự mình chủ động tham gia QHPL được. Chủ thể gồm <b>cá nhân</b> và <b>pháp nhân</b> (Đ74 BLDS).</p>
+<p><b>Sự kiện pháp lý</b> = điều kiện, hoàn cảnh, tình huống được dự liệu trong QPPL, khi xảy ra thì làm <b class="key">phát sinh, thay đổi hoặc chấm dứt</b> QHPL. VD: sinh ra (phát sinh quan hệ cha mẹ – con), kết hôn, người để lại di sản chết (phát sinh thừa kế).</p>
 
 <h3>9. Thực hiện pháp luật – vi phạm pháp luật – trách nhiệm pháp lý</h3>
 <p><b>Thực hiện pháp luật</b> = quá trình hoạt động có mục đích, đưa quy định pháp luật vào cuộc sống, thành <b>hành vi thực tế hợp pháp</b>. Đặc điểm: là hành vi hợp pháp; đưa QPPL vào thực tiễn; do nhiều chủ thể, nhiều cách thức khác nhau.</p>
@@ -174,8 +174,8 @@ c1: `
 <tr><td>Hành chính</td><td>Thấp hơn tội phạm, xâm phạm quy tắc quản lý NN</td><td>Vượt đèn đỏ, không đội mũ bảo hiểm</td><td>Hành chính – phạt tiền, cảnh cáo</td></tr>
 <tr><td>Dân sự</td><td>Xâm phạm quan hệ tài sản, nhân thân</td><td>Vay không trả, vi phạm hợp đồng</td><td>Dân sự – bồi thường, trả nợ</td></tr>
 <tr><td>Kỷ luật</td><td>Vi phạm nội quy, kỷ luật lao động, công vụ</td><td>Công nhân đi trễ nhiều lần, viên chức vi phạm quy chế</td><td>Kỷ luật – khiển trách, cảnh cáo, cách chức, sa thải</td></tr></table>
-<p class="tip">Bẫy: ① có hành vi trái pháp luật <b>chưa chắc</b> là vi phạm pháp luật (thiếu lỗi hoặc thiếu năng lực hành vi → không vi phạm). ② Một hành vi có thể chịu <b>nhiều loại trách nhiệm</b> cùng lúc: say rượu gây tai nạn chết người → <b>hình sự</b> (phạt tù) + <b>dân sự</b> (bồi thường cho gia đình nạn nhân). ③ Trách nhiệm pháp lý chỉ áp dụng khi <b>có vi phạm pháp luật</b> – vi phạm là cơ sở, trách nhiệm là hậu quả.</p>
-<p><b>Trách nhiệm pháp lý</b> = Nhà nước bằng <b>ý chí đơn phương</b> buộc chủ thể vi phạm gánh chịu hậu quả bất lợi, biện pháp cưỡng chế quy định ở bộ phận <b>chế tài</b>. <b>4 loại</b>: hình sự, hành chính, dân sự, kỷ luật.</p>
+<p class="tip">Bẫy: ① có hành vi trái pháp luật <b class="key">chưa chắc</b> là vi phạm pháp luật (thiếu lỗi hoặc thiếu năng lực hành vi → không vi phạm). ② Một hành vi có thể chịu <b>nhiều loại trách nhiệm</b> cùng lúc: say rượu gây tai nạn chết người → <b>hình sự</b> (phạt tù) + <b>dân sự</b> (bồi thường cho gia đình nạn nhân). ③ Trách nhiệm pháp lý chỉ áp dụng khi <b>có vi phạm pháp luật</b> – vi phạm là cơ sở, trách nhiệm là hậu quả.</p>
+<p><b>Trách nhiệm pháp lý</b> = Nhà nước bằng <b class="key">ý chí đơn phương</b> buộc chủ thể vi phạm gánh chịu hậu quả bất lợi, biện pháp cưỡng chế quy định ở bộ phận <b>chế tài</b>. <b>4 loại</b>: hình sự, hành chính, dân sự, kỷ luật.</p>
 <p class="tip">Chuỗi để nhớ: <b>QPPL</b> (giả định – quy định – chế tài) → <b>QHPL</b> phát sinh khi có <b>sự kiện pháp lý</b> → làm đúng = <b>thực hiện PL</b>; làm sai = <b>vi phạm PL</b> → bị áp <b>chế tài</b> = <b>trách nhiệm pháp lý</b>.</p>`,
 
 c2: `
@@ -184,7 +184,7 @@ c2: `
 <p><b>Luật Dân sự</b> là ngành luật độc lập, gồm các quy định điều chỉnh quan hệ xã hội trong lĩnh vực <b>tài sản</b> và một số quan hệ <b>nhân thân</b>, trên nguyên tắc bình đẳng pháp lý, tự do ý chí, độc lập về tài sản và tự chịu trách nhiệm.</p>
 <ul><li><b>Quan hệ tài sản</b>: quan hệ giữa các chủ thể gắn với tài sản (VD: mua bán máy vi tính – Đ430; chuyển nhượng 100m² đất giá 600 triệu).</li>
 <li><b>Quan hệ nhân thân</b>: về lợi ích <b>phi vật chất</b>, <b>không chuyển giao được</b>, gắn liền với cá nhân, tổ chức nhất định (tên, danh dự, nhân phẩm…).</li>
-<li><b>Phương pháp</b>: ① <b>bình đẳng, thỏa thuận</b> (VD k1 Đ433); ② <b>tự định đoạt</b>.</li></ul>
+<li><b>Phương pháp</b>: ① <b class="key">bình đẳng, thỏa thuận</b> (VD k1 Đ433); ② <b>tự định đoạt</b>.</li></ul>
 <p>Quan hệ với UBND (xin cấp sổ đỏ) là quan hệ <b>hành chính</b>, không phải dân sự.</p>
 <p><b>5 nguyên tắc cơ bản (Đ3 BLDS)</b>:</p>
 <ol class="steps"><li><b>Bình đẳng</b>: không phân biệt đối xử; được bảo hộ như nhau về quyền nhân thân và tài sản.</li>
@@ -200,14 +200,14 @@ c2: `
 <tr><td>Giống nhau?</td><td><b>Như nhau</b> với mọi người</td><td>Khác nhau</td></tr>
 <tr><td>Hạn chế?</td><td>Chỉ bởi <b>Bộ luật, luật</b> (Đ18)</td><td>Tòa tuyên hạn chế</td></tr></table>
 <table><tr><th>Mức NLHVDS</th><th>Ai</th><th>Giao dịch</th></tr>
-<tr><td>Đầy đủ</td><td>Từ <b>đủ 18</b></td><td>Tự mình</td></tr>
-<tr><td>Chưa đầy đủ – <b>chưa đủ 6</b></td><td>Từ lúc sinh đến chưa đủ 6 tuổi</td><td>Người đại diện xác lập, thực hiện (Đ21 k2). Giao dịch đáp ứng <b>nhu cầu thiết yếu hằng ngày</b> của trẻ thì <b>không bị vô hiệu</b> (Đ125 k2a)</td></tr>
-<tr><td>Chưa đầy đủ – <b>6 đến &lt;15</b></td><td>Từ đủ 6 đến chưa đủ 15</td><td>Phải được người đại diện <b>đồng ý</b>, trừ giao dịch phục vụ <b>nhu cầu sinh hoạt hằng ngày phù hợp lứa tuổi</b></td></tr>
-<tr><td>Chưa đầy đủ – <b>15 đến &lt;18</b></td><td>Từ đủ 15 đến chưa đủ 18</td><td>Tự mình làm, trừ giao dịch về <b>BĐS, động sản phải đăng ký</b> và giao dịch khác luật quy định thì phải được người đại diện đồng ý</td></tr>
+<tr><td>Đầy đủ</td><td>Từ <b class="key">đủ 18</b></td><td>Tự mình</td></tr>
+<tr><td>Chưa đầy đủ – <b class="key">chưa đủ 6</b></td><td>Từ lúc sinh đến chưa đủ 6 tuổi</td><td>Người đại diện xác lập, thực hiện (Đ21 k2). Giao dịch đáp ứng <b>nhu cầu thiết yếu hằng ngày</b> của trẻ thì <b>không bị vô hiệu</b> (Đ125 k2a)</td></tr>
+<tr><td>Chưa đầy đủ – <b class="key">6 đến &lt;15</b></td><td>Từ đủ 6 đến chưa đủ 15</td><td>Phải được người đại diện <b>đồng ý</b>, trừ giao dịch phục vụ <b>nhu cầu sinh hoạt hằng ngày phù hợp lứa tuổi</b></td></tr>
+<tr><td>Chưa đầy đủ – <b class="key">15 đến &lt;18</b></td><td>Từ đủ 15 đến chưa đủ 18</td><td>Tự mình làm, trừ giao dịch về <b>BĐS, động sản phải đăng ký</b> và giao dịch khác luật quy định thì phải được người đại diện đồng ý</td></tr>
 </table>
 <h4>3 trường hợp đặc biệt – phải có quyết định của Tòa án</h4>
 <table><tr><th></th><th>Mất NLHVDS (Đ22)</th><th>Khó khăn trong nhận thức, làm chủ hành vi (Đ23)</th><th>Hạn chế NLHVDS (Đ24)</th></tr>
-<tr><td>Ai</td><td><b>Bệnh tâm thần hoặc bệnh khác</b>, <b>không thể</b> nhận thức, làm chủ hành vi</td><td><b>Người thành niên</b>, do tình trạng <b>thể chất hoặc tinh thần</b> mà <b>không đủ</b> khả năng nhận thức, làm chủ hành vi, <b>chưa đến mức mất</b></td><td>Nghiện <b>ma túy, chất kích thích khác</b> dẫn đến <b>phá tán tài sản của gia đình</b></td></tr>
+<tr><td>Ai</td><td><b>Bệnh tâm thần hoặc bệnh khác</b>, <b>không thể</b> nhận thức, làm chủ hành vi</td><td><b>Người thành niên</b>, do tình trạng <b>thể chất hoặc tinh thần</b> mà <b>không đủ</b> khả năng nhận thức, làm chủ hành vi, <b>chưa đến mức mất</b></td><td>Nghiện <b class="key">ma túy, chất kích thích khác</b> dẫn đến <b class="key">phá tán tài sản của gia đình</b></td></tr>
 <tr><td>Ai được yêu cầu</td><td>Người có quyền, lợi ích liên quan; cơ quan, tổ chức hữu quan</td><td><b>Chính người đó</b> + người có quyền, lợi ích liên quan + cơ quan, tổ chức hữu quan</td><td>Người có quyền, lợi ích liên quan; cơ quan, tổ chức hữu quan</td></tr>
 <tr><td>Giám định pháp y tâm thần</td><td><b>Có</b></td><td><b>Có</b></td><td><b>Không</b></td></tr>
 <tr><td>Tòa quyết định thêm</td><td>Có <b>người giám hộ</b></td><td><b>Chỉ định người giám hộ</b> + <b>xác định quyền, nghĩa vụ</b> của người giám hộ</td><td>Quyết định <b>người đại diện theo pháp luật</b> + <b>phạm vi đại diện</b></td></tr>
@@ -233,11 +233,11 @@ c2: `
 
 
 <h3>3. Pháp nhân & chủ thể khác</h3>
-<p><b>4 điều kiện (Đ74)</b> – điều kiện tiên quyết: trước hết phải là một <b>tổ chức</b> (cá nhân không bao giờ là pháp nhân). Thiếu 1 điều kiện là không phải pháp nhân:</p>
+<p><b class="key">4 điều kiện (Đ74)</b> – điều kiện tiên quyết: trước hết phải là một <b>tổ chức</b> (cá nhân không bao giờ là pháp nhân). Thiếu 1 điều kiện là không phải pháp nhân:</p>
 <ol class="steps">
 <li><b>Được thành lập theo BLDS hoặc luật khác liên quan</b> (Đ82). Nhóm bạn tự góp tiền làm ăn, không đăng ký → không phải pháp nhân.</li>
 <li><b>Có cơ cấu tổ chức theo Đ83</b>: phải có <b>cơ quan điều hành</b> (giám đốc, hội đồng quản trị…).</li>
-<li><b>Có tài sản độc lập</b> với cá nhân, pháp nhân khác và <b>tự chịu trách nhiệm</b> bằng tài sản đó: tài sản tổ chức tách khỏi tài sản của chủ, thành viên.</li>
+<li><b class="key">Có tài sản độc lập</b> với cá nhân, pháp nhân khác và <b>tự chịu trách nhiệm</b> bằng tài sản đó: tài sản tổ chức tách khỏi tài sản của chủ, thành viên.</li>
 <li><b>Nhân danh mình</b> tham gia quan hệ pháp luật một cách độc lập: tự đứng tên ký hợp đồng, tự kiện và bị kiện (qua người đại diện).</li></ol>
 <table><tr><th>Tổ chức</th><th>Pháp nhân?</th><th>Vì sao</th></tr>
 <tr><td>Công ty TNHH, công ty cổ phần</td><td class="yes">✔</td><td>Đủ 4 điều kiện</td></tr>
@@ -253,7 +253,7 @@ c2: `
 <li><b>2 cách thành lập</b>: theo <b>sáng kiến của cá nhân, pháp nhân</b> (vài người góp vốn mở công ty cổ phần; công ty lập công ty con; người dân lập hội, quỹ từ thiện) hoặc theo <b>quyết định của CQNN có thẩm quyền</b> (Chính phủ lập Bộ; UBND tỉnh lập bệnh viện, trường công).</li>
 <li><b>3 loại đăng ký</b>: đăng ký <b>thành lập</b>; đăng ký <b>thay đổi</b> (tên, trụ sở, người đại diện, vốn); đăng ký <b>khác</b> (tạm ngừng, giải thể…).</li>
 <li>Việc đăng ký phải <b>công bố công khai</b> để người ngoài tra cứu trước khi giao dịch.</li>
-<li>Liên hệ Đ86: pháp nhân phải đăng ký thì <b>NLPLDS phát sinh từ khi ghi vào sổ đăng ký</b>.</li></ul></div>
+<li>Liên hệ Đ86: pháp nhân phải đăng ký thì <b class="key">NLPLDS phát sinh từ khi ghi vào sổ đăng ký</b>.</li></ul></div>
 <div class="card"><h4>Cơ cấu tổ chức (Đ83)</h4><ul>
 <li><b>Bắt buộc</b> có <b>cơ quan điều hành</b> (giám đốc/tổng giám đốc, HĐQT; hiệu trưởng). Tổ chức, nhiệm vụ, quyền hạn ghi trong <b>điều lệ</b> hoặc <b>quyết định thành lập</b> – không phải BLDS quy định cụ thể.</li>
 <li><b>Có thể</b> có cơ quan khác theo quyết định của pháp nhân hoặc theo luật (ban kiểm soát, đại hội đồng cổ đông của công ty cổ phần, phòng ban).</li></ul></div></div>
@@ -291,23 +291,23 @@ c2: `
 <table><tr><th>Pháp nhân thương mại (Đ75)</th><th>Pháp nhân phi thương mại (Đ76)</th></tr>
 <tr><td>Mục tiêu chính là <b>lợi nhuận</b>, lợi nhuận <b>được chia</b> cho thành viên</td><td>Không lấy lợi nhuận làm mục tiêu chính; nếu có lợi nhuận <b>không được chia</b></td></tr>
 <tr><td>Doanh nghiệp, tổ chức kinh tế khác</td><td>Cơ quan NN, đơn vị vũ trang, tổ chức chính trị, chính trị – xã hội, xã hội – nghề nghiệp, quỹ xã hội, quỹ từ thiện, doanh nghiệp xã hội…</td></tr></table>
-<p><b>Chi nhánh, văn phòng đại diện (Đ84)</b>: đơn vị phụ thuộc, <b>không phải pháp nhân</b>. Chi nhánh thực hiện toàn bộ hoặc một phần chức năng của pháp nhân; VPĐD đại diện trong phạm vi được giao, bảo vệ lợi ích pháp nhân.</p>
+<p><b class="key">Chi nhánh, văn phòng đại diện (Đ84)</b>: đơn vị phụ thuộc, <b>không phải pháp nhân</b>. Chi nhánh thực hiện toàn bộ hoặc một phần chức năng của pháp nhân; VPĐD đại diện trong phạm vi được giao, bảo vệ lợi ích pháp nhân.</p>
 
 
 <h3>4. Tài sản & quyền sở hữu</h3>
-<p>Tài sản = <b>vật, tiền, giấy tờ có giá, quyền tài sản</b> (Đ105).</p>
+<p>Tài sản = <b class="key">vật, tiền, giấy tờ có giá, quyền tài sản</b> (Đ105).</p>
 <table><tr><th>Loại</th><th>Ví dụ</th><th>Bẫy</th></tr>
 <tr><td><b>Vật</b></td><td>Nhà, xe, điện thoại, con bò</td><td>Tiền cổ mua để sưu tầm là <b>vật</b>, không phải tiền</td></tr>
 <tr><td><b>Tiền</b></td><td>Tiền Việt Nam đang lưu hành</td><td></td></tr>
-<tr><td><b>Giấy tờ có giá</b></td><td>Cổ phiếu, trái phiếu, séc, hối phiếu, kỳ phiếu</td><td><b>Sổ đỏ, giấy đăng ký xe, CCCD không phải tài sản</b> – chỉ là giấy chứng nhận quyền; chính quyền đó mới là tài sản</td></tr>
+<tr><td><b>Giấy tờ có giá</b></td><td>Cổ phiếu, trái phiếu, séc, hối phiếu, kỳ phiếu</td><td><b class="key">Sổ đỏ, giấy đăng ký xe, CCCD không phải tài sản</b> – chỉ là giấy chứng nhận quyền; chính quyền đó mới là tài sản</td></tr>
 <tr><td><b>Quyền tài sản</b></td><td>Quyền sử dụng đất, quyền đòi nợ, quyền tài sản đối với quyền tác giả</td><td>Phải <b>trị giá được bằng tiền</b></td></tr></table>
 <p class="tip"><b>Bộ phận cơ thể người không phải tài sản.</b></p>
 <table><tr><th>Phân loại tài sản</th><th>Ghi nhớ & ví dụ</th></tr>
-<tr><td>Bất động sản / động sản (Đ107)</td><td><b>BĐS</b>: đất đai; nhà, công trình gắn liền với đất; tài sản khác gắn liền với đất, nhà, công trình (cây lâu năm trên đất, hệ thống điện nước âm tường); tài sản khác theo luật. <b>Động sản</b>: mọi tài sản không phải BĐS.<br>Bẫy: cây <b>đã chặt</b> → động sản; nhà lắp ghép <b>chưa gắn vào đất</b> → động sản; <b>xe máy, ô tô dù phải đăng ký vẫn là động sản</b>.</td></tr>
+<tr><td>Bất động sản / động sản (Đ107)</td><td><b>BĐS</b>: đất đai; nhà, công trình gắn liền với đất; tài sản khác gắn liền với đất, nhà, công trình (cây lâu năm trên đất, hệ thống điện nước âm tường); tài sản khác theo luật. <b>Động sản</b>: mọi tài sản không phải BĐS.<br>Bẫy: cây <b>đã chặt</b> → động sản; nhà lắp ghép <b>chưa gắn vào đất</b> → động sản; <b class="key">xe máy, ô tô dù phải đăng ký vẫn là động sản</b>.</td></tr>
 <tr><td>Hiện có / hình thành trong tương lai (Đ108)</td><td>Căn hộ chung cư bán khi chưa xây xong; lúa sẽ thu hoạch vụ tới</td></tr>
 <tr><td>Phải đăng ký / không phải đăng ký quyền sở hữu</td><td>Nhà đất, ô tô, xe máy, tàu bay phải đăng ký; điện thoại, laptop thì không. Dùng ở: người 15–&lt;18 giao dịch <b>động sản phải đăng ký</b> cần người đại diện đồng ý; sơ đồ đòi lại tài sản (Đ167 động sản không đăng ký – Đ168 có đăng ký, BĐS)</td></tr>
 <tr><td>Tự do / hạn chế / cấm lưu thông</td><td>Tự do: gạo, quần áo. Hạn chế (cần giấy phép, điều kiện): vũ khí thể thao, thuốc gây nghiện dùng trong y tế, vàng miếng. Cấm: ma túy, vũ khí quân dụng → mua bán thì giao dịch <b>vô hiệu</b> (vi phạm điều cấm)</td></tr>
-<tr><td>Hoa lợi / lợi tức (Đ109)</td><td><b>Hoa lợi</b> = sản vật tự nhiên tài sản mang lại (trứng gà, bê con, trái cây). <b>Lợi tức</b> = khoản lợi thu được từ khai thác tài sản (tiền cho thuê nhà, lãi tiết kiệm). Mẹo: hoa lợi <b>tự sinh ra</b>, lợi tức do <b>con người khai thác</b> mà có.</td></tr></table>
+<tr><td>Hoa lợi / lợi tức (Đ109)</td><td><b>Hoa lợi</b> = sản vật tự nhiên tài sản mang lại (trứng gà, bê con, trái cây). <b>Lợi tức</b> = khoản lợi thu được từ khai thác tài sản (tiền cho thuê nhà, lãi tiết kiệm). Mẹo: hoa lợi <b class="key">tự sinh ra</b>, lợi tức do <b class="key">con người khai thác</b> mà có.</td></tr></table>
 <table><tr><th>Phân loại vật</th><th>Ví dụ</th><th>Ý nghĩa</th></tr>
 <tr><td>Vật chính / vật phụ (Đ110)</td><td>Tivi – điều khiển; điện thoại – sạc</td><td>Giao vật chính thì phải giao kèm vật phụ, trừ có thỏa thuận khác</td></tr>
 <tr><td>Chia được / không chia được (Đ111)</td><td>Gạo, xăng / con trâu, chiếc xe</td><td>Vật không chia được mà cần chia thì trị giá thành tiền để chia</td></tr>
@@ -352,12 +352,12 @@ c2: `
 <h4>Điều kiện hình thức (Đ117 k2, Đ119, Đ129)</h4>
 <p><b>Nguyên tắc tự do hình thức</b>: lời nói, văn bản hoặc hành vi cụ thể (bỏ tiền vào máy bán nước). Email, tin nhắn điện tử (thông điệp dữ liệu) = <b>văn bản</b>. Phần lớn giao dịch (mua bánh mì, mua laptop, mua xe máy) không có điều kiện hình thức.</p>
 <table><tr><th>Giao dịch luật bắt buộc hình thức</th><th>Hình thức</th></tr>
-<tr><td>Chuyển nhượng, tặng cho, thế chấp <b>quyền sử dụng đất</b>; mua bán, tặng cho <b>nhà ở</b></td><td>Văn bản <b>có công chứng hoặc chứng thực</b>, và đăng ký</td></tr>
+<tr><td>Chuyển nhượng, tặng cho, thế chấp <b>quyền sử dụng đất</b>; mua bán, tặng cho <b>nhà ở</b></td><td>Văn bản <b class="key">có công chứng hoặc chứng thực</b>, và đăng ký</td></tr>
 <tr><td><b>Di chúc</b></td><td>Văn bản; di chúc miệng chỉ khi tính mạng bị đe dọa và đủ điều kiện (Đ629, 630)</td></tr>
 <tr><td><b>Hợp đồng lao động</b></td><td>Văn bản; HĐ dưới 1 tháng có thể bằng lời nói</td></tr></table>
 <div class="flow">
 <div class="fstep"><b>Vi phạm hình thức → nguyên tắc: vô hiệu (Đ129).</b></div>
-<div class="fstep"><b>Ngoại lệ "đã thực hiện ít nhất 2/3 nghĩa vụ"</b>: luật buộc văn bản mà văn bản không đúng quy định, hoặc buộc công chứng, chứng thực mà không làm, nhưng một bên/các bên đã thực hiện <b>ít nhất 2/3 nghĩa vụ</b> → theo yêu cầu, <b>Tòa công nhận hiệu lực</b> (không phải công chứng, chứng thực nữa).</div>
+<div class="fstep"><b>Ngoại lệ "đã thực hiện ít nhất 2/3 nghĩa vụ"</b>: luật buộc văn bản mà văn bản không đúng quy định, hoặc buộc công chứng, chứng thực mà không làm, nhưng một bên/các bên đã thực hiện <b class="key">ít nhất 2/3 nghĩa vụ</b> → theo yêu cầu, <b>Tòa công nhận hiệu lực</b> (không phải công chứng, chứng thực nữa).</div>
 <div class="fstep"><b>VD:</b> A bán nhà cho B bằng giấy viết tay. B đã trả <b>80%</b> tiền, A đổi ý → B yêu cầu Tòa công nhận → hợp đồng <b>có hiệu lực</b>. Nếu B mới trả <b>30%</b> → <b>vô hiệu</b>, hai bên hoàn trả.</div></div>
 
 <h4>Ngoại lệ của từng điều kiện</h4>
@@ -417,7 +417,7 @@ c2: `
 <p>Mọi câu đòi lại tài sản đều xoay quanh 2 khái niệm về <b>chiếm hữu</b> của người đang giữ tài sản:</p>
 <div class="grid2">
  <div class="card"><h4>🔎 Có căn cứ pháp luật? (Đ165)</h4><p>Có căn cứ khi người giữ là: chủ sở hữu; người được chủ ủy quyền quản lý; người nhận qua <b>giao dịch hợp pháp</b> (với chính chủ hoặc người được quyền); người nhặt được tài sản đúng thủ tục… Ngoài các trường hợp đó → <b>không có căn cứ PL</b> (chiếm hữu bất hợp pháp).</p><p class="tip">Mua/nhận từ người chỉ được <i>mượn, thuê, giữ hộ</i> → không có căn cứ PL.</p></div>
- <div class="card"><h4>🤝 Ngay tình hay không? (Đ180–181)</h4><p><b>Ngay tình</b>: có căn cứ để tin mình có quyền với tài sản.<br><b>Không ngay tình</b>: <b>biết hoặc phải biết</b> mình không có quyền (mua giá rẻ bất thường, biết là đồ của người khác, sơn lại để chủ không nhận ra…).</p></div>
+ <div class="card"><h4>🤝 Ngay tình hay không? (Đ180–181)</h4><p><b class="key">Ngay tình</b>: có căn cứ để tin mình có quyền với tài sản.<br><b class="key">Không ngay tình</b>: <b>biết hoặc phải biết</b> mình không có quyền (mua giá rẻ bất thường, biết là đồ của người khác, sơn lại để chủ không nhận ra…).</p></div>
 </div>
 
 <h4 style="margin-top:22px">🗺️ Sơ đồ quyết định</h4>
@@ -518,7 +518,7 @@ c2: `
  <div class="card"><h4>c) C bán cho Q</h4>
   <div class="path"><span>Động sản không phải đăng ký</span><span>① Không có căn cứ PL</span><span>② Q ngay tình</span><span>④ Có đền bù (mua)</span><span class="hit">⑤ Rời THEO ý chí (A tự cho B mượn)</span><span class="res no">✘ Không đòi được Q – A kiện B bồi thường</span></div></div>
 </div>
-<p class="tip">Ghi nhớ nhanh: <b>tặng thì luôn đòi được</b>; <b>mua</b> thì chỉ đòi được khi đồ bị <b>trộm, mất, lừa</b>; nhà, đất, xe có giấy tờ thì <b>gần như luôn đòi được</b>. Tiền mặt đã tiêu thì không đòi người nhận, chỉ đòi người vay/mượn.</p>
+<p class="tip">Ghi nhớ nhanh: <b class="key">tặng thì luôn đòi được</b>; <b>mua</b> thì chỉ đòi được khi đồ bị <b>trộm, mất, lừa</b>; nhà, đất, xe có giấy tờ thì <b>gần như luôn đòi được</b>. Tiền mặt đã tiêu thì không đòi người nhận, chỉ đòi người vay/mượn.</p>
 
 <h3>7. Nghĩa vụ, biện pháp bảo đảm, hợp đồng</h3>
 <p class="tip"><b>Vì sao học quyền xong lại học nghĩa vụ?</b> Quyền của bên này = nghĩa vụ của bên kia (A có quyền đòi nợ ↔ B có nghĩa vụ trả). Quyền sở hữu cho biết <b>ai có gì</b> (đứng yên); nghĩa vụ cho biết <b>ai phải làm gì cho ai</b> – tài sản dịch chuyển (mua bán, vay, đền bù) đều qua nghĩa vụ. Chuỗi slide: sở hữu (3.1) → nghĩa vụ (3.2) → bảo đảm nghĩa vụ (3.3) → hợp đồng (3.4) và bồi thường ngoài hợp đồng (3.5) là 2 nguồn sinh nghĩa vụ → thừa kế (3.6). Ngân hàng đề gần như <b>không có câu</b> về mục 7–8: nắm khung là đủ.</p>
@@ -553,7 +553,7 @@ c2: `
 
 <h4>Hợp đồng dân sự (Đ385)</h4>
 <p><b>Hợp đồng</b> = sự <b>thỏa thuận</b> giữa các bên về việc xác lập, thay đổi, chấm dứt quyền, nghĩa vụ dân sự. Điều kiện hiệu lực: như <b>Đ117</b>. Hình thức: lời nói, văn bản, hành vi cụ thể.</p>
-<p><b>Trình tự</b>: <b>đề nghị</b> giao kết → bên kia <b>chấp nhận</b>. VD: A nhắn "bán xe cho ông 20 triệu, trả lời trước thứ 6"; B trả lời "ok" trước thứ 6 → hợp đồng giao kết. <b>Im lặng không phải là chấp nhận</b>, trừ khi đã thỏa thuận trước.</p>
+<p><b>Trình tự</b>: <b>đề nghị</b> giao kết → bên kia <b>chấp nhận</b>. VD: A nhắn "bán xe cho ông 20 triệu, trả lời trước thứ 6"; B trả lời "ok" trước thứ 6 → hợp đồng giao kết. <b class="key">Im lặng không phải là chấp nhận</b>, trừ khi đã thỏa thuận trước.</p>
 <table><tr><th>Thời điểm giao kết (Đ400)</th><th>Khi</th></tr>
 <tr><td>Qua tin nhắn, thư</td><td>Bên đề nghị <b>nhận được</b> chấp nhận</td></tr>
 <tr><td>Nói miệng</td><td>Các bên <b>thỏa thuận xong</b> nội dung</td></tr>
@@ -572,7 +572,7 @@ c2: `
 <p>Trách nhiệm phát sinh giữa các chủ thể <b>trước đó không có hợp đồng</b>, hoặc có hợp đồng nhưng thiệt hại <b>không xuất phát từ việc thực hiện hợp đồng</b>.</p>
 <p><b>VD</b>: tài xế tông người đi đường (không có hợp đồng nào); người thuê nhà <b>đánh</b> chủ nhà bị thương (có hợp đồng thuê, nhưng hành vi đánh người không liên quan đến thực hiện hợp đồng).</p>
 <div class="card"><h4>3 căn cứ phát sinh (Đ584)</h4><ol class="steps"><li>Có <b>thiệt hại thực tế</b> xảy ra</li><li>Có <b>hành vi gây thiệt hại</b> (trái pháp luật)</li><li>Có <b>quan hệ nhân quả</b> giữa hành vi và thiệt hại</li></ol>
-<p class="tip"><b>Lưu ý yếu tố lỗi</b>: BLDS 2015 <b>không bắt buộc có lỗi</b>. Người gây thiệt hại vẫn phải bồi thường cả khi không có lỗi; chỉ được miễn nếu do <b>sự kiện bất khả kháng</b> hoặc <b>hoàn toàn do lỗi bên bị thiệt hại</b>. VD điển hình: <b>nguồn nguy hiểm cao độ</b> (ô tô, điện cao thế, hóa chất) – chủ sở hữu bồi thường <b>dù không có lỗi</b> (Đ601). Lỗi vẫn quan trọng khi <b>chia trách nhiệm</b> và <b>giảm mức bồi thường</b>.</p></div>
+<p class="tip"><b>Lưu ý yếu tố lỗi</b>: BLDS 2015 <b class="key">không bắt buộc có lỗi</b>. Người gây thiệt hại vẫn phải bồi thường cả khi không có lỗi; chỉ được miễn nếu do <b>sự kiện bất khả kháng</b> hoặc <b>hoàn toàn do lỗi bên bị thiệt hại</b>. VD điển hình: <b>nguồn nguy hiểm cao độ</b> (ô tô, điện cao thế, hóa chất) – chủ sở hữu bồi thường <b>dù không có lỗi</b> (Đ601). Lỗi vẫn quan trọng khi <b>chia trách nhiệm</b> và <b>giảm mức bồi thường</b>.</p></div>
 <table><tr><th>5 nguyên tắc bồi thường (Đ585)</th><th>Ví dụ</th></tr>
 <tr><td>① <b>Toàn bộ và kịp thời</b>. Các bên được thỏa thuận mức, hình thức (tiền, hiện vật, làm một việc), phương thức (một lần/nhiều lần); không thỏa thuận được thì căn cứ từng loại thiệt hại, mức độ lỗi</td><td>Làm vỡ điện thoại 10 triệu → đền 10 triệu hoặc mua cái mới đền</td></tr>
 <tr><td>② <b>Được giảm mức bồi thường</b> khi có <b>đủ cả 2</b>: (i) <b>không có lỗi hoặc lỗi vô ý</b>; (ii) thiệt hại <b>quá lớn</b> so với khả năng kinh tế trước mắt và lâu dài</td><td>Sinh viên <b>vô ý</b> làm cháy xe 3 tỷ, cả đời không đủ tiền đền → được giảm. <b>Cố ý</b> → <b>không</b> được giảm</td></tr>
@@ -595,7 +595,7 @@ c2: `
 <h4>A1. Quyền thừa kế (Đ609) – người để lại di sản</h4>
 <ul><li>Cá nhân có quyền <b>lập di chúc</b> định đoạt tài sản; <b>để lại</b> tài sản cho người thừa kế theo pháp luật; <b>hưởng</b> di sản theo di chúc hoặc theo pháp luật.</li>
 <li><b>Người thừa kế không là cá nhân</b> (cơ quan, tổ chức, pháp nhân) <b>chỉ được hưởng theo di chúc</b>.</li>
-<li><b>Người để lại di sản chỉ có thể là CÁ NHÂN</b> (pháp nhân không "chết", chỉ chấm dứt). Có thể là người thành niên <b>hoặc chưa thành niên có tài sản riêng</b>.</li></ul>
+<li><b class="key">Người để lại di sản chỉ có thể là CÁ NHÂN</b> (pháp nhân không "chết", chỉ chấm dứt). Có thể là người thành niên <b>hoặc chưa thành niên có tài sản riêng</b>.</li></ul>
 
 <h4>A2. Thời điểm, địa điểm mở thừa kế</h4>
 <ul><li><b>Thời điểm mở thừa kế</b> = thời điểm người có tài sản <b>chết</b> hoặc bị Tòa <b>tuyên bố là đã chết</b> (ngày chết do Tòa xác định). Mọi thứ tính tại mốc này: di sản, ai còn sống, ai là con chưa thành niên, thời hiệu…</li>
@@ -621,7 +621,7 @@ c2: `
 <div class="card"><h4>Cách xác định di sản (slide "Cách chia thừa kế")</h4>
 <ul><li>Tài sản chung vợ chồng → <b>chia đôi</b>, nửa của người chết là di sản.</li>
 <li>Tài sản chung với <b>người tình</b> → của người chết chỉ còn <b>1/4</b>: ông A có vợ B (tài sản chung X), sống với chị C (tài sản chung Y). Chị C lấy Y/2; nửa Y/2 của A tạo ra trong thời kỳ hôn nhân với B nên nhập vào khối chung với B → <span class="formula">Di sản của A = (X + Y/2) / 2</span><br>VD: X = 10 tỷ, Y = 4 tỷ → C lấy 2 tỷ; (10 + 2) / 2 = <b>6 tỷ</b>.</li>
-<li><b>Tiền phúng điếu</b>: phát sinh sau khi chết, cho gia đình → <b>không phải di sản</b>. <b>Trúng xổ số</b> trong thời kỳ hôn nhân → tài sản <b>chung</b>. Tài sản được hưởng thừa kế → tài sản <b>riêng</b> của vợ/chồng.</li>
+<li><b class="key">Tiền phúng điếu</b>: phát sinh sau khi chết, cho gia đình → <b>không phải di sản</b>. <b>Trúng xổ số</b> trong thời kỳ hôn nhân → tài sản <b>chung</b>. Tài sản được hưởng thừa kế → tài sản <b>riêng</b> của vợ/chồng.</li>
 <li>Trừ <b>nghĩa vụ</b> của người chết: chi phí mai táng hợp lý, nợ… <b>trừ thẳng vào di sản</b> rồi mới chia.</li></ul></div>
 <p><b>Di sản có gồm nghĩa vụ không?</b> Slide nêu 3 quan điểm: QĐ1 = tài sản + mọi nghĩa vụ; <b>QĐ2 = tài sản + nghĩa vụ trong phạm vi di sản</b>; QĐ3 = chỉ tài sản. BLDS theo <b>QĐ2</b> (Đ615): người thừa kế trả nợ của người chết <b>trong phạm vi di sản</b> nhận được – di sản 1 tỷ, nợ 3 tỷ thì chỉ trả tối đa 1 tỷ, không phải bù bằng tiền túi.</p>
 
@@ -631,7 +631,7 @@ c2: `
 <div class="card"><h4>Đáp án các câu hỏi "Lưu ý cá nhân" trong slide</h4>
 <ul><li><b>Thai nhi có là người thừa kế?</b> Có, nếu đã thành thai trước khi người để lại di sản chết <b>và sinh ra còn sống</b>.</li>
 <li><b>Sinh ra còn sống bao lâu?</b> Luật không đòi thời gian tối thiểu – chỉ cần sinh ra <b>còn sống</b>. Slide: chết trước khi sinh hoặc <b>chết ngay khi vừa sinh</b> → phần di chúc dành cho thai nhi chia theo pháp luật cho người thừa kế của người lập di chúc. Sinh ra sống một thời gian rồi mới chết → vẫn hưởng; phần đó thành di sản của đứa trẻ, chia cho người thừa kế của đứa trẻ.</li>
-<li><b>Sinh ra sau khi người để lại di sản chết bao nhiêu ngày?</b> Thường dùng mốc <b>300 ngày</b> (Luật HNGĐ Đ88: con sinh ra trong 300 ngày kể từ khi chấm dứt hôn nhân là con chung).</li></ul></div>
+<li><b>Sinh ra sau khi người để lại di sản chết bao nhiêu ngày?</b> Thường dùng mốc <b class="key">300 ngày</b> (Luật HNGĐ Đ88: con sinh ra trong 300 ngày kể từ khi chấm dứt hôn nhân là con chung).</li></ul></div>
 
 <h4>A5. Từ chối, không được hưởng, Nhà nước hưởng, thời hiệu</h4>
 <table><tr><th>Chế định</th><th>Nội dung</th></tr>
@@ -650,8 +650,8 @@ c2: `
 
 <h4>B2. Hàng thừa kế (Đ651) – còn người hàng trước thì hàng sau không hưởng; cùng hàng chia đều</h4>
 <table><tr><th>Hàng</th><th>Gồm</th></tr>
-<tr><td><b>1</b></td><td><b>Vợ, chồng; cha đẻ, mẹ đẻ, cha nuôi, mẹ nuôi; con đẻ, con nuôi</b> của người chết. (+ <b>con riêng – bố dượng, mẹ kế</b> nếu có quan hệ chăm sóc, nuôi dưỡng nhau như cha con, mẹ con – Đ654)</td></tr>
-<tr><td><b>2</b></td><td><b>Ông bà nội, ngoại; anh chị em ruột</b>; <b>cháu ruột</b> gọi người chết là ông bà nội, ngoại</td></tr>
+<tr><td><b>1</b></td><td><b class="key">Vợ, chồng; cha đẻ, mẹ đẻ, cha nuôi, mẹ nuôi; con đẻ, con nuôi</b> của người chết. (+ <b>con riêng – bố dượng, mẹ kế</b> nếu có quan hệ chăm sóc, nuôi dưỡng nhau như cha con, mẹ con – Đ654)</td></tr>
+<tr><td><b>2</b></td><td><b class="key">Ông bà nội, ngoại; anh chị em ruột</b>; <b>cháu ruột</b> gọi người chết là ông bà nội, ngoại</td></tr>
 <tr><td><b>3</b></td><td><b>Cụ nội, cụ ngoại</b>; <b>bác, chú, cậu, cô, dì ruột</b>; <b>cháu ruột</b> gọi người chết là bác, chú, cậu, cô, dì ruột; <b>chắt ruột</b> gọi người chết là cụ nội, ngoại</td></tr></table>
 <div class="card"><h4>Vợ, chồng hợp pháp – đáp án câu hỏi trong slide</h4>
 <ul><li>Hợp pháp = có <b>đăng ký kết hôn</b>. <b>Hôn nhân thực tế (NQ 35/2000/QH10)</b>: chung sống như vợ chồng <b>trước 3/1/1987</b> chưa đăng ký → <b>vẫn là vợ chồng hợp pháp</b>; từ 3/1/1987 đến 1/1/2001 → phải đăng ký <b>trước 1/1/2003</b>, không thì không được công nhận; <b>từ 1/1/2001</b> chung sống không đăng ký → <b>không phải vợ chồng</b>.</li>
@@ -667,7 +667,7 @@ c2: `
 <h4>B3. Thừa kế thế vị (Đ652)</h4>
 <ul><li><b>Con chết trước hoặc cùng lúc</b> với cha/mẹ → <b>cháu</b> hưởng phần mà cha/mẹ cháu lẽ ra được hưởng nếu còn sống.</li>
 <li><b>Cháu cũng chết trước hoặc cùng lúc</b> → <b>chắt</b> hưởng phần mà cha/mẹ chắt lẽ ra được hưởng.</li>
-<li>⭐ <b>Chỉ áp dụng với thừa kế theo pháp luật</b>, không áp dụng với di chúc.</li>
+<li>⭐ <b class="key">Chỉ áp dụng với thừa kế theo pháp luật</b>, không áp dụng với di chúc.</li>
 <li>Khác <b>thừa kế chuyển tiếp</b>: con chết <b>sau</b> cha/mẹ (chưa kịp chia) → phần con được hưởng thành di sản của con → chia cho vợ, con, cha mẹ… của người con đó.</li></ul>
 
 <h4>C1. Di chúc – khái niệm, điều kiện có hiệu lực</h4>
@@ -678,9 +678,9 @@ c2: `
 <li><b>Hình thức</b> đúng luật (bảng dưới).</li></ol>
 <table><tr><th>Hình thức</th><th>Yêu cầu</th></tr>
 <tr><td>Văn bản <b>không có người làm chứng</b> (Đ633)</td><td>Người lập <b>tự tay viết</b> và <b>tự ký</b> (hoặc điểm chỉ). Người lập phải bình thường, không khiếm khuyết (câm, điếc, mù, khuyết tay chân, mù chữ). Slide thảo luận: viết bằng chân, miệng đã thuần thục, chữ ổn định thì có thể chấp nhận nếu chứng minh được là chữ của người lập.</td></tr>
-<tr><td>Văn bản <b>có người làm chứng</b> (Đ634)</td><td>Không tự viết được thì tự đánh máy hoặc nhờ người viết/đánh máy hộ, có <b>2 người làm chứng</b>; người lập ký/điểm chỉ <b>trước mặt</b> người làm chứng; người làm chứng xác nhận và ký.</td></tr>
+<tr><td>Văn bản <b>có người làm chứng</b> (Đ634)</td><td>Không tự viết được thì tự đánh máy hoặc nhờ người viết/đánh máy hộ, có <b class="key">2 người làm chứng</b>; người lập ký/điểm chỉ <b>trước mặt</b> người làm chứng; người làm chứng xác nhận và ký.</td></tr>
 <tr><td>Văn bản <b>có công chứng, chứng thực</b> (Đ635, 636)</td><td>Tại tổ chức hành nghề công chứng hoặc <b>UBND cấp xã</b>: người lập tuyên bố nội dung, công chứng viên/người chứng thực ghi lại; người lập ký/điểm chỉ; công chứng viên ký. Không đọc, nghe, ký được thì nhờ người làm chứng. <b>Người khiếm khuyết thể chất, mù chữ phải dùng hình thức này</b> (có người làm chứng).</td></tr>
-<tr><td><b>Di chúc miệng</b> (Đ629, Đ630 k5)</td><td>Chỉ khi <b>tính mạng bị cái chết đe dọa</b> và <b>không thể lập văn bản</b>. <b>2 người làm chứng</b> ghi chép lại, cùng ký/điểm chỉ; trong <b>5 ngày làm việc</b> phải được công chứng/chứng thực xác nhận chữ ký người làm chứng. Sau <b>3 tháng</b> người lập còn sống, minh mẫn → di chúc miệng <b>mặc nhiên bị hủy</b>.</td></tr></table>
+<tr><td><b>Di chúc miệng</b> (Đ629, Đ630 k5)</td><td>Chỉ khi <b>tính mạng bị cái chết đe dọa</b> và <b>không thể lập văn bản</b>. <b>2 người làm chứng</b> ghi chép lại, cùng ký/điểm chỉ; trong <b class="key">5 ngày làm việc</b> phải được công chứng/chứng thực xác nhận chữ ký người làm chứng. Sau <b>3 tháng</b> người lập còn sống, minh mẫn → di chúc miệng <b>mặc nhiên bị hủy</b>.</td></tr></table>
 <p><b>Người không được làm chứng (Đ632)</b>: <b>người thừa kế</b> theo di chúc hoặc theo pháp luật của người lập; người có <b>quyền, nghĩa vụ tài sản liên quan</b> tới nội dung di chúc; <b>người chưa thành niên</b>, người <b>mất NLHVDS</b>, người <b>khó khăn trong nhận thức</b>.</p>
 
 <h4>C2. Quyền người lập, hiệu lực, người thừa kế bắt buộc</h4>
@@ -691,7 +691,7 @@ c2: `
 <div class="card"><h4>⭐ Người thừa kế không phụ thuộc nội dung di chúc (Đ644) – thừa kế bắt buộc</h4>
 <p><b>Gồm</b>: <b>cha, mẹ, vợ, chồng</b>; <b>con chưa thành niên</b>; <b>con thành niên không có khả năng lao động</b> của người lập di chúc. Tư cách xét <b>tại thời điểm mở thừa kế</b> (con 17 tuổi lúc cha chết thì được, dù lúc chia đã 19).</p>
 <p><b>Điều kiện</b>: không từ chối (Đ620); không bị mất quyền hưởng (Đ621); còn sống vào thời điểm mở thừa kế.</p>
-<p><b>Được hưởng khi</b>: <b>không có tên</b> trong di chúc / bị ghi "<b>không cho hưởng</b>" (truất quyền) / <b>có tên nhưng được ít hơn 2/3</b> suất theo pháp luật.</p>
+<p><b>Được hưởng khi</b>: <b>không có tên</b> trong di chúc / bị ghi "<b>không cho hưởng</b>" (truất quyền) / <b class="key">có tên nhưng được ít hơn 2/3</b> suất theo pháp luật.</p>
 <p><span class="formula">Phần bắt buộc = 2/3 × (Tổng di sản ÷ số nhân suất thừa kế theo pháp luật)</span></p>
 <p><b>Nhân suất KHÔNG gồm</b>: người thuộc Đ621; người từ chối (Đ620); người chết trước/cùng lúc mà <b>không có người thế vị</b>. Người <b>bị truất quyền vẫn tính</b>. <b>Ai trích bù</b>: người được hưởng theo di chúc (theo tỷ lệ phần họ nhận).</p></div>
 <div class="card"><h4>Bài tập 1.1 trong slide</h4>
@@ -712,8 +712,8 @@ c2: `
 <p class="tip">Bẫy hay gặp: quên <b>cha/mẹ của người chết</b> còn sống (câu 140, 141); người bị loại theo Đ621 <b>không</b> được tính vào nhân suất (câu 120: 70 chứ không phải 75) nhưng người <b>bị truất quyền thì vẫn tính</b>; quên rằng tài sản được thừa kế trước đó là tài sản <b>riêng</b> (câu 119, 134); thế vị <b>không</b> áp dụng cho phần theo di chúc.</p>
 
 <h3>10. Tố tụng dân sự</h3>
-<p><b>2 cấp xét xử</b>: sơ thẩm, phúc thẩm. Giám đốc thẩm, tái thẩm = thủ tục đặc biệt, không phải cấp xét xử.</p>
-<p>HĐXX sơ thẩm: 1 TP + 2 HTND (đặc biệt 2 TP + 3 HTND). Phúc thẩm: <b>3 Thẩm phán</b>. Rút gọn: 1 TP.</p>`,
+<p><b class="key">2 cấp xét xử</b>: sơ thẩm, phúc thẩm. Giám đốc thẩm, tái thẩm = thủ tục đặc biệt, không phải cấp xét xử.</p>
+<p>HĐXX sơ thẩm: 1 TP + 2 HTND (đặc biệt 2 TP + 3 HTND). Phúc thẩm: <b class="key">3 Thẩm phán</b>. Rút gọn: 1 TP.</p>`,
 
 c3: `
 <h2>Chương 3 · Pháp luật lao động (BLLĐ 2019)</h2>
@@ -722,12 +722,12 @@ c3: `
 <h3>1. Những vấn đề chung</h3>
 <p><b>Pháp luật lao động</b> quy định tiêu chuẩn lao động; quyền, nghĩa vụ, trách nhiệm của <b>người lao động (NLĐ)</b>, <b>người sử dụng lao động (NSDLĐ)</b>, tổ chức đại diện của các bên trong quan hệ lao động; các quan hệ liên quan trực tiếp; quản lý nhà nước về lao động.</p>
 <div class="grid2">
-<div class="card"><h4>Người lao động (Đ3 k1)</h4><p>Người làm việc cho NSDLĐ <b>theo thỏa thuận</b>, <b>được trả lương</b> và <b>chịu sự quản lý, điều hành, giám sát</b> của NSDLĐ.</p><p>Độ tuổi lao động tối thiểu: <b>đủ 15 tuổi</b> (trừ trường hợp luật cho phép ở bảng dưới).</p><p class="tip">Câu 201: "làm việc theo hợp đồng lao động" <b>không</b> phải đặc trưng của NLĐ – định nghĩa không đòi hỏi phải có HĐLĐ.</p></div>
+<div class="card"><h4>Người lao động (Đ3 k1)</h4><p>Người làm việc cho NSDLĐ <b>theo thỏa thuận</b>, <b>được trả lương</b> và <b>chịu sự quản lý, điều hành, giám sát</b> của NSDLĐ.</p><p>Độ tuổi lao động tối thiểu: <b class="key">đủ 15 tuổi</b> (trừ trường hợp luật cho phép ở bảng dưới).</p><p class="tip">Câu 201: "làm việc theo hợp đồng lao động" <b>không</b> phải đặc trưng của NLĐ – định nghĩa không đòi hỏi phải có HĐLĐ.</p></div>
 <div class="card"><h4>Người sử dụng lao động (Đ3 k2)</h4><p>Doanh nghiệp, cơ quan, tổ chức, hợp tác xã, <b>hộ gia đình, cá nhân</b> có thuê mướn, sử dụng NLĐ theo thỏa thuận. NSDLĐ là <b>cá nhân</b> thì phải có <b>năng lực hành vi dân sự đầy đủ</b>.</p><p>VD: nhà thuê người giúp việc → chủ nhà là NSDLĐ.</p></div></div>
 <table><tr><th>NLĐ chưa thành niên</th><th>Được làm</th></tr>
 <tr><td><b>Đủ 15 – dưới 18</b></td><td>Hầu hết công việc, <b>trừ</b> danh mục cấm (Đ147): sản xuất hóa chất, khí gas, chất nổ; bảo trì máy móc; phá dỡ công trình; lặn biển; dưới nước, dưới lòng đất, hang động, hầm…</td></tr>
-<tr><td><b>Đủ 13 – dưới 15</b></td><td>Chỉ <b>công việc nhẹ</b> theo danh mục: biểu diễn nghệ thuật, vận động viên thể thao, lập trình phần mềm, nghề truyền thống, thủ công mỹ nghệ…</td></tr>
-<tr><td><b>Chưa đủ 13</b></td><td>Chỉ công việc <b>nghệ thuật, thể dục, thể thao</b>, phải được <b>cơ quan chuyên môn về lao động thuộc UBND cấp tỉnh</b> đồng ý. VD: diễn viên nhí đóng phim</td></tr></table>
+<tr><td><b class="key">Đủ 13 – dưới 15</b></td><td>Chỉ <b>công việc nhẹ</b> theo danh mục: biểu diễn nghệ thuật, vận động viên thể thao, lập trình phần mềm, nghề truyền thống, thủ công mỹ nghệ…</td></tr>
+<tr><td><b class="key">Chưa đủ 13</b></td><td>Chỉ công việc <b>nghệ thuật, thể dục, thể thao</b>, phải được <b>cơ quan chuyên môn về lao động thuộc UBND cấp tỉnh</b> đồng ý. VD: diễn viên nhí đóng phim</td></tr></table>
 <table><tr><th>Nội dung</th><th>Gồm</th></tr>
 <tr><td>Đối tượng áp dụng (Đ2)</td><td>NLĐ, người học nghề, tập nghề, <b>người làm việc không có quan hệ lao động</b> (không thuê mướn bằng HĐLĐ, VD người làm tự do); NSDLĐ; NLĐ nước ngoài làm việc tại VN; cơ quan, tổ chức, cá nhân liên quan</td></tr>
 <tr><td>Đối tượng điều chỉnh (Đ1)</td><td>① <b>Quan hệ lao động cá nhân</b>: lập trên cơ sở <b>HĐLĐ</b> giữa NLĐ – NSDLĐ. ② <b>Quan hệ lao động tập thể</b>: giữa <b>tổ chức đại diện NLĐ tại cơ sở</b> với NSDLĐ (hoặc tổ chức đại diện NSDLĐ). ③ Quan hệ <b>liên quan trực tiếp</b>: việc làm, học nghề, BHXH, bồi thường thiệt hại, tranh chấp lao động, đình công, quản lý nhà nước</td></tr>
@@ -781,7 +781,7 @@ c3: `
 <table><tr><th>Nội dung bắt buộc</th><th>Trong ví dụ</th></tr>
 <tr><td>Nghề đào tạo</td><td>Thạc sĩ kỹ thuật điện</td></tr>
 <tr><td>Địa điểm, thời gian, tiền lương trong thời gian đào tạo</td><td>Nhật Bản, 1 năm, vẫn nhận lương</td></tr>
-<tr><td><b>Thời hạn cam kết làm việc</b> sau đào tạo</td><td>Về làm cho công ty <b>ít nhất 3 năm</b></td></tr>
+<tr><td><b>Thời hạn cam kết làm việc</b> sau đào tạo</td><td>Về làm cho công ty <b class="key">ít nhất 3 năm</b></td></tr>
 <tr><td><b>Chi phí đào tạo và trách nhiệm hoàn trả</b></td><td>200 triệu; nghỉ trước hạn cam kết thì hoàn trả</td></tr>
 <tr><td>Trách nhiệm của NSDLĐ, của NLĐ</td><td>Công ty lo thủ tục, chi phí; anh A học đúng chương trình, về làm đúng cam kết</td></tr></table>
 <p><b>Chi phí đào tạo</b> = các khoản <b>có chứng từ hợp lệ</b>: trả người dạy, tài liệu, trường lớp, máy móc, vật liệu thực hành, chi phí hỗ trợ người học, <b>tiền lương và tiền đóng BHXH, BHYT, BHTN</b> cho người học trong thời gian đi học. Học ở <b>nước ngoài</b> thì thêm <b>chi phí đi lại, sinh hoạt</b> (vé máy bay, ăn ở).</p>
@@ -798,14 +798,14 @@ c3: `
 <tr><td>Hình thức</td><td>Ghi nội dung thử việc <b>trong HĐLĐ</b>, hoặc ký riêng <b>hợp đồng thử việc</b></td></tr>
 <tr><td>Số lần</td><td>Chỉ <b>1 lần</b> cho <b>1 công việc</b></td></tr>
 <tr><td>Không áp dụng</td><td>HĐLĐ có thời hạn <b>dưới 01 tháng</b></td></tr>
-<tr><td>Lương thử việc (Đ26)</td><td>Do hai bên thỏa thuận, <b>ít nhất 85%</b> mức lương của công việc đó</td></tr>
-<tr><td>Trong thời gian thử việc (Đ27 k2)</td><td>Mỗi bên được <b>hủy bỏ</b> hợp đồng thử việc / HĐLĐ đã giao kết <b>không cần báo trước, không phải bồi thường</b></td></tr>
+<tr><td>Lương thử việc (Đ26)</td><td>Do hai bên thỏa thuận, <b class="key">ít nhất 85%</b> mức lương của công việc đó</td></tr>
+<tr><td>Trong thời gian thử việc (Đ27 k2)</td><td>Mỗi bên được <b>hủy bỏ</b> hợp đồng thử việc / HĐLĐ đã giao kết <b class="key">không cần báo trước, không phải bồi thường</b></td></tr>
 <tr><td>Kết thúc thử việc (Đ27 k1)</td><td>NSDLĐ <b>phải thông báo kết quả</b> thử việc cho NLĐ</td></tr></table>
 <table><tr><th>Thời gian thử việc tối đa (Đ25)</th><th>Áp dụng cho</th></tr>
-<tr><td><b>180 ngày</b></td><td><b>Người quản lý doanh nghiệp</b> theo Luật Doanh nghiệp (giám đốc, tổng giám đốc, chủ tịch HĐQT, thành viên HĐTV…)</td></tr>
+<tr><td><b class="key">180 ngày</b></td><td><b>Người quản lý doanh nghiệp</b> theo Luật Doanh nghiệp (giám đốc, tổng giám đốc, chủ tịch HĐQT, thành viên HĐTV…)</td></tr>
 <tr><td><b>60 ngày</b></td><td>Chức danh cần trình độ <b>cao đẳng trở lên</b></td></tr>
 <tr><td><b>30 ngày</b></td><td><b>Trung cấp</b>, công nhân kỹ thuật, nhân viên nghiệp vụ</td></tr>
-<tr><td><b>6 ngày làm việc</b></td><td>Công việc khác</td></tr></table>
+<tr><td><b class="key">6 ngày làm việc</b></td><td>Công việc khác</td></tr></table>
 <div class="flow">
 <div class="fstep"><b>Câu 189 – bẫy "quản lý"</b>: anh Đạt "quản lý đội ngũ bảo trì thiết bị điện" <b>không phải</b> người quản lý <b>doanh nghiệp</b> theo Luật DN (chỉ là trưởng nhóm) → không lấy 180 mà lấy <b>60 ngày</b> (cần trình độ cao đẳng trở lên).</div>
 <div class="fstep"><b>Câu 186</b>: ông Q thử việc không đạt, công ty cho thử lần 2, ông Q đồng ý → vẫn <b>trái luật</b> (chỉ 1 lần/1 công việc, thỏa thuận cũng không được).</div>
@@ -834,7 +834,7 @@ c3: `
 
 <h3>4. Hợp đồng lao động – khái niệm, hình thức, loại</h3>
 <h4>Khái niệm, nhận diện (Đ13) – xem nội dung, không xem tên</h4>
-<p>HĐLĐ là sự thỏa thuận giữa NLĐ và NSDLĐ về <b>việc làm có trả công, tiền lương</b>, điều kiện lao động, quyền và nghĩa vụ mỗi bên. Hai bên đặt <b>tên gọi khác</b> nhưng nội dung có <b>2 dấu hiệu</b>: ① <b>việc làm có trả công, tiền lương</b>; ② <b>sự quản lý, điều hành, giám sát</b> của một bên → <b>vẫn là HĐLĐ</b>.</p>
+<p>HĐLĐ là sự thỏa thuận giữa NLĐ và NSDLĐ về <b>việc làm có trả công, tiền lương</b>, điều kiện lao động, quyền và nghĩa vụ mỗi bên. Hai bên đặt <b>tên gọi khác</b> nhưng nội dung có <b class="key">2 dấu hiệu</b>: ① <b>việc làm có trả công, tiền lương</b>; ② <b>sự quản lý, điều hành, giám sát</b> của một bên → <b>vẫn là HĐLĐ</b>.</p>
 <table><tr><th>Tình huống</th><th>Là HĐLĐ?</th><th>Vì sao</th></tr>
 <tr><td>Ký "<b>hợp đồng dịch vụ</b>" nhưng 8h phải có mặt, chấm vân tay, trưởng phòng giao việc, lương cứng mỗi tháng</td><td>✅ Có</td><td>Đủ 2 dấu hiệu, tên gọi không quan trọng</td></tr>
 <tr><td>Ký "<b>hợp đồng cộng tác viên</b>" viết bài: tự chọn giờ, làm ở đâu cũng được, trả tiền theo từng bài</td><td>❌ Không – thường là <b>hợp đồng dịch vụ</b> (dân sự)</td><td><b>Không có quản lý, giám sát</b></td></tr>
@@ -862,16 +862,16 @@ c3: `
 <h4>Loại HĐLĐ (Đ20) – chỉ còn 2 loại</h4>
 <table><tr><th>Loại</th><th>Nội dung</th></tr>
 <tr><td><b>Không xác định thời hạn</b></td><td>Hai bên không xác định thời hạn, thời điểm chấm dứt</td></tr>
-<tr><td><b>Xác định thời hạn</b></td><td>Có thời hạn, thời điểm chấm dứt, <b>không quá 36 tháng</b></td></tr></table>
+<tr><td><b>Xác định thời hạn</b></td><td>Có thời hạn, thời điểm chấm dứt, <b class="key">không quá 36 tháng</b></td></tr></table>
 <p class="tip">BLLĐ 2019 <b>đã bỏ</b> "HĐ mùa vụ, công việc nhất định dưới 12 tháng" của luật cũ (câu 191).</p>
 <div class="card"><h4>HĐ xác định thời hạn hết hạn, NLĐ vẫn tiếp tục làm (Đ20 k2)</h4>
 <div class="flow">
 <div class="fstep">Trong <b>30 ngày</b>: hai bên <b>phải ký HĐ mới</b>; chưa ký thì vẫn làm theo HĐ cũ (câu 172)</div>
 <div class="fstep">Quá 30 ngày không ký → HĐ cũ <b>tự trở thành không xác định thời hạn</b> (câu 154, 165, 177)</div>
-<div class="fstep">Nếu ký mới là HĐ xác định thời hạn → <b>chỉ được ký thêm 1 lần</b>. Tổng cộng tối đa <b>2 lần</b> HĐ xác định thời hạn (câu 164, 167); lần tiếp theo <b>phải</b> là không xác định thời hạn. Ngoại lệ: giám đốc doanh nghiệp vốn nhà nước, NLĐ cao tuổi, người nước ngoài, thành viên ban lãnh đạo công đoàn…</div></div>
+<div class="fstep">Nếu ký mới là HĐ xác định thời hạn → <b class="key">chỉ được ký thêm 1 lần</b>. Tổng cộng tối đa <b>2 lần</b> HĐ xác định thời hạn (câu 164, 167); lần tiếp theo <b>phải</b> là không xác định thời hạn. Ngoại lệ: giám đốc doanh nghiệp vốn nhà nước, NLĐ cao tuổi, người nước ngoài, thành viên ban lãnh đạo công đoàn…</div></div>
 <table><tr><th>VD: chị Mai ký HĐ 1 năm, 1/1/2024 → 31/12/2024 (lần 1)</th><th>Kết quả</th></tr>
 <tr><td>Hết hạn, chị Mai <b>vẫn đi làm</b>; đến <b>15/1/2025</b> hai bên ký HĐ mới</td><td>✅ Đúng hạn (trong 30 ngày). Từ 1/1 đến 15/1 vẫn áp dụng HĐ cũ</td></tr>
-<tr><td>Chị Mai vẫn đi làm, đến <b>31/1/2025</b> (đủ 30 ngày) <b>vẫn chưa ký</b></td><td>HĐ cũ <b>tự thành HĐ không xác định thời hạn</b></td></tr>
+<tr><td>Chị Mai vẫn đi làm, đến <b>31/1/2025</b> (đủ 30 ngày) <b>vẫn chưa ký</b></td><td>HĐ cũ <b class="key">tự thành HĐ không xác định thời hạn</b></td></tr>
 <tr><td>Ký mới là HĐ <b>2 năm</b> (lần 2), hết hạn 31/12/2026</td><td>Muốn giữ chị Mai thì lần 3 <b>bắt buộc</b> là <b>không xác định thời hạn</b></td></tr>
 <tr><td>Công ty muốn ký tiếp HĐ xác định thời hạn lần 3</td><td>❌ <b>Trái luật</b> (tối đa 2 lần)</td></tr></table>
 <p><b>Vì sao luật bắt như vậy?</b> Để công ty không ký HĐ ngắn hạn liên tục, giữ NLĐ trong tình trạng bấp bênh mãi. Ký 2 lần rồi mà vẫn cần người thì phải cho họ <b>ổn định lâu dài</b>.</p></div>
@@ -894,7 +894,7 @@ c3: `
 <p>VD: kho hàng bị <b>ngập do mưa bão</b>, công ty tạm chuyển chị Ngân xuống <b>kiểm kê, phân loại hàng</b> trong 3 tuần.</p>
 <table><tr><th>Quy định <span class="tag">chi tiết ngoài slide</span></th><th>Trong ví dụ</th></tr>
 <tr><td>Chỉ khi có lý do: <b>thiên tai, hỏa hoạn, dịch bệnh</b>, áp dụng biện pháp ngăn ngừa tai nạn lao động, bệnh nghề nghiệp, <b>sự cố điện, nước</b>, hoặc <b>nhu cầu sản xuất, kinh doanh</b> (nêu trong nội quy)</td><td>Bão ngập kho ✅</td></tr>
-<tr><td>Tối đa <b>60 ngày làm việc cộng dồn trong 1 năm</b>, trừ khi NLĐ đồng ý bằng văn bản</td><td>3 tuần ✅</td></tr>
+<tr><td>Tối đa <b class="key">60 ngày làm việc cộng dồn trong 1 năm</b>, trừ khi NLĐ đồng ý bằng văn bản</td><td>3 tuần ✅</td></tr>
 <tr><td>Báo trước <b>ít nhất 03 ngày làm việc</b> (nói rõ thời hạn, công việc mới), bố trí việc <b>phù hợp sức khỏe, giới tính</b> của NLĐ</td><td>Công ty phải báo chị Ngân trước</td></tr>
 <tr><td>Lương việc mới thấp hơn → <b>giữ lương cũ 30 ngày làm việc</b> đầu; sau đó ít nhất <b>85%</b> lương cũ, không thấp hơn lương tối thiểu</td><td>Chị vẫn nhận 12 triệu</td></tr>
 <tr><td>Quá 60 ngày, NLĐ <b>có quyền từ chối</b> làm tiếp việc khác. Từ chối là <b>hợp pháp</b> – công ty <b>không được kỷ luật, không được đuổi</b>. Nếu việc cũ vẫn chưa có để làm → NLĐ <b>ngừng việc</b> và NSDLĐ phải trả <b>lương ngừng việc</b> (Đ99: do lỗi công ty → đủ lương; do thiên tai, sự cố… → thỏa thuận, 14 ngày đầu không thấp hơn lương tối thiểu)</td><td>Đến ngày thứ 61 kho vẫn ngập, chị Ngân không muốn kiểm kê nữa → chị được ở nhà, công ty vẫn trả lương ngừng việc</td></tr></table>
@@ -951,7 +951,7 @@ c3: `
 <li>Giấy phép lao động của NLĐ nước ngoài hết hiệu lực</li>
 <li>Thử việc ghi trong HĐLĐ không đạt hoặc một bên hủy thỏa thuận thử việc</li></ol>
 <table><tr><th>Báo trước khi đơn phương</th><th>NLĐ (Đ35)</th><th>NSDLĐ (Đ36)</th></tr>
-<tr><td>HĐ <b>không xác định thời hạn</b></td><td><b>45 ngày</b></td><td><b>45 ngày</b></td></tr>
+<tr><td>HĐ <b>không xác định thời hạn</b></td><td><b class="key">45 ngày</b></td><td><b>45 ngày</b></td></tr>
 <tr><td>HĐ xác định thời hạn <b>12 – 36 tháng</b></td><td><b>30 ngày</b></td><td><b>30 ngày</b></td></tr>
 <tr><td>HĐ xác định thời hạn <b>dưới 12 tháng</b></td><td><b>3 ngày làm việc</b></td><td><b>3 ngày làm việc</b></td></tr>
 <tr><td>Ngành nghề đặc thù (hàng không, dầu khí, vận tải biển…)</td><td>Theo Chính phủ (VD phi công 120 ngày)</td><td><b>Ít nhất 120 ngày</b>; HĐ dưới 12 tháng thì ít nhất <b>1/4 thời hạn HĐ</b></td></tr></table>
@@ -967,7 +967,7 @@ c3: `
 <p><b>Điểm mới</b>: NLĐ được đơn phương <b>không cần lý do</b> với <b>mọi loại HĐ</b> – chỉ cần <b>báo trước</b> đúng hạn (câu 163, 178, 187).</p>
 <p><b>Không cần báo trước</b> khi:</p>
 <ul><li>a) Không được bố trí đúng công việc, địa điểm, điều kiện làm việc đã thỏa thuận (trừ điều chuyển tạm thời Đ29)</li>
-<li>b) <b>Không được trả đủ lương hoặc trả không đúng hạn</b> (câu 202), trừ Đ97 k4 <span class="tag">slide 261</span>: do <b>bất khả kháng</b>, đã tìm mọi cách mà vẫn không trả đúng hạn được thì chậm <b>không quá 30 ngày</b>; chậm <b>từ 15 ngày</b> trở lên phải đền bù ít nhất bằng <b>tiền lãi</b> của số tiền chậm, theo <b>lãi suất huy động tiền gửi kỳ hạn 01 tháng</b> của <b>ngân hàng</b> nơi NSDLĐ mở tài khoản trả lương</li>
+<li>b) <b class="key">Không được trả đủ lương hoặc trả không đúng hạn</b> (câu 202), trừ Đ97 k4 <span class="tag">slide 261</span>: do <b>bất khả kháng</b>, đã tìm mọi cách mà vẫn không trả đúng hạn được thì chậm <b>không quá 30 ngày</b>; chậm <b>từ 15 ngày</b> trở lên phải đền bù ít nhất bằng <b>tiền lãi</b> của số tiền chậm, theo <b>lãi suất huy động tiền gửi kỳ hạn 01 tháng</b> của <b>ngân hàng</b> nơi NSDLĐ mở tài khoản trả lương</li>
 <li>c) Bị ngược đãi, đánh đập, nhục mạ, cưỡng bức lao động</li>
 <li>d) Bị quấy rối tình dục tại nơi làm việc</li>
 <li>đ) Lao động nữ mang thai phải nghỉ việc theo chỉ định y tế</li>
@@ -977,7 +977,7 @@ c3: `
 <p><b>Nhóm do lỗi NLĐ:</b></p>
 <ul><li>a) <b>Thường xuyên không hoàn thành công việc</b> – xác định theo <b>tiêu chí trong quy chế đánh giá</b> do NSDLĐ ban hành (có tham khảo tổ chức đại diện NLĐ)</li>
 <li>d) Không có mặt sau <b>15 ngày</b> kể từ hết hạn tạm hoãn HĐ</li>
-<li>e) <b>Tự ý bỏ việc không lý do chính đáng từ 05 ngày làm việc LIÊN TỤC</b> (câu 162)</li>
+<li>e) <b class="key">Tự ý bỏ việc không lý do chính đáng từ 05 ngày làm việc LIÊN TỤC</b> (câu 162)</li>
 <li>g) Cung cấp thông tin không trung thực khi giao kết làm ảnh hưởng việc tuyển dụng</li></ul>
 <p><b>Nhóm lý do khách quan:</b></p>
 <ul><li>b) Ốm đau, tai nạn đã điều trị <b>12 tháng liên tục</b> (HĐ không xác định thời hạn), <b>6 tháng</b> (HĐ 12–36 tháng), <b>quá nửa thời hạn</b> (HĐ dưới 12 tháng) mà chưa hồi phục. Khi NLĐ <b>bình phục</b> thì NSDLĐ xem xét giao kết tiếp HĐLĐ</li>
@@ -1004,11 +1004,11 @@ c3: `
 <div class="card"><h4>NSDLĐ KHÔNG được đơn phương chấm dứt (Đ37)</h4>
 <ol class="steps"><li>NLĐ <b>đang điều trị</b> ốm đau, tai nạn, bệnh nghề nghiệp theo chỉ định y tế (trừ trường hợp đã quá 12 tháng/6 tháng… ở điểm b Đ36)</li>
 <li>NLĐ <b>đang nghỉ hằng năm, nghỉ việc riêng</b>, nghỉ khác được NSDLĐ đồng ý</li>
-<li>Lao động nữ <b>mang thai</b>; đang <b>nghỉ thai sản</b> hoặc <b>nuôi con dưới 12 tháng tuổi</b></li></ol><p><b>Ví dụ:</b> anh B không hoàn thành công việc (có căn cứ), nhưng công ty gửi quyết định cho nghỉ <b>đúng lúc anh B đang nghỉ phép năm</b> → <b>trái luật</b>. Chị F bị đánh giá yếu nhưng <b>đang mang thai 4 tháng</b> → công ty <b>không được</b> đơn phương.</p></div>
+<li>Lao động nữ <b>mang thai</b>; đang <b>nghỉ thai sản</b> hoặc <b class="key">nuôi con dưới 12 tháng tuổi</b></li></ol><p><b>Ví dụ:</b> anh B không hoàn thành công việc (có căn cứ), nhưng công ty gửi quyết định cho nghỉ <b>đúng lúc anh B đang nghỉ phép năm</b> → <b>trái luật</b>. Chị F bị đánh giá yếu nhưng <b>đang mang thai 4 tháng</b> → công ty <b>không được</b> đơn phương.</p></div>
 <h4>Đơn phương trái pháp luật – hậu quả</h4>
 <table><tr><th>Bên vi phạm</th><th>Nghĩa vụ <span class="tag">chi tiết ngoài slide</span></th></tr>
-<tr><td><b>NSDLĐ</b> (Đ41)</td><td>① <b>Nhận NLĐ trở lại</b> làm việc; ② trả <b>tiền lương, đóng BHXH, BHYT, BHTN</b> những ngày NLĐ không được làm (câu 185); ③ trả thêm <b>ít nhất 02 tháng tiền lương</b> (câu 181: 60 ngày lương); ④ vi phạm thời hạn báo trước → trả thêm tiền lương những ngày không báo trước. NLĐ không muốn quay lại → thêm <b>trợ cấp thôi việc</b>; NSDLĐ không muốn nhận lại mà NLĐ đồng ý → thêm <b>trợ cấp thôi việc</b> + thỏa thuận bồi thường thêm <b>ít nhất 02 tháng lương</b>. Được nhận lại thì NLĐ phải <b>trả lại</b> trợ cấp thôi việc, mất việc làm nếu đã nhận</td></tr>
-<tr><td><b>NLĐ</b> (Đ40)</td><td>① <b>Không được trợ cấp thôi việc</b>; ② bồi thường <b>nửa tháng tiền lương</b> + tiền lương những ngày không báo trước; ③ <b>hoàn trả chi phí đào tạo</b> (nếu có)</td></tr></table>
+<tr><td><b>NSDLĐ</b> (Đ41)</td><td>① <b>Nhận NLĐ trở lại</b> làm việc; ② trả <b>tiền lương, đóng BHXH, BHYT, BHTN</b> những ngày NLĐ không được làm (câu 185); ③ trả thêm <b class="key">ít nhất 02 tháng tiền lương</b> (câu 181: 60 ngày lương); ④ vi phạm thời hạn báo trước → trả thêm tiền lương những ngày không báo trước. NLĐ không muốn quay lại → thêm <b>trợ cấp thôi việc</b>; NSDLĐ không muốn nhận lại mà NLĐ đồng ý → thêm <b>trợ cấp thôi việc</b> + thỏa thuận bồi thường thêm <b>ít nhất 02 tháng lương</b>. Được nhận lại thì NLĐ phải <b>trả lại</b> trợ cấp thôi việc, mất việc làm nếu đã nhận</td></tr>
+<tr><td><b>NLĐ</b> (Đ40)</td><td>① <b>Không được trợ cấp thôi việc</b>; ② bồi thường <b class="key">nửa tháng tiền lương</b> + tiền lương những ngày không báo trước; ③ <b>hoàn trả chi phí đào tạo</b> (nếu có)</td></tr></table>
 <p><span class="tag">slide 261</span> Đ41: nếu <b>không còn vị trí, công việc</b> cũ mà NLĐ vẫn muốn làm → hai bên <b>thỏa thuận sửa đổi, bổ sung HĐLĐ</b>. <b>Đ45</b>: NSDLĐ phải <b>thông báo bằng văn bản</b> cho NLĐ khi HĐLĐ chấm dứt, trừ các khoản 4, 5, 6, 7, 8 Đ34 (NLĐ bị kết án, chết, mất tích; NSDLĐ chấm dứt hoạt động; sa thải…).</p>
 <table><tr><th>Ví dụ đơn phương trái luật</th><th>Hậu quả</th></tr>
 <tr><td>Chị Lan (HĐ không xác định thời hạn) báo hôm nay, <b>mai nghỉ luôn</b></td><td>Đ40: không được trợ cấp thôi việc; bồi thường <b>nửa tháng lương</b> + lương <b>45 ngày</b> không báo trước; hoàn trả chi phí đào tạo (nếu có)</td></tr>
@@ -1032,7 +1032,7 @@ c3: `
 <p>NSDLĐ còn phải: a) hoàn thành thủ tục <b>xác nhận thời gian đóng BHXH, BHTN</b>, trả lại <b>bản chính giấy tờ</b> đã giữ của NLĐ; b) cung cấp <b>bản sao tài liệu</b> về quá trình làm việc nếu NLĐ yêu cầu (chi phí do NSDLĐ trả).</p>
 <p><b>Đ5 – quyền của NLĐ</b>: làm việc, tự do chọn việc, nơi làm, nghề nghiệp; không bị phân biệt đối xử, cưỡng bức lao động, quấy rối tình dục; hưởng lương, được bảo hộ lao động, nghỉ hằng năm có lương; lập, gia nhập tổ chức đại diện, đối thoại, thương lượng; <b>từ chối làm việc</b> nếu có nguy cơ rõ ràng đe dọa tính mạng, sức khỏe; <b>đơn phương chấm dứt HĐ</b>; <b>đình công</b>. <b>Nghĩa vụ</b>: thực hiện HĐLĐ, thỏa ước; chấp hành kỷ luật, nội quy, chịu quản lý, giám sát; thực hiện quy định về lao động, BHXH, BHYT, BHTN, an toàn vệ sinh lao động.</p>
 <p>→ Nếu HĐLĐ hoặc thỏa thuận có điều khoản <b>bàn giao công việc</b> trước khi nghỉ thì NLĐ phải bàn giao.</p></div>
-<p class="tip"><b>5 ngày LIÊN TỤC</b> → NSDLĐ <b>đơn phương chấm dứt</b> (Đ36). <b>5 ngày CỘNG DỒN trong 30 ngày</b> hoặc <b>20 ngày cộng dồn trong 365 ngày</b> → <b>sa thải</b> (Đ125). Bẫy: "NLĐ đơn phương phải có lý do" → sai. "NSDLĐ chỉ cần báo trước là được đơn phương" → sai (phải có căn cứ). "Đơn phương với lao động nữ đang nuôi con 10 tháng" → sai (Đ37).</p>
+<p class="tip"><b>5 ngày LIÊN TỤC</b> → NSDLĐ <b>đơn phương chấm dứt</b> (Đ36). <b class="key">5 ngày CỘNG DỒN trong 30 ngày</b> hoặc <b class="key">20 ngày cộng dồn trong 365 ngày</b> → <b>sa thải</b> (Đ125). Bẫy: "NLĐ đơn phương phải có lý do" → sai. "NSDLĐ chỉ cần báo trước là được đơn phương" → sai (phải có căn cứ). "Đơn phương với lao động nữ đang nuôi con 10 tháng" → sai (Đ37).</p>
 <p class="tip">Bẫy thêm: "Bỏ việc 5 ngày liên tục, công ty phải báo trước 3 ngày" → sai (<b>không cần báo trước</b>). "Công ty trả lương trễ, NLĐ vẫn phải báo trước 30 ngày" → sai (nghỉ <b>ngay</b>). "HĐ dưới 12 tháng báo trước 3 ngày" → nhớ là <b>3 ngày làm việc</b>, không phải 3 ngày lịch.</p>
 <h3>7. HĐLĐ vô hiệu (Đ49, Đ51)</h3>
 <table><tr><th>Vô hiệu toàn bộ</th><th>Vô hiệu từng phần</th></tr>
@@ -1066,7 +1066,7 @@ c3: `
 <h4>Thỏa ước nằm ở đâu? 3 tầng</h4>
 <table><tr><th>Tầng</th><th>Vai trò</th><th>Ví dụ</th></tr>
 <tr><td><b>Pháp luật</b></td><td><b>Sàn</b> tối thiểu</td><td>Thưởng Tết <b>không bắt buộc</b></td></tr>
-<tr><td><b>Thỏa ước</b></td><td>Phải <b>có lợi hơn hoặc bằng</b> luật</td><td>Thưởng Tết <b>1 tháng lương</b></td></tr>
+<tr><td><b>Thỏa ước</b></td><td>Phải <b class="key">có lợi hơn hoặc bằng</b> luật</td><td>Thưởng Tết <b>1 tháng lương</b></td></tr>
 <tr><td><b>HĐLĐ</b></td><td>Phải <b>có lợi hơn hoặc bằng</b> thỏa ước</td><td>Chị Lan thỏa thuận thưởng <b>1,5 tháng</b> ✅</td></tr></table>
 <p>HĐ của chị Lan ghi "<b>không có thưởng Tết</b>" (thấp hơn thỏa ước) → chị <b>vẫn được thưởng 1 tháng</b> theo thỏa ước. Đây cũng là lý do HĐ vô hiệu từng phần thì quyền lợi giải quyết "<b>theo thỏa ước trước, rồi mới theo luật</b>" (mục 7).</p>
 <p class="tip">Bẫy: "Thỏa ước là thỏa thuận giữa <b>từng NLĐ</b> với công ty" → sai (đó là HĐLĐ; thỏa ước là của <b>tập thể</b>). "Thỏa ước được quy định quyền lợi <b>thấp hơn</b> pháp luật" → sai.</p></div>
@@ -1074,7 +1074,7 @@ c3: `
 <h3>9. Tiền lương, thời giờ làm việc – nghỉ ngơi</h3>
 <p><b>Tiền lương</b>: nguyên tắc trả lương; lương làm thêm giờ, làm ban đêm. <b>Tiền thưởng</b>: căn cứ kết quả sản xuất kinh doanh hằng năm và mức độ hoàn thành công việc của NLĐ.</p>
 <table><tr><th>Nội dung</th><th>Con số</th></tr>
-<tr><td>Thời giờ làm việc bình thường</td><td><b>≤ 8 giờ/ngày</b> và <b>≤ 48 giờ/tuần</b></td></tr>
+<tr><td>Thời giờ làm việc bình thường</td><td><b class="key">≤ 8 giờ/ngày</b> và <b class="key">≤ 48 giờ/tuần</b></td></tr>
 <tr><td>Giờ làm ban đêm</td><td>Từ <b>22 giờ</b> đến <b>6 giờ</b> sáng hôm sau</td></tr>
 <tr><td>Làm thêm giờ</td><td>Thời gian làm ngoài giờ bình thường theo luật, thỏa ước, nội quy</td></tr>
 <tr><td>Nghỉ giữa giờ</td><td>Làm <b>từ 6 giờ/ngày</b> → nghỉ ít nhất <b>30 phút</b> liên tục; làm ban đêm → ít nhất <b>45 phút</b></td></tr>
@@ -1092,10 +1092,10 @@ c3: `
 <div class="card"><h4>Điều kiện xử lý kỷ luật</h4><ol class="steps"><li>NSDLĐ <b>chứng minh được lỗi</b> của NLĐ</li><li>Có sự tham gia của <b>tổ chức đại diện NLĐ</b></li><li>NLĐ <b>có mặt</b>, có quyền tự bào chữa (hoặc nhờ luật sư, tổ chức đại diện)</li><li>Lập thành <b>biên bản</b></li></ol></div>
 <div class="card"><h4>Nguyên tắc xử lý</h4><ul><li><b>Một hành vi</b> → chỉ một hình thức kỷ luật</li><li><b>Nhiều hành vi</b> cùng lúc → chỉ áp dụng hình thức <b>cao nhất</b></li><li>Không xử lý với một số người (đang nghỉ ốm, đang bị tạm giữ, lao động nữ mang thai, nuôi con dưới 12 tháng…)</li><li>Không xử lý người vi phạm khi đang <b>mất năng lực hành vi dân sự</b> hoặc mất khả năng nhận thức, điều khiển hành vi</li></ul></div></div>
 <table><tr><th>4 hình thức kỷ luật (Đ124), nhẹ → nặng</th><th>Tự động xóa kỷ luật nếu không tái phạm (Đ126)</th></tr>
-<tr><td>① <b>Khiển trách</b></td><td>Sau <b>03 tháng</b></td></tr>
-<tr><td>② <b>Kéo dài thời hạn nâng lương</b> không quá <b>6 tháng</b></td><td>Sau <b>06 tháng</b></td></tr>
-<tr><td>③ <b>Cách chức</b></td><td>Sau <b>03 năm</b></td></tr>
-<tr><td>④ <b>Sa thải</b> – nặng nhất (câu 168, 196)</td><td>—</td></tr></table>
+<tr><td>① <b class="key">Khiển trách</b></td><td>Sau <b>03 tháng</b></td></tr>
+<tr><td>② <b class="key">Kéo dài thời hạn nâng lương</b> không quá <b>6 tháng</b></td><td>Sau <b>06 tháng</b></td></tr>
+<tr><td>③ <b class="key">Cách chức</b></td><td>Sau <b>03 năm</b></td></tr>
+<tr><td>④ <b class="key">Sa thải</b> – nặng nhất (câu 168, 196)</td><td>—</td></tr></table>
 <div class="card"><h4>Sa thải khi (Đ125)</h4><ol class="steps">
 <li><b>Trộm cắp, tham ô, đánh bạc, cố ý gây thương tích, sử dụng ma túy tại nơi làm việc</b></li>
 <li>Tiết lộ bí mật kinh doanh, công nghệ, xâm phạm sở hữu trí tuệ của NSDLĐ; gây thiệt hại nghiêm trọng hoặc đe dọa thiệt hại đặc biệt nghiêm trọng; <b>quấy rối tình dục</b> tại nơi làm việc (được quy định trong nội quy)</li>
@@ -1110,7 +1110,7 @@ c3: `
 <div class="fstep">④ Trong <b>thời hiệu</b> xử lý kỷ luật (Đ123 k1, k2) → <b>người có thẩm quyền</b> ra <b>quyết định</b> kỷ luật, gửi cho các thành phần dự họp</div></div>
 <p><b>Người có thẩm quyền xử lý kỷ luật</b>: người có thẩm quyền giao kết HĐLĐ bên NSDLĐ (Đ18 k3) hoặc người được quy định cụ thể trong nội quy.</p>
 <p><b>Lỗi</b>: NLĐ vi phạm trong tình trạng <b>nhận thức và điều khiển được hành vi</b>. Ai chứng minh lỗi? → <b>NSDLĐ</b>.</p></div>
-<p><b>Hành vi bị cấm khi xử lý kỷ luật (Đ127)</b>: ① xâm phạm sức khỏe, danh dự, tính mạng, uy tín, nhân phẩm NLĐ; ② <b>phạt tiền, cắt lương thay cho xử lý kỷ luật</b>; ③ xử lý kỷ luật với hành vi <b>không quy định</b> trong nội quy, HĐLĐ hoặc pháp luật.</p>
+<p><b>Hành vi bị cấm khi xử lý kỷ luật (Đ127)</b>: ① xâm phạm sức khỏe, danh dự, tính mạng, uy tín, nhân phẩm NLĐ; ② <b class="key">phạt tiền, cắt lương thay cho xử lý kỷ luật</b>; ③ xử lý kỷ luật với hành vi <b>không quy định</b> trong nội quy, HĐLĐ hoặc pháp luật.</p>
 <p><b>Trách nhiệm vật chất</b>: trách nhiệm pháp lý do NSDLĐ áp dụng với NLĐ, phát sinh khi NLĐ thực hiện nghĩa vụ theo HĐLĐ mà <b>gây thiệt hại về tài sản</b> cho NSDLĐ → NLĐ phải <b>bồi thường</b>. VD: nhân viên làm hỏng máy của công ty.</p>
 <p class="tip">Bẫy: "Thiên tai phải cắt giảm" hay "thường xuyên không hoàn thành công việc" là căn cứ <b>đơn phương chấm dứt</b>, <b>không phải</b> căn cứ sa thải (câu 198). "Phạt tiền NLĐ đi trễ" → bị cấm. "Một lần vi phạm vừa khiển trách vừa kéo dài nâng lương" → sai nguyên tắc.</p>
 
@@ -1130,10 +1130,10 @@ c4: `
 <p><b>Khái niệm (Đ8)</b>: hành vi nguy hiểm cho xã hội được quy định trong BLHS, do <b>người có năng lực TNHS hoặc pháp nhân thương mại</b> thực hiện một cách <b>cố ý hoặc vô ý</b>, xâm phạm các quan hệ xã hội được BLHS bảo vệ, mà theo BLHS phải bị xử lý hình sự. Hành vi có dấu hiệu tội phạm nhưng <b>tính nguy hiểm không đáng kể</b> thì không phải tội phạm (k2 Đ8).</p>
 <p class="tip"><b>Suy đoán vô tội</b> (Đ13 BLTTHS 2015, slide 12): người bị buộc tội được coi là <b>không có tội</b> cho đến khi được chứng minh theo đúng trình tự, thủ tục và có <b>bản án kết tội của Tòa án đã có hiệu lực pháp luật</b>. Không đủ, không thể làm sáng tỏ căn cứ buộc tội thì phải kết luận là không có tội.</p>
 <ol class="steps">
-<li><b>Tính nguy hiểm đáng kể cho xã hội</b>: gây thiệt hại hoặc đe dọa gây thiệt hại đáng kể. Căn cứ đánh giá: tầm quan trọng của QHXH bị xâm hại; mức độ thiệt hại; phương thức, thủ đoạn; tính chất, mức độ lỗi; động cơ, mục đích; hoàn cảnh chính trị – xã hội; nhân thân người phạm tội; tình tiết tăng nặng, giảm nhẹ.</li>
-<li><b>Tính có lỗi</b>: cố ý hoặc vô ý (mục 4).</li>
-<li><b>Tính trái pháp luật hình sự</b>: chỉ là tội phạm nếu được quy định trong BLHS; BLHS là căn cứ pháp lý duy nhất để truy cứu TNHS.</li>
-<li><b>Tính phải chịu hình phạt</b>.</li></ol>
+<li><b class="key">Tính nguy hiểm đáng kể cho xã hội</b>: gây thiệt hại hoặc đe dọa gây thiệt hại đáng kể. Căn cứ đánh giá: tầm quan trọng của QHXH bị xâm hại; mức độ thiệt hại; phương thức, thủ đoạn; tính chất, mức độ lỗi; động cơ, mục đích; hoàn cảnh chính trị – xã hội; nhân thân người phạm tội; tình tiết tăng nặng, giảm nhẹ.</li>
+<li><b class="key">Tính có lỗi</b>: cố ý hoặc vô ý (mục 4).</li>
+<li><b class="key">Tính trái pháp luật hình sự</b>: chỉ là tội phạm nếu được quy định trong BLHS; BLHS là căn cứ pháp lý duy nhất để truy cứu TNHS.</li>
+<li><b class="key">Tính phải chịu hình phạt</b>.</li></ol>
 <p class="tip">"Trái đạo đức" <b>không</b> phải dấu hiệu của tội phạm.</p>
 
 <h3>3. ⭐ Phân loại tội phạm (Đ9) – căn cứ MỨC CAO NHẤT CỦA KHUNG</h3>
@@ -1142,7 +1142,7 @@ c4: `
 <tr><td>Nghiêm trọng</td><td>&gt;3 – <b>7 năm</b></td><td>10 năm</td></tr>
 <tr><td>Rất nghiêm trọng</td><td>&gt;7 – <b>15 năm</b></td><td>15 năm</td></tr>
 <tr><td>Đặc biệt nghiêm trọng</td><td>&gt;15 – 20 năm, chung thân, tử hình</td><td>20 năm</td></tr></table>
-<p class="tip">Không nhìn mức Tòa tuyên, VKS đề nghị, mức thấp nhất, hay chữ "ít nghiêm trọng" ghi trong điều luật. Khoản chỉ có hình phạt <b>bổ sung</b> ("còn có thể bị…") → <b>không phân loại</b>.</p>
+<p class="tip">Không nhìn mức Tòa tuyên, VKS đề nghị, mức thấp nhất, hay chữ "ít nghiêm trọng" ghi trong điều luật. Khoản chỉ có hình phạt <b>bổ sung</b> ("còn có thể bị…") → <b class="key">không phân loại</b>.</p>
 <p><b>Tội danh</b> = tên gọi của một hành vi phạm tội. Lưu ý: một điều luật có thể ① 1 tội danh – 1 loại tội; ② nhiều tội danh – 1 loại tội; ③ 1 tội danh – <b>nhiều loại tội</b> (mỗi khoản một loại); ④ nhiều tội danh – nhiều loại tội. VD Đ128 (vô ý làm chết người): k1 max 5 năm → nghiêm trọng; k2 max 10 năm → rất nghiêm trọng. Bài tập slide 36, Đ110 (gián điệp): k1 tù 12–20 năm, chung thân, tử hình → <b>đặc biệt nghiêm trọng</b>; k2 tù 5–15 năm → <b>rất nghiêm trọng</b>.</p>
 <h4 style="margin-top:22px">🗺️ Mẹo 3 bước: khoản này phân loại được không?</h4>
 <div class="svgwrap"><svg class="fc" viewBox="0 0 820 390" role="img" aria-label="Sơ đồ phân loại một khoản">
@@ -1187,17 +1187,17 @@ c4: `
 </svg></div>
 <table><tr><th>Chỉ là hình phạt chính</th><th>Vừa chính vừa bổ sung</th><th>Chỉ là hình phạt bổ sung</th></tr>
 <tr><td>Cảnh cáo, CTKGG, tù có thời hạn, chung thân, tử hình</td><td><b>Phạt tiền</b>, <b>trục xuất</b></td><td>Cấm đảm nhiệm chức vụ, cấm hành nghề, cấm cư trú, quản chế, tước quyền công dân, tịch thu tài sản</td></tr></table>
-<p class="tip"><b>Phạt tiền</b> là chỗ dễ nhầm nhất. "<b>Người nào</b> [làm hành vi]… <b>thì bị phạt tiền</b>…" → hình phạt <b>chính</b> → ít nghiêm trọng. "<b>Người phạm tội (còn) có thể bị</b> phạt tiền…", thường đi chung với cấm chức vụ, cấm hành nghề → hình phạt <b>bổ sung</b> → không phân loại.<br>Mẹo một dòng: thấy <b>cấm đảm nhiệm chức vụ / cấm hành nghề</b> mà <b>không thấy chữ "tù"</b> → chọn "không phân loại". Số "05 năm" trong đó là thời hạn cấm hành nghề, không phải 5 năm tù.</p>
+<p class="tip"><b>Phạt tiền</b> là chỗ dễ nhầm nhất. "<b>Người nào</b> [làm hành vi]… <b>thì bị phạt tiền</b>…" → hình phạt <b>chính</b> → ít nghiêm trọng. "<b class="key">Người phạm tội (còn) có thể bị</b> phạt tiền…", thường đi chung với cấm chức vụ, cấm hành nghề → hình phạt <b>bổ sung</b> → không phân loại.<br>Mẹo một dòng: thấy <b>cấm đảm nhiệm chức vụ / cấm hành nghề</b> mà <b>không thấy chữ "tù"</b> → chọn "không phân loại". Số "05 năm" trong đó là thời hạn cấm hành nghề, không phải 5 năm tù.</p>
 
 <h3>4. ⭐ Lỗi (Đ10, Đ11)</h3>
 <table><tr><th>Lỗi</th><th>Lý trí</th><th>Ý chí</th><th>Ví dụ đề</th></tr>
 <tr><td>Cố ý trực tiếp (k1 Đ10)</td><td>Nhận thức rõ hành vi nguy hiểm; thấy trước hậu quả <b>tất yếu hoặc có thể</b> xảy ra</td><td><b>Mong muốn</b> hậu quả</td><td>Bắn chết người</td></tr>
-<tr><td>Cố ý gián tiếp (k2 Đ10)</td><td>Nhận thức rõ hành vi nguy hiểm; thấy trước hậu quả <b>có thể</b> xảy ra</td><td>Không mong nhưng có ý thức <b>bỏ mặc</b></td><td>Bẫy điện bắt <b>trộm</b>; truy đuổi nạn nhân tốc độ cao (AL 47/2021)</td></tr>
+<tr><td>Cố ý gián tiếp (k2 Đ10)</td><td>Nhận thức rõ hành vi nguy hiểm; thấy trước hậu quả <b>có thể</b> xảy ra</td><td>Không mong nhưng có ý thức <b class="key">bỏ mặc</b></td><td>Bẫy điện bắt <b>trộm</b>; truy đuổi nạn nhân tốc độ cao (AL 47/2021)</td></tr>
 <tr><td>Vô ý vì quá tự tin (k1 Đ11)</td><td>Thấy trước hậu quả có thể xảy ra</td><td>Không mong muốn, <b>tin</b> sẽ không xảy ra / ngăn được</td><td>Bẫy <b>chuột</b>, có cảnh báo, canh gác</td></tr>
 <tr><td>Vô ý do cẩu thả (k2 Đ11)</td><td><b>Không thấy trước</b> dù <b>phải thấy và có thể thấy</b></td><td>Không biết hậu quả xảy ra</td><td>Bác sĩ sơ suất kê sai thuốc</td></tr></table>
 <ul><li><b>Hỗn hợp lỗi</b>: một cấu thành tội phạm có 2 hình thức lỗi với các tình tiết khách quan khác nhau (VD cố ý gây thương tích dẫn đến chết người: cố ý với thương tích, vô ý với cái chết).</li>
 <li>Chỉ bị coi là có lỗi khi hành vi trái PLHS là kết quả của sự <b>tự lựa chọn, quyết định</b> của người thực hiện.</li>
-<li><b>Sự kiện bất ngờ (Đ20)</b>: không thể thấy trước hoặc không buộc phải thấy trước hậu quả → <b>không chịu TNHS</b>. VD: A trèo cột điện dùng thiết bị không đúng quy cách bị rơi xuống đường, B lái xe đúng an toàn cán chết A.</li></ul>
+<li><b class="key">Sự kiện bất ngờ (Đ20)</b>: không thể thấy trước hoặc không buộc phải thấy trước hậu quả → <b>không chịu TNHS</b>. VD: A trèo cột điện dùng thiết bị không đúng quy cách bị rơi xuống đường, B lái xe đúng an toàn cán chết A.</li></ul>
 <h4 style="margin-top:22px">🗺️ Sơ đồ xác định lỗi: hỏi 2 câu về hậu quả</h4>
 <div class="svgwrap"><svg class="fc" viewBox="0 0 880 470" role="img" aria-label="Sơ đồ xác định lỗi">
 <defs>
@@ -1247,7 +1247,7 @@ c4: `
 <path d="M822 131H834V211H822" fill="none" stroke="#e0475f" stroke-width="2" stroke-dasharray="5 4"/>
 <text x="852" y="171" transform="rotate(90 852 171)" style="font-size:12.5px;fill:#e0475f">⚠ dễ nhầm</text>
 </svg></div>
-<ul><li>Hai ô có ngoặc đỏ đều <b>thấy trước</b> và đều <b>không muốn</b> hậu quả. Khác nhau ở ý chí: <b>bỏ mặc</b> (cố ý gián tiếp) hay <b>tin chắc ngăn được</b> bằng biện pháp cụ thể (quá tự tin). Mẹo: bẫy nhắm vào <b>người</b> → gián tiếp; nhắm vào <b>con vật</b>, có canh gác để người khỏi bị → quá tự tin.</li>
+<ul><li>Hai ô có ngoặc đỏ đều <b>thấy trước</b> và đều <b>không muốn</b> hậu quả. Khác nhau ở ý chí: <b>bỏ mặc</b> (cố ý gián tiếp) hay <b class="key">tin chắc ngăn được</b> bằng biện pháp cụ thể (quá tự tin). Mẹo: bẫy nhắm vào <b>người</b> → gián tiếp; nhắm vào <b>con vật</b>, có canh gác để người khỏi bị → quá tự tin.</li>
 <li>Mong muốn hậu quả thì là <b>cố ý trực tiếp</b>, dù hậu quả chỉ "có thể" xảy ra (bắn xa, không chắc trúng).</li></ul>
 
 <h3>5. Cấu thành tội phạm – 4 yếu tố</h3>
@@ -1267,7 +1267,7 @@ c4: `
 <h3>6. Chủ thể: năng lực TNHS, tuổi, pháp nhân thương mại</h3>
 <ul><li><b>Năng lực TNHS</b>: khả năng tại thời điểm thực hiện hành vi <b>nhận thức</b> được tính nguy hiểm và <b>điều khiển</b> được hành vi. Người có NLTNHS = đủ tuổi + không thuộc Đ21.</li>
 <li><b>Đ21</b>: đang mắc bệnh tâm thần, bệnh khác làm <b>mất</b> khả năng nhận thức hoặc điều khiển hành vi → <b>không phải chịu TNHS</b>. <b>Đ13</b>: mất khả năng do <b>rượu, bia, chất kích thích</b> → <b>vẫn phải chịu TNHS</b>.</li>
-<li>Đủ <b>16</b>: mọi tội (trừ BLHS quy định khác). Đủ <b>14</b> – dưới 16: chỉ tội <b>rất NT, đặc biệt NT</b> tại các điều liệt kê (123 giết người, 134 cố ý gây thương tích, 141 hiếp dâm, 168 cướp, 169 bắt cóc, 170 cưỡng đoạt, 171 cướp giật, 173 trộm cắp, ma túy…).</li>
+<li>Đủ <b>16</b>: mọi tội (trừ BLHS quy định khác). Đủ <b>14</b> – dưới 16: chỉ tội <b class="key">rất NT, đặc biệt NT</b> tại các điều liệt kê (123 giết người, 134 cố ý gây thương tích, 141 hiếp dâm, 168 cướp, 169 bắt cóc, 170 cưỡng đoạt, 171 cướp giật, 173 trộm cắp, ma túy…).</li>
 <li><b>Chủ thể đặc biệt</b>: quân nhân, người có chức vụ…</li>
 <li>Vượt quá giới hạn phòng vệ chính đáng → vẫn có lỗi, chịu TNHS (tình tiết giảm nhẹ).</li></ul>
 <p><b>Pháp nhân thương mại phạm tội</b>: chỉ chịu TNHS về các tội liệt kê tại <b>Đ76</b> (chủ yếu tội kinh tế, môi trường: 188, 189, 190… 300, 324). Điều kiện (đủ 4): ① hành vi thực hiện <b>nhân danh</b> pháp nhân; ② <b>vì lợi ích</b> của pháp nhân; ③ có sự <b>chỉ đạo, điều hành hoặc chấp thuận</b> của pháp nhân; ④ <b>chưa hết thời hiệu</b> truy cứu TNHS.</p>
@@ -1288,7 +1288,7 @@ c4: `
 <h3>7. TNHS, thời hiệu, miễn TNHS</h3>
 <p><b>Trách nhiệm hình sự</b> = phản ứng của NN đối với người phạm tội, thể hiện tập trung ở việc áp dụng <b>hình phạt</b>; người phạm tội gánh chịu hậu quả pháp lý bất lợi.</p>
 <ul><li><b>Thời hiệu truy cứu (Đ27)</b>: hết thời hạn thì không bị truy cứu nữa. 5 / 10 / 15 / 20 năm theo 4 loại tội. Tính từ <b>ngày tội phạm được thực hiện</b>.
- <br>• Trong thời hạn đó lại phạm tội mới có mức cao nhất của khung <b>trên 01 năm tù</b> → thời hiệu tội cũ <b>tính lại</b> từ ngày phạm tội mới.
+ <br>• Trong thời hạn đó lại phạm tội mới có mức cao nhất của khung <b class="key">trên 01 năm tù</b> → thời hiệu tội cũ <b>tính lại</b> từ ngày phạm tội mới.
  <br>• Cố tình trốn tránh và đã có <b>quyết định truy nã</b> → tính lại từ khi <b>ra đầu thú hoặc bị bắt</b>.</li>
 <li><b>Không áp dụng thời hiệu (Đ28)</b>: tội xâm phạm an ninh quốc gia; tội phá hoại hòa bình, chống loài người, tội phạm chiến tranh; <b>tham ô</b> (k3, k4 Đ353), <b>nhận hối lộ</b> (k3, k4 Đ354).</li></ul>
 <table><tr><th>Miễn TNHS (Đ29)</th><th>Căn cứ</th></tr>
@@ -1302,8 +1302,8 @@ c4: `
 <div class="fstep"><b>Chuẩn bị phạm tội (Đ14)</b>: tìm kiếm, sửa soạn công cụ, phương tiện, tạo điều kiện khác để phạm tội, hoặc thành lập/tham gia nhóm tội phạm. Chỉ chịu TNHS với các tội liệt kê (108–121, 123, 134, 168, 169, 207, 299–303, 324). Người 14 – dưới 16 tuổi chuẩn bị phạm tội chỉ chịu TNHS với tội <b>giết người (Đ123)</b> và <b>cướp tài sản (Đ168)</b>.<br>VD: A sang Campuchia mua súng K-54 để giết B, chưa kịp giết thì bị bắt → giết người ở giai đoạn chuẩn bị.</div>
 <div class="fstep"><b>Phạm tội chưa đạt (Đ15)</b>: <b>cố ý</b> thực hiện tội phạm nhưng không thực hiện được đến cùng vì <b>nguyên nhân ngoài ý muốn</b>. Chịu TNHS về tội phạm chưa đạt.</div>
 <div class="fstep"><b>Tội phạm hoàn thành</b>: hành vi đã thỏa mãn đủ dấu hiệu của cấu thành tội phạm. VD: A bắn vào đầu B làm B chết → giết người hoàn thành.</div>
-<div class="fstep"><b>Tự ý nửa chừng chấm dứt (Đ16)</b>: <b>tự mình</b> không thực hiện đến cùng dù <b>không có gì ngăn cản</b> → <b>được miễn TNHS về tội định phạm</b>; nếu hành vi đã làm đủ yếu tố cấu thành tội khác thì chịu TNHS về tội đó.</div></div>
-<p><b>Đồng phạm (Đ17)</b>: <b>hai người trở lên cố ý cùng thực hiện</b> một tội phạm. 4 loại người:</p>
+<div class="fstep"><b>Tự ý nửa chừng chấm dứt (Đ16)</b>: <b>tự mình</b> không thực hiện đến cùng dù <b>không có gì ngăn cản</b> → <b class="key">được miễn TNHS về tội định phạm</b>; nếu hành vi đã làm đủ yếu tố cấu thành tội khác thì chịu TNHS về tội đó.</div></div>
+<p><b>Đồng phạm (Đ17)</b>: <b class="key">hai người trở lên cố ý cùng thực hiện</b> một tội phạm. 4 loại người:</p>
 <table><tr><th>Người</th><th>Vai trò</th></tr>
 <tr><td>Người tổ chức</td><td>Chủ mưu, cầm đầu, chỉ huy việc thực hiện tội phạm</td></tr>
 <tr><td>Người thực hành</td><td>Trực tiếp thực hiện tội phạm</td></tr>
@@ -1315,19 +1315,19 @@ c4: `
 <table><tr><th></th><th>Hình phạt chính</th><th>Hình phạt bổ sung</th></tr>
 <tr><td><b>Cá nhân</b></td><td>Cảnh cáo; phạt tiền*; cải tạo không giam giữ; trục xuất*; tù có thời hạn; tù chung thân; tử hình</td><td>Cấm đảm nhiệm chức vụ, cấm hành nghề/làm công việc nhất định (1–5 năm); cấm cư trú (1–5 năm); quản chế (1–5 năm); tước một số quyền công dân; tịch thu tài sản; phạt tiền*; trục xuất*</td></tr>
 <tr><td><b>Pháp nhân thương mại</b></td><td>Phạt tiền; <b>đình chỉ hoạt động có thời hạn</b>; <b>đình chỉ hoạt động vĩnh viễn</b></td><td>Cấm kinh doanh, cấm hoạt động trong một số lĩnh vực; cấm huy động vốn; phạt tiền (khi không là HP chính)</td></tr></table>
-<p class="tip">(*) <b>Phạt tiền, trục xuất</b> vừa là hình phạt chính vừa là bổ sung. Hình phạt bổ sung khác (trừ phạt tiền, trục xuất) có mức <b>tối thiểu 1 năm, tối đa 5 năm</b>.</p>
+<p class="tip">(*) <b>Phạt tiền, trục xuất</b> vừa là hình phạt chính vừa là bổ sung. Hình phạt bổ sung khác (trừ phạt tiền, trục xuất) có mức <b class="key">tối thiểu 1 năm, tối đa 5 năm</b>.</p>
 <p class="tip"><b>Hình phạt chính của pháp nhân thương mại</b> (slide 84–86): <b>Phạt tiền</b> (Đ77) – chính hoặc bổ sung, không thấp hơn <b>50 triệu</b>. <b>Đình chỉ hoạt động có thời hạn</b> (Đ78) – <b>6 tháng đến 3 năm</b>, khi hậu quả <b>còn khắc phục được</b>. <b>Đình chỉ hoạt động vĩnh viễn</b> (Đ79) – khi gây thiệt hại tính mạng nhiều người, sự cố môi trường, ảnh hưởng xấu ANTT mà <b>không khắc phục được</b>; pháp nhân <b>lập ra chỉ để phạm tội</b> → đình chỉ vĩnh viễn <b>toàn bộ</b> hoạt động.</p>
 <table><tr><th>Hình phạt</th><th>Điểm cần nhớ</th></tr>
 <tr><td>Cảnh cáo</td><td>Tội <b>ít nghiêm trọng</b>, có nhiều tình tiết giảm nhẹ nhưng chưa đến mức miễn hình phạt</td></tr>
 <tr><td>Phạt tiền</td><td>Là HP chính với tội ít NT, NT; tội rất NT xâm phạm trật tự quản lý kinh tế, môi trường, trật tự – an toàn công cộng… Là HP bổ sung với tội tham nhũng, ma túy… Mức thấp nhất <b>1.000.000 đồng</b>. Pháp nhân: thấp nhất <b>50.000.000 đồng</b>.</td></tr>
 <tr><td>Cải tạo không giam giữ</td><td><b>6 tháng – 3 năm</b>; tội ít NT, NT; có nơi làm việc ổn định hoặc nơi cư trú rõ ràng; không cần cách ly khỏi xã hội. Tạm giữ, tạm giam 1 ngày = <b>3 ngày</b> CTKGG.</td></tr>
 <tr><td>Trục xuất</td><td>Buộc <b>người nước ngoài</b> bị kết án rời khỏi lãnh thổ VN</td></tr>
-<tr><td>Tù có thời hạn</td><td><b>3 tháng – 20 năm</b> cho một tội. Tạm giữ, tạm giam 1 ngày = <b>1 ngày</b> tù. <b>Không</b> áp dụng tù với người <b>lần đầu</b> phạm tội <b>ít nghiêm trọng do vô ý</b> và có nơi cư trú rõ ràng.</td></tr>
+<tr><td>Tù có thời hạn</td><td><b class="key">3 tháng – 20 năm</b> cho một tội. Tạm giữ, tạm giam 1 ngày = <b>1 ngày</b> tù. <b>Không</b> áp dụng tù với người <b>lần đầu</b> phạm tội <b>ít nghiêm trọng do vô ý</b> và có nơi cư trú rõ ràng.</td></tr>
 <tr><td>Tù chung thân</td><td>Tội đặc biệt nghiêm trọng nhưng chưa đến mức tử hình. <b>Không</b> áp dụng với người <b>chưa thành niên</b>.</td></tr>
-<tr><td>Tử hình</td><td>Tội đặc biệt NT thuộc nhóm xâm phạm an ninh quốc gia, tính mạng, ma túy, tham nhũng… <b>Không thi hành, chuyển thành tù chung thân</b> khi: phụ nữ <b>có thai</b> hoặc <b>nuôi con dưới 36 tháng</b>; người <b>đủ 75 tuổi</b> trở lên; được <b>Chủ tịch nước</b> chấp nhận đơn xin ân giảm; bị kết án về tham ô, nhận hối lộ mà đã <b>nộp lại ít nhất 3/4</b> tài sản và hợp tác tích cực hoặc lập công lớn.</td></tr>
+<tr><td>Tử hình</td><td>Tội đặc biệt NT thuộc nhóm xâm phạm an ninh quốc gia, tính mạng, ma túy, tham nhũng… <b>Không thi hành, chuyển thành tù chung thân</b> khi: phụ nữ <b>có thai</b> hoặc <b>nuôi con dưới 36 tháng</b>; người <b class="key">đủ 75 tuổi</b> trở lên; được <b>Chủ tịch nước</b> chấp nhận đơn xin ân giảm; bị kết án về tham ô, nhận hối lộ mà đã <b>nộp lại ít nhất 3/4</b> tài sản và hợp tác tích cực hoặc lập công lớn.</td></tr>
 <tr><td>Đình chỉ có thời hạn (pháp nhân)</td><td><b>6 tháng – 3 năm</b>, khi gây thiệt hại tính mạng, sức khỏe, môi trường, an ninh và hậu quả <b>khắc phục được</b></td></tr>
 <tr><td>Đình chỉ vĩnh viễn (pháp nhân)</td><td>Gây thiệt hại tính mạng nhiều người, sự cố môi trường… và <b>không khắc phục được</b>; pháp nhân lập ra chỉ để phạm tội → đình chỉ vĩnh viễn toàn bộ</td></tr></table>
-<p><b>Biện pháp tư pháp</b> (với cá nhân): tịch thu vật, tiền trực tiếp liên quan đến tội phạm; trả lại tài sản, sửa chữa hoặc bồi thường thiệt hại; buộc công khai xin lỗi; bắt buộc chữa bệnh. Không phải hình phạt → <b>không gây án tích</b>. Tạm giam là biện pháp ngăn chặn trong tố tụng.</p>
+<p><b>Biện pháp tư pháp</b> (với cá nhân): tịch thu vật, tiền trực tiếp liên quan đến tội phạm; trả lại tài sản, sửa chữa hoặc bồi thường thiệt hại; buộc công khai xin lỗi; bắt buộc chữa bệnh. Không phải hình phạt → <b class="key">không gây án tích</b>. Tạm giam là biện pháp ngăn chặn trong tố tụng.</p>
 
 <h3>10. Quyết định hình phạt: tình tiết giảm nhẹ, tăng nặng, Đ54</h3>
 <p><b>Quyết định hình phạt</b> = Tòa lựa chọn loại và mức hình phạt cụ thể trong phạm vi luật định.</p>
@@ -1335,14 +1335,14 @@ c4: `
 <div class="card"><h4>Giảm nhẹ (Đ51) – một số tình tiết</h4><p>Ngăn chặn, làm giảm tác hại; tự nguyện sửa chữa, bồi thường, khắc phục; vượt quá phòng vệ chính đáng; vượt quá yêu cầu tình thế cấp thiết; vượt quá mức cần thiết khi bắt giữ người phạm tội; bị kích động tinh thần do hành vi trái PL của nạn nhân; hoàn cảnh đặc biệt khó khăn không do mình gây ra; phạm tội do lạc hậu; phụ nữ có thai; tự thú; thành khẩn khai báo, ăn năn hối cải; tích cực hợp tác; lập công chuộc tội; có thành tích xuất sắc; người có công với cách mạng hoặc là cha, mẹ, vợ, chồng, con của liệt sĩ…</p><p class="tip">Tòa có thể coi <b>đầu thú</b> hoặc tình tiết khác là giảm nhẹ, nhưng phải ghi rõ lý do trong bản án.</p></div>
 <div class="card"><h4>Tăng nặng (Đ52) – <b>chỉ</b> các tình tiết luật liệt kê</h4><p>Phạm tội có tổ chức; có tính chất chuyên nghiệp; lợi dụng chức vụ, quyền hạn; có tính chất côn đồ; vì động cơ đê hèn; cố tình thực hiện tội phạm đến cùng; phạm tội 02 lần trở lên; tái phạm hoặc tái phạm nguy hiểm…</p></div></div>
 <p><b>Xử dưới mức thấp nhất của khung (Đ54)</b>:</p>
-<ul><li>k1: có <b>ít nhất 2 tình tiết giảm nhẹ</b> ở k1 Đ51 → dưới mức thấp nhất nhưng phải <b>trong khung liền kề nhẹ hơn</b>.</li>
+<ul><li>k1: có <b>ít nhất 2 tình tiết giảm nhẹ</b> ở k1 Đ51 → dưới mức thấp nhất nhưng phải <b class="key">trong khung liền kề nhẹ hơn</b>.</li>
 <li>k2: người phạm tội <b>lần đầu</b>, là <b>người giúp sức</b> có vai trò không đáng kể trong đồng phạm → dưới mức thấp nhất, <b>không bắt buộc</b> trong khung liền kề.</li>
 <li>k3: đủ điều kiện k1/k2 mà khung đã là khung <b>nhẹ nhất</b> → xử dưới mức thấp nhất hoặc <b>chuyển sang hình phạt khác nhẹ hơn</b> (VD k1 Đ171 cướp giật tù 1–5 năm).</li></ul>
 
 <h3>11. ⭐ Tổng hợp hình phạt</h3>
 <p><b>Phạm nhiều tội (Đ55)</b> = phạm nhiều tội khác nhau, chưa hết thời hiệu, chưa bị kết án lần nào, nay bị xét xử <b>cùng một lần</b>. <b>Nhiều bản án (Đ56)</b> = đang chấp hành một bản án lại bị xét xử về tội khác, hoặc cùng lúc có nhiều bản án có hiệu lực.</p>
 <table><tr><th>Tình huống (slide 99–110, CV 233/TANDTC-PC 2019)</th><th>Xử mấy tội?</th></tr>
-<tr><td><b>1 hành vi</b> thỏa nhiều cấu thành. VD đốt xe ô tô của Công ty B để gây hoảng sợ trong công chúng → vừa khủng bố (Đ299) vừa hủy hoại tài sản (Đ178)</td><td><b>1 tội – tội nặng hơn</b> (khủng bố)</td></tr>
+<tr><td><b>1 hành vi</b> thỏa nhiều cấu thành. VD đốt xe ô tô của Công ty B để gây hoảng sợ trong công chúng → vừa khủng bố (Đ299) vừa hủy hoại tài sản (Đ178)</td><td><b class="key">1 tội – tội nặng hơn</b> (khủng bố)</td></tr>
 <tr><td><b>Chuỗi hành vi</b> liên tục, hành vi trước là tiền đề cho hành vi sau, mỗi hành vi đủ cấu thành. VD dùng súng K54 bắn chết B → sử dụng trái phép vũ khí quân dụng (Đ304) + giết người (Đ123). VD tổng giám đốc tham ô 50 tỷ rồi đầu tư bất động sản → tham ô (Đ353) + rửa tiền (Đ324)</td><td><b>Nhiều tội</b></td></tr>
 <tr><td><b>Giết người để cướp tài sản</b> (slide 103, 107)</td><td><b>2 tội</b>: giết người + cướp tài sản</td></tr>
 <tr><td>Nhiều hành vi <b>không liên quan</b> nhau. VD trộm cắp tài sản, sau đó cướp tài sản</td><td><b>2 tội</b>: trộm cắp + cướp</td></tr>
@@ -1351,7 +1351,7 @@ c4: `
 <tr><td>Làm giả giấy tờ (tội đã hoàn thành) rồi dùng để lừa đảo: khác khách thể, phân định được ý thức từng hành vi</td><td><b>2 tội</b></td></tr></table>
 <table><tr><th>Quy tắc Đ55</th><th>Cách tổng hợp</th></tr>
 <tr><td>HP chính <b>cùng loại</b></td><td>Cộng lại: CTKGG ≤ <b>3 năm</b>; tù có thời hạn ≤ <b>30 năm</b>; phạt tiền cộng, không giới hạn</td></tr>
-<tr><td>HP chính <b>khác loại</b> (CTKGG + tù)</td><td>Đổi <b>3 ngày CTKGG = 1 ngày tù</b>, cộng lại, ≤ 30 năm; trừ thời gian tạm giữ, tạm giam</td></tr>
+<tr><td>HP chính <b>khác loại</b> (CTKGG + tù)</td><td>Đổi <b class="key">3 ngày CTKGG = 1 ngày tù</b>, cộng lại, ≤ 30 năm; trừ thời gian tạm giữ, tạm giam</td></tr>
 <tr><td>Có tù chung thân / tử hình</td><td>HP nặng nhất là chung thân → hình phạt chung là <b>chung thân</b>; là tử hình → <b>tử hình</b></td></tr>
 <tr><td>Phạt tiền, trục xuất</td><td><b>Không tổng hợp</b> với loại hình phạt khác</td></tr>
 <tr><td>HP bổ sung</td><td>Cùng loại → tổng hợp ≤ <b>5 năm</b> (tiền thì cộng); khác loại → chấp hành tất cả</td></tr></table>
@@ -1360,18 +1360,18 @@ c4: `
 <div class="fstep"><b>B. Tội CŨ – Đ56 k1</b> (bị xét xử về tội đã phạm <b>trước</b> khi có bản án đang chấp hành): B1 quyết định HP tội đang xét xử → B2 tổng hợp theo Đ55 → B3 trừ thời gian đã chấp hành.<br><span class="formula">min(Án 1 + Án 2, 30) − thời gian đã chấp hành án 1</span><br>VD slide: A 5 năm tù (cướp), chấp hành 3 năm, bị xử tội giết người phạm trước đó 8 năm → (5 + 8) − 3 = <b>10 năm</b>. VD câu 245: 15n7t + 18 = 33n7t → 30 → − 1n2t = <b>28n10t</b>.</div>
 <div class="fstep"><b>C. Tội MỚI – Đ56 k2</b> (phạm tội trong khi đang chấp hành): B1 quyết định HP tội mới → B2 tổng hợp với <b>phần chưa chấp hành</b> của án trước.<br><span class="formula">min((Án 1 − đã chấp hành) + Án 2, 30)</span><br>VD slide: B 10 năm (lừa đảo), chấp hành 3 năm thì giết người, bị 6 năm → (10 − 3) + 6 = <b>13 năm</b>. VD câu 233: (20 − 3) + 15 = 32 → <b>30</b>.</div>
 <div class="fstep"><b>D. Đang hưởng án treo mà phạm tội MỚI</b> (trong thời gian thử thách, slide 129, k5 Đ65): buộc chấp hành <b>mức án tù</b> của bản án treo (không lấy thời gian thử thách, không trừ thời gian thử thách đã qua) + án mới; tạm giam trước đó được trừ (slide 127, 134).<br>VD câu 221: 2n6t + (2 năm CTKGG = 8 tháng) + 3 năm = <b>6n2t</b>; câu 243 trừ thêm 45 ngày tạm giam → <b>6 năm 15 ngày</b>.</div>
-<div class="fstep"><b>E. Đang hưởng án treo mà bị xét xử tội CŨ</b> (làm <b>trước</b> khi được hưởng án treo, slide 131, Điều 7 NQ 02/2018/NQ-HĐTP): <b>KHÔNG tổng hợp</b> → <b>chấp hành đồng thời 2 bản án</b>.<br>VD câu 206 → "Chấp hành đồng thời 2 bản án"; câu 234 → "Không tổng hợp hình phạt của Y và bản án treo của X". Bẫy: cộng như trường hợp D (3n5t, 5 năm).</div></div>
+<div class="fstep"><b>E. Đang hưởng án treo mà bị xét xử tội CŨ</b> (làm <b>trước</b> khi được hưởng án treo, slide 131, Điều 7 NQ 02/2018/NQ-HĐTP): <b>KHÔNG tổng hợp</b> → <b class="key">chấp hành đồng thời 2 bản án</b>.<br>VD câu 206 → "Chấp hành đồng thời 2 bản án"; câu 234 → "Không tổng hợp hình phạt của Y và bản án treo của X". Bẫy: cộng như trường hợp D (3n5t, 5 năm).</div></div>
 
 <h3>12. Án treo</h3>
-<p><b>Án treo</b> <b>không phải là hình phạt</b> (slide 133), mà là biện pháp <b>miễn chấp hành hình phạt tù có điều kiện</b>, áp dụng với người bị phạt tù <b>không quá 3 năm</b>, căn cứ nhân thân và tình tiết giảm nhẹ, xét thấy không cần bắt chấp hành hình phạt tù.</p>
+<p><b>Án treo</b> <b class="key">không phải là hình phạt</b> (slide 133), mà là biện pháp <b>miễn chấp hành hình phạt tù có điều kiện</b>, áp dụng với người bị phạt tù <b class="key">không quá 3 năm</b>, căn cứ nhân thân và tình tiết giảm nhẹ, xét thấy không cần bắt chấp hành hình phạt tù.</p>
 <p><b>Điều kiện được hưởng án treo</b> (đủ cả 5):</p>
 <ol class="steps"><li>Bị xử phạt tù <b>không quá 03 năm</b>.</li>
 <li><b>Nhân thân tốt</b>: ngoài lần phạm tội này luôn chấp hành chính sách, pháp luật, làm đủ nghĩa vụ công dân (một số trường hợp đã có án tích được xóa, đã bị xử lý hành chính/kỷ luật quá thời hạn… vẫn có thể được xem xét).</li>
-<li>Có từ <b>02 tình tiết giảm nhẹ</b> trở lên, trong đó ít nhất <b>01</b> tình tiết ở k1 Đ51, và <b>không có tình tiết tăng nặng</b> ở k1 Đ52.</li>
+<li>Có từ <b class="key">02 tình tiết giảm nhẹ</b> trở lên, trong đó ít nhất <b>01</b> tình tiết ở k1 Đ51, và <b>không có tình tiết tăng nặng</b> ở k1 Đ52.</li>
 <li>Có <b>nơi cư trú rõ ràng</b> hoặc <b>nơi làm việc ổn định</b> để giám sát, giáo dục.</li>
 <li>Xét thấy <b>không cần</b> bắt chấp hành hình phạt tù, người phạm tội có khả năng tự cải tạo, không gây nguy hiểm cho xã hội.</li></ol>
 <p><b>Không được hưởng án treo</b>: người phạm tội bỏ trốn đã bị truy nã; người được hưởng án treo <b>phạm tội mới</b> trong thời gian thử thách; người đang hưởng án treo bị xét xử về tội khác thực hiện trước đó; người bị xét xử cùng lúc về <b>nhiều tội</b> hoặc phạm tội <b>nhiều lần</b> (trừ người dưới 18 tuổi); <b>tái phạm, tái phạm nguy hiểm</b>.</p>
-<ul><li><b>Thời gian thử thách</b> = <b>2 lần mức án tù</b>, không dưới <b>1 năm</b>, không quá <b>5 năm</b>. VD: 3 năm tù cho hưởng án treo → 3 × 2 = 6 nhưng tối đa 5 → thử thách <b>5 năm</b>.</li>
+<ul><li><b>Thời gian thử thách</b> = <b class="key">2 lần mức án tù</b>, không dưới <b>1 năm</b>, không quá <b>5 năm</b>. VD: 3 năm tù cho hưởng án treo → 3 × 2 = 6 nhưng tối đa 5 → thử thách <b>5 năm</b>.</li>
 <li>Thời gian đã tạm giữ, tạm giam <b>không trừ</b> vào mức án để tính thời gian thử thách; chỉ được trừ khi sau này bị buộc chấp hành hình phạt tù.</li>
 <li>Phạm tội mới trong thời gian thử thách → Tòa quyết định hình phạt tội mới và <b>tổng hợp với hình phạt tù của bản án treo</b> theo Đ55, Đ56.</li>
 <li>Bị phát hiện <b>tội làm trước</b> khi được hưởng án treo → <b>không tổng hợp</b>, chấp hành <b>đồng thời 2 bản án</b> (slide 131).</li></ul>

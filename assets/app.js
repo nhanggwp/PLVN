@@ -126,14 +126,21 @@ tb.addEventListener("click",e=>{
   hlSave(); renderHlBar(); hideTb();
 });
 
+// tô sẵn ý quan trọng (b.key trong notes.js) – bật/tắt, không đụng tới highlight của người dùng
+function keyOn(){ try{ return localStorage.getItem("pldc-key")!=="0"; }catch(e){ return true; } }
+function applyKey(){ noteEl.classList.toggle("nokey", !keyOn()); }
 // thanh tóm tắt + danh sách đoạn đã tô
 const hlBar=document.createElement("div"); hlBar.className="hlbar"; noteEl.before(hlBar);
 function renderHlBar(){
   const list=hlList().slice().sort((a,b)=>a.s-b.s);
+  const nk=noteEl.querySelectorAll("b.key").length;
   hlBar.innerHTML=`<span>🖍 Bôi đen chữ trong ghi chú để tô sáng · lưu trên trình duyệt này</span>`+
+    (nk?`<label class="keytog"><input type="checkbox" id="keyTog" ${keyOn()?"checked":""}> <i class="dot keydot"></i>Tô sẵn ${nk} ý quan trọng</label>`:"")+
     (list.length?`<details><summary>${list.length} đoạn đã tô ở chương ${curCh}</summary><ol>${list.map(h=>
       `<li><a href="#" data-id="${h.id}"><i class="dot hl-${h.c}"></i>${esc(h.t.length>110?h.t.slice(0,110)+"…":h.t)}</a></li>`).join("")}</ol>
       <button class="btn ghost sm" id="hlClear">Xóa hết tô ở chương ${curCh}</button></details>`:"");
+  const kt=hlBar.querySelector("#keyTog"); if(kt) kt.onchange=()=>{ try{localStorage.setItem("pldc-key",kt.checked?"1":"0");}catch(e){} applyKey(); };
+  applyKey();
   hlBar.querySelectorAll("a[data-id]").forEach(a=>a.onclick=e=>{ e.preventDefault();
     const m=noteEl.querySelector(`mark.hl[data-id="${a.dataset.id}"]`); if(!m) return;
     scrollTo({top:m.getBoundingClientRect().top+scrollY-120,behavior:"smooth"});
