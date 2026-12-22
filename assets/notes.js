@@ -805,7 +805,7 @@ c3: `
 <tr><td>Tối đa <b>60 ngày làm việc cộng dồn trong 1 năm</b>, trừ khi NLĐ đồng ý bằng văn bản</td><td>3 tuần ✅</td></tr>
 <tr><td>Báo trước <b>ít nhất 03 ngày làm việc</b> (nói rõ thời hạn, công việc mới)</td><td>Công ty phải báo chị Ngân trước</td></tr>
 <tr><td>Lương việc mới thấp hơn → <b>giữ lương cũ 30 ngày làm việc</b> đầu; sau đó ít nhất <b>85%</b> lương cũ, không thấp hơn lương tối thiểu</td><td>Chị vẫn nhận 12 triệu</td></tr>
-<tr><td>NLĐ <b>không đồng ý</b> làm quá 60 ngày mà phải ngừng việc → NSDLĐ trả <b>lương ngừng việc</b></td><td></td></tr></table>
+<tr><td>Quá 60 ngày, NLĐ <b>có quyền từ chối</b> làm tiếp việc khác. Từ chối là <b>hợp pháp</b> – công ty <b>không được kỷ luật, không được đuổi</b>. Nếu việc cũ vẫn chưa có để làm → NLĐ <b>ngừng việc</b> và NSDLĐ phải trả <b>lương ngừng việc</b> (Đ99: do lỗi công ty → đủ lương; do thiên tai, sự cố… → thỏa thuận, 14 ngày đầu không thấp hơn lương tối thiểu)</td><td>Đến ngày thứ 61 kho vẫn ngập, chị Ngân không muốn kiểm kê nữa → chị được ở nhà, công ty vẫn trả lương ngừng việc</td></tr></table>
 <h4>Tạm hoãn thực hiện HĐ (Đ30, 31)</h4>
 <p>HĐ bị <b>"đóng băng"</b>: NLĐ tạm không làm, công ty tạm không trả lương và quyền lợi (trừ khi thỏa thuận khác), nhưng <b>HĐ không chấm dứt</b>.</p>
 <table><tr><th>Ví dụ</th><th>Lý do tạm hoãn</th></tr>
