@@ -1216,6 +1216,19 @@ c4: `
 <li><b>Chủ thể đặc biệt</b>: quân nhân, người có chức vụ…</li>
 <li>Vượt quá giới hạn phòng vệ chính đáng → vẫn có lỗi, chịu TNHS (tình tiết giảm nhẹ).</li></ul>
 <p><b>Pháp nhân thương mại phạm tội</b>: chỉ chịu TNHS về các tội liệt kê tại <b>Đ76</b> (chủ yếu tội kinh tế, môi trường: 188, 189, 190… 300, 324). Điều kiện (đủ 4): ① hành vi thực hiện <b>nhân danh</b> pháp nhân; ② <b>vì lợi ích</b> của pháp nhân; ③ có sự <b>chỉ đạo, điều hành hoặc chấp thuận</b> của pháp nhân; ④ <b>chưa hết thời hiệu</b> truy cứu TNHS.</p>
+<div class="card"><h4>Hiểu bằng câu chuyện: Công ty Giấy X xả thải</h4>
+<p>Muốn xử lý nước thải đúng luật, Công ty Giấy X tốn <b>5 tỷ mỗi năm</b>. Giám đốc chỉ đạo: "Tốn quá, đêm xuống cứ xả thẳng ra sông." Nhân viên làm theo, cá chết hàng loạt.</p>
+<p><b>Vì sao phải xử cả công ty?</b> 5 tỷ tiết kiệm được nằm trong <b>túi công ty</b>. Chỉ bỏ tù giám đốc thì công ty thay giám đốc khác rồi làm tiếp. Kẻ hưởng lợi thật là công ty, nên luật cho xử <b>chính công ty</b> như một "người" phạm tội.</p>
+<p><b>Lớp lọc 1 – tội trong danh sách Đ76:</b> công ty không có tay để đánh người, nó chỉ làm những việc <b>làm ăn, kiếm tiền</b> (buôn lậu, trốn thuế, hàng giả, xả thải, rửa tiền…). Ngoài danh sách → công ty không bị xử.</p>
+<p><b>Lớp lọc 2 – đúng là việc của CÔNG TY</b>, đủ 4 câu "đúng":</p>
+<table><tr><th>Câu hỏi</th><th>Giám đốc chỉ đạo xả thải</th><th>Tổ trưởng tự ý xả, bỏ túi tiền xử lý rác</th></tr>
+<tr><td>① Làm dưới danh nghĩa công ty?</td><td>✔ Đúng</td><td>✔ Đúng (đang làm việc cho công ty)</td></tr>
+<tr><td>② Công ty được lợi?</td><td>✔ Công ty đỡ 5 tỷ</td><td>✘ Tiền vào túi tổ trưởng</td></tr>
+<tr><td>③ Công ty biết và đồng ý?</td><td>✔ Giám đốc ra lệnh</td><td>✘ Công ty không hề biết</td></tr>
+<tr><td>④ Còn thời hạn truy cứu?</td><td>✔ Mới năm ngoái</td><td>✔</td></tr>
+<tr><td><b>Kết luận</b></td><td><b>Công ty X chịu TNHS</b> (giám đốc cũng bị xử)</td><td><b>Chỉ tổ trưởng chịu</b>, công ty không</td></tr></table>
+<p class="tip">Chốt: công ty chỉ bị xử khi đó là <b>"tội làm ăn"</b> có trong danh sách, và chính <b>công ty chủ trương làm để công ty hưởng lợi</b>. Một người tự ý làm cho riêng mình thì người đó tự chịu. Công ty bị xử <b>không</b> làm cá nhân được thoát. Chỉ <b>pháp nhân thương mại</b> (công ty, doanh nghiệp) mới chịu TNHS; cơ quan nhà nước, trường công… thì không.</p>
+</div>
 
 <h3>7. TNHS, thời hiệu, miễn TNHS</h3>
 <p><b>Trách nhiệm hình sự</b> = phản ứng của NN đối với người phạm tội, thể hiện tập trung ở việc áp dụng <b>hình phạt</b>; người phạm tội gánh chịu hậu quả pháp lý bất lợi.</p>
