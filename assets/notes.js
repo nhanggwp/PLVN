@@ -683,17 +683,37 @@ c3: `
 <p class="tip">Phương pháp có <b>mệnh lệnh</b> vì NLĐ phải chịu sự quản lý, điều hành của NSDLĐ – khác luật dân sự (chỉ bình đẳng, thỏa thuận). Phương pháp thứ 3 (qua công đoàn) là nét <b>riêng</b> của luật lao động.</p>
 
 <h3>2. Học nghề, tập nghề, đào tạo (Đ61, Đ62)</h3>
+<p>Có <b>2 tình huống khác nhau</b>: người <b>chưa là nhân viên</b> vào học nghề (Đ61), và người <b>đã là nhân viên</b> được công ty cho đi học thêm (Đ62).</p>
+<h4>a) Học nghề, tập nghề để làm việc cho NSDLĐ (Đ61) – người mới vào</h4>
 <table><tr><th></th><th>Học nghề</th><th>Tập nghề</th></tr>
-<tr><td>Là gì</td><td>NSDLĐ tuyển người vào để <b>đào tạo nghề nghiệp</b> tại nơi làm việc</td><td>NSDLĐ tuyển người vào để <b>hướng dẫn thực hành</b>, tập làm nghề theo vị trí việc làm</td></tr>
-<tr><td>Thời gian</td><td>Theo chương trình đào tạo của từng trình độ (Luật Giáo dục nghề nghiệp)</td><td><b>Không quá 03 tháng</b></td></tr></table>
-<ul><li>Hình thức: ký <b>hợp đồng đào tạo nghề</b>. NSDLĐ <b>không được thu học phí</b>.</li>
-<li>Người học, tập nghề phải <b>đủ 14 tuổi</b>; công việc nặng nhọc, độc hại, nguy hiểm phải <b>đủ 18 tuổi</b> (trừ nghệ thuật, thể dục, thể thao).</li>
-<li>Nếu trực tiếp hoặc tham gia lao động → <b>được trả lương</b> theo thỏa thuận.</li>
-<li>Hết thời hạn học, tập nghề → hai bên <b>phải ký HĐLĐ</b> khi đủ điều kiện (câu 161).</li></ul>
-<div class="card"><h4>Đào tạo nâng cao trình độ cho NLĐ đang làm (Đ62)</h4>
-<p>NLĐ được đào tạo nâng cao, đào tạo lại <b>trong nước hoặc nước ngoài</b> bằng <b>kinh phí của NSDLĐ</b> (kể cả tiền đối tác tài trợ) → hai bên phải ký <b>hợp đồng đào tạo nghề</b> (câu 193). Nội dung chủ yếu: nghề đào tạo; địa điểm, thời gian, tiền lương khi học; <b>thời hạn cam kết làm việc sau đào tạo</b>; <b>chi phí đào tạo và trách nhiệm hoàn trả</b>; trách nhiệm hai bên.</p>
-<p><b>Chi phí đào tạo</b>: các khoản có chứng từ – trả người dạy, tài liệu, trường lớp, máy móc, vật liệu thực hành, hỗ trợ người học, <b>tiền lương và BHXH, BHYT, BHTN</b> trong thời gian học; đi nước ngoài thì thêm <b>đi lại, sinh hoạt</b>.</p>
-<p>VD: công ty chi 200 triệu cho anh A học thạc sĩ ở Nhật, cam kết làm tiếp 3 năm. Về được 1 năm anh A nghỉ → phải <b>bồi hoàn chi phí đào tạo</b> theo hợp đồng (câu 171).</p></div>
+<tr><td>Là gì</td><td>NSDLĐ tuyển người vào để <b>đào tạo nghề nghiệp</b> tại nơi làm việc – học <b>một nghề từ đầu</b>, có chương trình bài bản</td><td>NSDLĐ tuyển người vào để <b>hướng dẫn thực hành</b>, tập làm nghề <b>theo vị trí việc làm</b> – đã có nền, tập làm đúng việc sẽ làm</td></tr>
+<tr><td>Thời gian</td><td>Theo chương trình đào tạo của từng trình độ (Luật Giáo dục nghề nghiệp)</td><td><b>Không quá 03 tháng</b></td></tr>
+<tr><td>Ví dụ</td><td>Xưởng cơ khí An Phát tuyển Bình (16 tuổi, chưa biết hàn) vào học <b>nghề hàn trình độ sơ cấp</b> 6 tháng</td><td>Chuỗi cà phê tuyển Mai, cho <b>tập pha chế theo công thức của quán</b> trong 1 tháng</td></tr></table>
+<table><tr><th>Quy định chung</th><th>Ví dụ</th></tr>
+<tr><td>Ký <b>hợp đồng đào tạo nghề</b> (không phải HĐLĐ)</td><td>An Phát ký hợp đồng đào tạo với Bình</td></tr>
+<tr><td>NSDLĐ <b>không được thu học phí</b></td><td>Xưởng đòi Bình đóng 5 triệu "tiền học" → <b>sai</b></td></tr>
+<tr><td>Người học, tập nghề phải <b>đủ 14 tuổi</b></td><td>Nhận em 13 tuổi vào học nghề → <b>sai</b></td></tr>
+<tr><td>Việc <b>nặng nhọc, độc hại, nguy hiểm</b> phải <b>đủ 18 tuổi</b> (trừ nghệ thuật, thể dục, thể thao)</td><td>Hàn trong bồn kín là việc nguy hiểm → Bình 16 tuổi <b>không được</b> học việc đó</td></tr>
+<tr><td>Trực tiếp hoặc tham gia lao động → <b>được trả lương</b> theo thỏa thuận</td><td>Mai tập pha chế nhưng đứng quầy bán cho khách thật → quán <b>phải trả lương</b></td></tr>
+<tr><td>Hết thời hạn học, tập nghề → hai bên <b>phải ký HĐLĐ</b> khi đủ điều kiện</td><td>Bình học xong, tay nghề đạt, đủ tuổi → An Phát <b>phải</b> ký HĐLĐ (câu 161)</td></tr></table>
+<h4>b) Đào tạo, nâng cao trình độ cho NLĐ đang làm (Đ62)</h4>
+<p>NLĐ được đào tạo nâng cao trình độ, kỹ năng nghề, đào tạo lại, <b>trong nước hoặc nước ngoài</b>, bằng <b>kinh phí của NSDLĐ</b> – <b>kể cả tiền đối tác tài trợ</b> cho NSDLĐ → hai bên <b>phải ký hợp đồng đào tạo nghề</b> (câu 193).</p>
+<div class="card"><h4>Ví dụ: anh A đi học thạc sĩ ở Nhật</h4>
+<p>Anh A là kỹ sư Công ty X. Công ty chi <b>200 triệu</b> cho anh học thạc sĩ ở Nhật 1 năm. Hợp đồng đào tạo nghề phải có các <b>nội dung chủ yếu</b>:</p>
+<table><tr><th>Nội dung bắt buộc</th><th>Trong ví dụ</th></tr>
+<tr><td>Nghề đào tạo</td><td>Thạc sĩ kỹ thuật điện</td></tr>
+<tr><td>Địa điểm, thời gian, tiền lương trong thời gian đào tạo</td><td>Nhật Bản, 1 năm, vẫn nhận lương</td></tr>
+<tr><td><b>Thời hạn cam kết làm việc</b> sau đào tạo</td><td>Về làm cho công ty <b>ít nhất 3 năm</b></td></tr>
+<tr><td><b>Chi phí đào tạo và trách nhiệm hoàn trả</b></td><td>200 triệu; nghỉ trước hạn cam kết thì hoàn trả</td></tr>
+<tr><td>Trách nhiệm của NSDLĐ, của NLĐ</td><td>Công ty lo thủ tục, chi phí; anh A học đúng chương trình, về làm đúng cam kết</td></tr></table>
+<p><b>Chi phí đào tạo</b> = các khoản <b>có chứng từ hợp lệ</b>: trả người dạy, tài liệu, trường lớp, máy móc, vật liệu thực hành, chi phí hỗ trợ người học, <b>tiền lương và tiền đóng BHXH, BHYT, BHTN</b> cho người học trong thời gian đi học. Học ở <b>nước ngoài</b> thì thêm <b>chi phí đi lại, sinh hoạt</b> (vé máy bay, ăn ở).</p>
+<p>Anh A về làm được <b>1 năm</b> thì nghỉ → <b>vi phạm cam kết 3 năm</b> → phải <b>bồi hoàn chi phí đào tạo</b> theo hợp đồng (câu 171). Nếu anh A còn nghỉ <b>trái luật</b> (không báo trước đủ ngày) thì Đ40 cũng buộc hoàn trả chi phí đào tạo.</p></div>
+<table><tr><th>So sánh</th><th>Học nghề, tập nghề (Đ61)</th><th>Đào tạo nâng cao (Đ62)</th></tr>
+<tr><td>Ai</td><td>Người <b>chưa là nhân viên</b></td><td><b>Nhân viên đang làm</b></td></tr>
+<tr><td>Hợp đồng</td><td>Hợp đồng đào tạo nghề</td><td>Hợp đồng đào tạo nghề</td></tr>
+<tr><td>Tiền học</td><td>Công ty <b>không được thu học phí</b></td><td>Công ty (hoặc đối tác tài trợ) trả</td></tr>
+<tr><td>Ràng buộc sau khi học</td><td>Đủ điều kiện → công ty <b>phải ký HĐLĐ</b></td><td>NLĐ làm đủ <b>thời hạn cam kết</b>, không thì <b>bồi hoàn chi phí</b></td></tr></table>
+<p class="tip">Bẫy: "Hết thời gian học nghề, công ty <b>có quyền chọn</b> ký HĐLĐ hay không" → sai (đủ điều kiện thì <b>phải</b> ký). "Công ty được thu học phí người học nghề" → sai. "Tập nghề tối đa 6 tháng" → sai (<b>3 tháng</b>). "Đi học nước ngoài bằng tiền công ty thì ký <b>HĐLĐ mới</b>" → sai (ký <b>hợp đồng đào tạo nghề</b>). "Vi phạm cam kết sau đào tạo thì bị <b>sa thải</b>" → sai (hậu quả là <b>bồi hoàn chi phí đào tạo</b>).</p>
 
 <h3>3. ⭐ Thử việc (Đ24 – Đ27)</h3>
 <table><tr><th>Quy định</th><th>Nội dung</th></tr>
