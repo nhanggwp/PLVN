@@ -663,7 +663,7 @@ c2: `
 
 c3: `
 <h2>Chương 3 · Pháp luật lao động (BLLĐ 2019)</h2>
-<p class="tip">Theo slide "Chương IV – Pháp luật lao động" (83 trang). Ngân hàng đề có 52 câu, tập trung vào: <b>thử việc (16)</b>, <b>đơn phương chấm dứt (11)</b>, loại HĐLĐ (9), nhận diện HĐLĐ (9), kỷ luật (4), đào tạo nghề (3). Phần gắn <span class="tag">ngoài slide – đọc thêm</span> là BLLĐ mà slide chỉ nêu tên điều.</p>
+<p class="tip">Theo slide "Chương IV – Pháp luật lao động" (83 trang), bổ sung thêm phần chỉ có ở bản slide <b>261_Chương Lao động</b> (160 trang, gắn nhãn <span class="tag">slide 261</span>). Ngân hàng đề có 52 câu, tập trung vào: <b>thử việc (16)</b>, <b>đơn phương chấm dứt (11)</b>, loại HĐLĐ (9), nhận diện HĐLĐ (9), kỷ luật (4), đào tạo nghề (3). Phần gắn <span class="tag">ngoài slide – đọc thêm</span> là BLLĐ mà slide chỉ nêu tên điều.</p>
 
 <h3>1. Những vấn đề chung</h3>
 <p><b>Pháp luật lao động</b> quy định tiêu chuẩn lao động; quyền, nghĩa vụ, trách nhiệm của <b>người lao động (NLĐ)</b>, <b>người sử dụng lao động (NSDLĐ)</b>, tổ chức đại diện của các bên trong quan hệ lao động; các quan hệ liên quan trực tiếp; quản lý nhà nước về lao động.</p>
@@ -682,6 +682,26 @@ c3: `
 <tr><td>Nguyên tắc</td><td>① <b>Bảo vệ NLĐ</b>; ② bảo vệ quyền, lợi ích hợp pháp của NSDLĐ – kết hợp hài hòa chính sách kinh tế và xã hội; ③ tôn trọng, tuân thủ quy phạm pháp luật lao động quốc tế đã phê chuẩn</td></tr></table>
 <p class="tip">Phương pháp có <b>mệnh lệnh</b> vì NLĐ phải chịu sự quản lý, điều hành của NSDLĐ – khác luật dân sự (chỉ bình đẳng, thỏa thuận). Phương pháp thứ 3 (qua công đoàn) là nét <b>riêng</b> của luật lao động.</p>
 
+<div class="card"><h4>Bổ sung phần chung <span class="tag">slide 261</span></h4>
+<p><b>BLLĐ 2019</b>: thông qua <b>20/11/2019</b>, có hiệu lực từ <b>1/1/2021</b>, gồm <b>220 điều</b>.</p>
+<table><tr><th>Định nghĩa NLĐ</th><th>Nội dung</th></tr>
+<tr><td>BLLĐ <b>2012</b> (Đ3 k1)</td><td>Người <b>từ đủ 15 tuổi</b>, có khả năng lao động, <b>làm việc theo hợp đồng lao động</b>, được trả lương, chịu quản lý, điều hành</td></tr>
+<tr><td>BLLĐ <b>2019</b> (Đ3 k1)</td><td>Làm việc <b>theo thỏa thuận</b>, được trả lương, chịu quản lý, điều hành, <b>giám sát</b>. Đã <b>bỏ</b> chữ "theo HĐLĐ" → đây là lý do câu 201</td></tr></table>
+<p><b>Đ145 – dùng người chưa đủ 15 tuổi</b>: phải giao kết HĐLĐ <b>bằng văn bản</b> với người đó <b>và</b> người đại diện của họ; giờ làm <b>không được ảnh hưởng thời gian học tập</b>.</p>
+<p><b>Nhận định trong slide</b>: "NLĐ phải là người thành niên" → <b>Sai</b> (có NLĐ 13–dưới 18, thậm chí dưới 13). "NLĐ là người từ đủ 15 tuổi trở lên" → <b>Sai</b> (độ tuổi tối thiểu đủ 15, <b>trừ</b> các trường hợp dưới 15 được làm việc nhẹ, nghệ thuật, thể thao).</p>
+<h4>Người làm việc không có quan hệ lao động</h4>
+<p>Là người <b>không xác lập quan hệ lao động</b> với NSDLĐ: ① tự làm bằng sức lao động của mình; ② <b>không có sự điều hành, quản lý</b> của bên kia (giờ làm, giờ nghỉ, định mức…); ③ quan hệ <b>không trên cơ sở HĐLĐ</b> mà là thỏa thuận dân sự, hợp tác, hoặc không có hình thức nào.</p>
+<table><tr><th>Nhóm</th><th>Ví dụ</th></tr>
+<tr><td><b>Tự tạo việc làm</b> – lao động tự do</td><td>Tự mở sạp bán hàng, tự chạy xe ôm</td></tr>
+<tr><td><b>Hợp tác</b> với người khác, cùng thỏa thuận, cùng quản lý, chia sản phẩm</td><td>Mấy người góp vốn cùng làm, không ai thuê ai</td></tr>
+<tr><td>Làm <b>dịch vụ</b>: bên thuê <b>chỉ quan tâm kết quả</b>, không quản lý quá trình</td><td>Thuê thợ sửa máy lạnh một lần</td></tr>
+<tr><td><b>Liên kết kinh doanh với doanh nghiệp công nghệ số</b></td><td>Tài xế, shipper chạy theo app</td></tr>
+<tr><td>Khu vực <b>phi chính thức</b> (hộ sản xuất chưa đăng ký kinh doanh, chưa có tư cách pháp nhân)</td><td>Làm cho cơ sở nhỏ lẻ, nhiều rủi ro, ít được nhà nước giám sát</td></tr></table>
+<p>Vấn đề của nhóm này: thu nhập, tính ổn định, tai nạn lao động. BLLĐ 2019 đưa họ vào <b>đối tượng áp dụng</b> (Đ2) → <b>mở rộng phạm vi bảo vệ</b>, nhưng <b>chỉ mang tính định hướng</b>.</p>
+<p><b>Đ220 k3</b>: chế độ lao động của <b>cán bộ, công chức, viên chức</b>, quân đội, công an, tổ chức xã hội, xã viên hợp tác xã, người làm việc không có quan hệ lao động do <b>văn bản pháp luật khác</b> quy định, chỉ áp dụng <b>một số</b> quy định của BLLĐ. VD viên chức ký <b>hợp đồng làm việc</b>, không phải HĐLĐ.</p>
+<p><b>Quan hệ lao động</b>: quan hệ xã hội phát sinh trong việc thuê mướn, sử dụng lao động, trả lương giữa NLĐ, NSDLĐ, tổ chức đại diện các bên, cơ quan nhà nước có thẩm quyền. Quan hệ lao động <b>cá nhân</b> gồm: với doanh nghiệp, tổ chức, cá nhân sản xuất kinh doanh; trong doanh nghiệp, tổ chức <b>có yếu tố nước ngoài</b>.</p>
+<p><b>Đ172</b>: <b>tổ chức của NLĐ tại doanh nghiệp</b> chỉ hoạt động hợp pháp <b>sau khi được cơ quan nhà nước có thẩm quyền cấp đăng ký</b>.</p></div>
+
 <h3>2. Học nghề, tập nghề, đào tạo (Đ61, Đ62)</h3>
 <p>Có <b>2 tình huống khác nhau</b>: người <b>chưa là nhân viên</b> vào học nghề (Đ61), và người <b>đã là nhân viên</b> được công ty cho đi học thêm (Đ62).</p>
 <h4>a) Học nghề, tập nghề để làm việc cho NSDLĐ (Đ61) – người mới vào</h4>
@@ -696,6 +716,10 @@ c3: `
 <tr><td>Việc <b>nặng nhọc, độc hại, nguy hiểm</b> phải <b>đủ 18 tuổi</b> (trừ nghệ thuật, thể dục, thể thao)</td><td>Hàn trong bồn kín là việc nguy hiểm → Bình 16 tuổi <b>không được</b> học việc đó</td></tr>
 <tr><td>Trực tiếp hoặc tham gia lao động → <b>được trả lương</b> theo thỏa thuận</td><td>Mai tập pha chế nhưng đứng quầy bán cho khách thật → quán <b>phải trả lương</b></td></tr>
 <tr><td>Hết thời hạn học, tập nghề → hai bên <b>phải ký HĐLĐ</b> khi đủ điều kiện</td><td>Bình học xong, tay nghề đạt, đủ tuổi → An Phát <b>phải</b> ký HĐLĐ (câu 161)</td></tr></table>
+<table><tr><th>Thời gian đào tạo (Đ33 Luật Giáo dục nghề nghiệp) <span class="tag">slide 261</span></th><th>Thời gian</th></tr>
+<tr><td><b>Sơ cấp</b></td><td>Từ <b>03 tháng</b> đến <b>dưới 01 năm học</b> (tối thiểu <b>300 giờ học</b>)</td></tr>
+<tr><td><b>Trung cấp</b> (người có bằng THCS trở lên)</td><td><b>01 – 02 năm học</b></td></tr>
+<tr><td><b>Cao đẳng</b></td><td><b>02 – 03 năm học</b> nếu có bằng THPT; <b>01 – 02 năm học</b> nếu đã có bằng trung cấp cùng ngành + THPT</td></tr></table>
 <h4>b) Đào tạo, nâng cao trình độ cho NLĐ đang làm (Đ62)</h4>
 <p>NLĐ được đào tạo nâng cao trình độ, kỹ năng nghề, đào tạo lại, <b>trong nước hoặc nước ngoài</b>, bằng <b>kinh phí của NSDLĐ</b> – <b>kể cả tiền đối tác tài trợ</b> cho NSDLĐ → hai bên <b>phải ký hợp đồng đào tạo nghề</b> (câu 193).</p>
 <div class="card"><h4>Ví dụ: anh A đi học thạc sĩ ở Nhật</h4>
@@ -746,6 +770,12 @@ c3: `
 <tr><td>4/6 (đúng ngày hết thử việc)</td><td>✅ Được, đúng nghĩa vụ thông báo kết quả</td></tr>
 <tr><td>5/7 (hết thử việc đã lâu, ông T vẫn làm)</td><td>❌ Không – phải theo thủ tục đơn phương chấm dứt</td></tr></table></div>
 
+<div class="card"><h4>Phạt, bảo hiểm khi thử việc <span class="tag">slide 261</span></h4>
+<table><tr><th>Vi phạm (Đ10 Nghị định 12/2022/NĐ-CP)</th><th>Phạt NSDLĐ</th></tr>
+<tr><td>Bắt thử việc với HĐLĐ <b>dưới 01 tháng</b>; <b>không thông báo kết quả</b> thử việc</td><td><b>500.000 – 1.000.000 đ</b></td></tr>
+<tr><td>Thử việc <b>quá thời gian</b> quy định; lương thử việc <b>thấp hơn 85%</b>; thử việc đạt mà <b>không ký HĐLĐ</b> (khi hai bên ký hợp đồng thử việc riêng)</td><td><b>2.000.000 – 5.000.000 đ</b></td></tr></table>
+<p><b>BHXH khi thử việc</b>: NLĐ thử việc <b>được đóng BHXH bắt buộc</b> nếu nội dung thử việc <b>ghi trong HĐLĐ</b> đã ký (ký hợp đồng thử việc riêng thì không).</p>
+<p>Slide có nêu tên <b>Án lệ 18/2020</b> ở phần thử việc (không ghi nội dung).</p></div>
 <p class="tip">Bẫy: "Thử việc lương 70%" → sai (≥ 85%). "HĐ 20 ngày có thử việc 6 ngày" → sai (HĐ &lt; 1 tháng không thử việc). "Hủy thử việc phải báo trước 3 ngày" → sai. "Cao đẳng thử việc 30 ngày" → sai (60).</p>
 
 <h3>4. Hợp đồng lao động – khái niệm, hình thức, loại</h3>
@@ -759,6 +789,13 @@ c3: `
 <p><b>Vì sao luật nhìn nội dung?</b> Để công ty <b>không lách luật</b> – đổi tên thành "cộng tác viên" để khỏi đóng BHXH, khỏi báo trước khi cho nghỉ.</p>
 <p>NSDLĐ phải giao kết HĐLĐ <b>trước khi</b> nhận NLĐ vào làm (Đ13 k2).</p>
 <p class="tip">Câu 166, 176, 197: <b>tên gọi</b> "hợp đồng lao động" <b>không</b> phải dấu hiệu nhận diện. Câu 160: HĐLĐ phải bằng văn bản mà công ty không ký văn bản → quan hệ lao động <b>vẫn tồn tại</b>, các bên vẫn bị ràng buộc.</p>
+<div class="card"><h4>5 đặc điểm của HĐLĐ <span class="tag">slide 261</span></h4>
+<ol class="steps"><li>Có sự <b>lệ thuộc về mặt pháp lý</b> của NLĐ với NSDLĐ</li>
+<li>Đối tượng của HĐ là <b>việc làm có trả công</b></li>
+<li>NLĐ phải <b>tự mình thực hiện</b> công việc</li>
+<li>Được thực hiện một cách <b>liên tục</b></li>
+<li>Có sự tham gia của <b>đại diện tập thể lao động tại cơ sở</b></li></ol>
+<p><b>Phạt giao kết sai (Đ9 NĐ 12/2022)</b>: không ký văn bản với NLĐ làm việc <b>từ đủ 01 tháng</b>, hoặc ký <b>sai loại HĐLĐ</b> → phạt <b>2 – 5 triệu</b> (vi phạm với 1 – 10 NLĐ), <b>5 – 10 triệu</b> (11 – 50 NLĐ)… và <b>buộc</b> ký lại HĐLĐ bằng văn bản.</p></div>
 <h4>Hình thức (Đ14)</h4>
 <table><tr><th>Hợp đồng</th><th>Hình thức</th><th>Ví dụ</th></tr>
 <tr><td>Từ <b>01 tháng</b> trở lên</td><td><b>Bắt buộc văn bản</b> (hoặc điện tử)</td><td>Nhân viên văn phòng, HĐ 1 năm</td></tr>
@@ -767,6 +804,7 @@ c3: `
 <tr><td>Ký qua <b>phương tiện điện tử</b> (thông điệp dữ liệu)</td><td><b>Như văn bản</b></td><td>Ký trên phần mềm nhân sự, email, chữ ký số</td></tr></table>
 <p class="tip">3 trường hợp phải viết giấy dù dưới 1 tháng là những người <b>dễ bị thiệt</b>: nhóm đông người ký qua một người đại diện, người chưa thành niên, người giúp việc trong nhà.</p>
 <p><b>Làm việc không trọn thời gian (Đ32)</b>: thời gian làm ngắn hơn bình thường theo ngày, tuần, tháng. VD sinh viên <b>part-time</b> ở quán trà sữa 4 giờ/ngày, quản lý xếp ca, trả lương theo giờ → vẫn là NLĐ, <b>vẫn phải ký HĐLĐ</b> (câu 184), được <b>bình đẳng</b> quyền với người làm toàn thời gian (lương đúng hạn, nghỉ giữa ca, không bị đuổi tùy tiện).</p>
+<p><span class="tag">slide 261</span> Part-time và <b>BHXH</b> (Luật BHXH 2014 slide dẫn): HĐLĐ từ <b>đủ 01 tháng</b> trở lên → thuộc diện <b>BHXH bắt buộc</b>. Nhưng tháng nào NLĐ <b>không làm và không hưởng lương từ 14 ngày làm việc trở lên</b> thì <b>không đóng</b> BHXH tháng đó (Đ85 k3, trừ nghỉ thai sản). Làm part-time dễ rơi vào trường hợp không đủ tháng.</p>
 <h4>Loại HĐLĐ (Đ20) – chỉ còn 2 loại</h4>
 <table><tr><th>Loại</th><th>Nội dung</th></tr>
 <tr><td><b>Không xác định thời hạn</b></td><td>Hai bên không xác định thời hạn, thời điểm chấm dứt</td></tr>
@@ -792,9 +830,9 @@ c3: `
 <tr><td>Ủy quyền giao kết (Đ18 k2)</td><td>Việc <b>mùa vụ, công việc nhất định dưới 12 tháng</b>: <b>nhóm NLĐ đủ 18 tuổi</b> ủy quyền 1 người trong nhóm ký; phải <b>bằng văn bản</b>, kèm danh sách họ tên, ngày sinh, giới tính, nơi cư trú, <b>chữ ký từng người</b>; hiệu lực như ký với từng người. VD: 20 người hái cà phê ủy quyền tổ trưởng ký</td></tr>
 <tr><td>Chủ thể bên NSDLĐ (Đ18 k3)</td><td>Người đại diện theo pháp luật của doanh nghiệp; người đứng đầu cơ quan, tổ chức có tư cách pháp nhân; người đại diện hộ gia đình, tổ hợp tác; cá nhân trực tiếp sử dụng lao động – hoặc <b>người được ủy quyền</b> hợp pháp</td></tr>
 <tr><td>Nguyên tắc giao kết (Đ15)</td><td><b>Tự nguyện, bình đẳng, thiện chí, hợp tác, trung thực</b>; tự do giao kết nhưng không trái pháp luật, thỏa ước lao động tập thể, đạo đức xã hội</td></tr>
-<tr><td>Giao kết nhiều HĐLĐ (Đ19)</td><td>NLĐ <b>được</b> ký nhiều HĐLĐ với nhiều NSDLĐ, nhưng phải thực hiện đầy đủ các HĐ. VD: sáng làm công ty A, tối dạy ở trung tâm B</td></tr>
+<tr><td>Giao kết nhiều HĐLĐ (Đ19)</td><td>NLĐ <b>được</b> ký nhiều HĐLĐ với nhiều NSDLĐ, nhưng phải thực hiện đầy đủ các HĐ. VD: sáng làm công ty A, tối dạy ở trung tâm B.<br><span class="tag">slide 261</span> <b>Đóng bảo hiểm khi làm nhiều nơi (Đ19 k2)</b>: BHXH (quỹ hưu trí, tử tuất) → ở công ty ký HĐLĐ <b>đầu tiên</b>; BH tai nạn lao động, bệnh nghề nghiệp → <b>ở tất cả</b> công ty (NSDLĐ đóng, HĐ từ 1 tháng); BH thất nghiệp → công ty ký HĐLĐ <b>đầu tiên</b>; BHYT → chỉ ở công ty trả <b>lương cao nhất</b></td></tr>
 <tr><td>Sửa đổi, bổ sung (Đ33)</td><td>Báo bên kia trước <b>ít nhất 03 ngày làm việc</b>. Thỏa thuận được → ký <b>phụ lục</b> hoặc <b>HĐ mới</b>. Không thỏa thuận được → <b>tiếp tục HĐ cũ</b></td></tr>
-<tr><td>Phụ lục HĐLĐ (Đ22)</td><td>Là bộ phận của HĐLĐ, hiệu lực như HĐLĐ. Được chi tiết, sửa đổi, bổ sung một số điều khoản nhưng <b>không được sửa thời hạn</b> HĐ. Phụ lục hiểu khác HĐ → <b>theo HĐ</b></td></tr>
+<tr><td>Phụ lục HĐLĐ (Đ22)</td><td>Là bộ phận của HĐLĐ, hiệu lực như HĐLĐ. Được chi tiết, sửa đổi, bổ sung một số điều khoản nhưng <b>không được sửa thời hạn</b> HĐ. Phụ lục hiểu khác HĐ → <b>theo HĐ</b>. Phụ lục sửa đổi, bổ sung điều khoản thì phải <b>ghi rõ</b> điều khoản sửa và <b>thời điểm có hiệu lực</b> <span class="tag">slide 261</span></td></tr>
 <tr><td>Thực hiện HĐ</td><td><b>Do chính NLĐ</b> thực hiện; địa điểm theo HĐ; trên cơ sở tự nguyện; đúng HĐ, pháp luật, thỏa ước. Có <b>tạm thời điều chuyển</b> sang việc khác (Đ29) và <b>tạm hoãn</b> HĐ (Đ30, 31)</td></tr></table>
 <div class="card"><h4>Tạm thời điều chuyển (Đ29) và tạm hoãn HĐ (Đ30, 31)</h4>
 <p>Ví dụ chung: <b>chị Ngân</b>, nhân viên kinh doanh Công ty Phát Đạt, HĐ 2 năm, lương 12 triệu, làm ở chi nhánh Quận 1. HĐ phải <b>do chính NLĐ</b> làm (Đ28): chị Ngân nhờ em gái đi làm thay 1 tuần → <b>không được</b>.</p>
@@ -803,7 +841,7 @@ c3: `
 <table><tr><th>Quy định <span class="tag">chi tiết ngoài slide</span></th><th>Trong ví dụ</th></tr>
 <tr><td>Chỉ khi có lý do: <b>thiên tai, hỏa hoạn, dịch bệnh</b>, áp dụng biện pháp ngăn ngừa tai nạn lao động, bệnh nghề nghiệp, <b>sự cố điện, nước</b>, hoặc <b>nhu cầu sản xuất, kinh doanh</b> (nêu trong nội quy)</td><td>Bão ngập kho ✅</td></tr>
 <tr><td>Tối đa <b>60 ngày làm việc cộng dồn trong 1 năm</b>, trừ khi NLĐ đồng ý bằng văn bản</td><td>3 tuần ✅</td></tr>
-<tr><td>Báo trước <b>ít nhất 03 ngày làm việc</b> (nói rõ thời hạn, công việc mới)</td><td>Công ty phải báo chị Ngân trước</td></tr>
+<tr><td>Báo trước <b>ít nhất 03 ngày làm việc</b> (nói rõ thời hạn, công việc mới), bố trí việc <b>phù hợp sức khỏe, giới tính</b> của NLĐ</td><td>Công ty phải báo chị Ngân trước</td></tr>
 <tr><td>Lương việc mới thấp hơn → <b>giữ lương cũ 30 ngày làm việc</b> đầu; sau đó ít nhất <b>85%</b> lương cũ, không thấp hơn lương tối thiểu</td><td>Chị vẫn nhận 12 triệu</td></tr>
 <tr><td>Quá 60 ngày, NLĐ <b>có quyền từ chối</b> làm tiếp việc khác. Từ chối là <b>hợp pháp</b> – công ty <b>không được kỷ luật, không được đuổi</b>. Nếu việc cũ vẫn chưa có để làm → NLĐ <b>ngừng việc</b> và NSDLĐ phải trả <b>lương ngừng việc</b> (Đ99: do lỗi công ty → đủ lương; do thiên tai, sự cố… → thỏa thuận, 14 ngày đầu không thấp hơn lương tối thiểu)</td><td>Đến ngày thứ 61 kho vẫn ngập, chị Ngân không muốn kiểm kê nữa → chị được ở nhà, công ty vẫn trả lương ngừng việc</td></tr></table>
 <h4>Tạm hoãn thực hiện HĐ (Đ30, 31)</h4>
@@ -826,6 +864,26 @@ c3: `
 
 <div class="card"><h4>NSDLĐ không được làm khi giao kết, thực hiện HĐ (Đ17) <span class="tag">ngoài slide – đọc thêm</span></h4>
 <p>① <b>Giữ bản chính</b> giấy tờ tùy thân, văn bằng, chứng chỉ của NLĐ; ② yêu cầu NLĐ <b>đặt cọc</b> bằng tiền hoặc tài sản để bảo đảm thực hiện HĐ; ③ buộc NLĐ làm việc <b>để trả nợ</b>. Câu 155, 174 hỏi đúng ý ①.</p></div>
+
+<div class="card"><h4>Nội dung HĐLĐ, bảo mật, không cạnh tranh (NDA, NCA) <span class="tag">slide 261</span></h4>
+<table><tr><th>Loại nội dung trong HĐLĐ</th><th>Căn cứ</th></tr>
+<tr><td><b>Nội dung chủ yếu</b> (bắt buộc có)</td><td>Đ21 k1 BLLĐ, Đ3 Thông tư 10/2020/TT-BLĐTBXH</td></tr>
+<tr><td><b>Nội dung tùy nghi</b> (hai bên tự thỏa thuận thêm)</td><td>—</td></tr>
+<tr><td><b>Bảo mật thông tin</b></td><td>Đ21 k2 BLLĐ, Đ4 Thông tư 10/2020</td></tr></table>
+<p><b>Đ21 k2</b>: khi NLĐ làm việc <b>liên quan trực tiếp</b> đến bí mật kinh doanh, bí mật công nghệ, NSDLĐ <b>có quyền thỏa thuận bằng văn bản</b> với NLĐ về nội dung, thời hạn bảo vệ bí mật, quyền lợi và việc <b>bồi thường</b> nếu NLĐ vi phạm.</p>
+<p><b>Đ16 k1</b>: khi giao kết, NSDLĐ phải cung cấp thông tin trung thực cho NLĐ về công việc, địa điểm, điều kiện, giờ làm, giờ nghỉ, an toàn vệ sinh lao động, lương, hình thức trả lương, BHXH, BHYT, BHTN, <b>quy định về bảo vệ bí mật kinh doanh, bí mật công nghệ</b>…</p>
+<h4>Thỏa thuận không cạnh tranh (NCA) – 2 bản án trong slide</h4>
+<table><tr><th>Bản án</th><th>Nội dung cam kết</th></tr>
+<tr><td><b>420/2019/LĐ-PT</b> (TAND TP.HCM), ông Phan Thanh B – Công ty U</td><td>NLĐ cam kết <b>không làm việc, hỗ trợ, hợp tác</b> trực tiếp hoặc gián tiếp với <b>đối thủ cạnh tranh</b> và <b>khách hàng</b> của công ty</td></tr>
+<tr><td><b>755/2018/QĐ-PQTT</b>, Công ty X (Lazada) – bà T</td><td>Trong lúc làm và <b>12 tháng sau khi nghỉ</b> (vì bất kỳ lý do gì), trên <b>toàn bộ lãnh thổ</b>, không làm công việc tương tự cho doanh nghiệp đang hoặc sẽ cạnh tranh với Lazada</td></tr></table>
+<p><b>Khi xét một NCA, để ý 5 điểm</b>: ① phạm vi <b>thời gian</b>; ② <b>không gian</b> (địa bàn); ③ <b>loại công việc</b> bị cấm; ④ doanh nghiệp nào bị coi là <b>đối thủ cạnh tranh</b>; ⑤ NSDLĐ có <b>đền bù tương xứng</b> cho NLĐ không.</p>
+<h4>Bảo vệ bí mật kinh doanh, công nghệ (Đ4 Thông tư 10/2020)</h4>
+<p><b>Thỏa thuận có thể gồm 6 nội dung</b>: a) <b>danh mục</b> bí mật; b) <b>phạm vi sử dụng</b>; c) <b>thời hạn</b> bảo vệ; d) <b>phương thức</b> bảo vệ; đ) quyền, nghĩa vụ, trách nhiệm hai bên trong thời hạn bảo vệ; e) <b>xử lý vi phạm</b>.</p>
+<table><tr><th>NLĐ vi phạm thỏa thuận bảo mật → NSDLĐ đòi bồi thường theo thỏa thuận</th><th>Xử lý theo</th></tr>
+<tr><td>Phát hiện <b>trong thời hạn HĐLĐ</b></td><td>Thủ tục bồi thường thiệt hại <b>Đ130 k2 BLLĐ</b> (luật lao động)</td></tr>
+<tr><td>Phát hiện <b>sau khi đã chấm dứt HĐLĐ</b></td><td><b>Pháp luật dân sự</b> và luật liên quan</td></tr>
+<tr><td>Bí mật thuộc danh mục <b>bí mật nhà nước</b></td><td>Luật bảo vệ bí mật nhà nước</td></tr></table>
+<p class="tip">Liên quan: <b>tiết lộ bí mật kinh doanh, công nghệ</b> là một căn cứ <b>sa thải</b> (Đ125, mục 10).</p></div>
 
 <h3>6. ⭐ Chấm dứt HĐLĐ</h3>
 <h4>Các trường hợp chấm dứt (Đ34)</h4>
@@ -855,7 +913,7 @@ c3: `
 <p><b>Điểm mới</b>: NLĐ được đơn phương <b>không cần lý do</b> với <b>mọi loại HĐ</b> – chỉ cần <b>báo trước</b> đúng hạn (câu 163, 178, 187).</p>
 <p><b>Không cần báo trước</b> khi:</p>
 <ul><li>a) Không được bố trí đúng công việc, địa điểm, điều kiện làm việc đã thỏa thuận (trừ điều chuyển tạm thời Đ29)</li>
-<li>b) <b>Không được trả đủ lương hoặc trả không đúng hạn</b> (câu 202)</li>
+<li>b) <b>Không được trả đủ lương hoặc trả không đúng hạn</b> (câu 202), trừ Đ97 k4 <span class="tag">slide 261</span>: do <b>bất khả kháng</b>, đã tìm mọi cách mà vẫn không trả đúng hạn được thì chậm <b>không quá 30 ngày</b>; chậm <b>từ 15 ngày</b> trở lên phải đền bù ít nhất bằng <b>tiền lãi</b> của số tiền chậm, theo <b>lãi suất huy động tiền gửi kỳ hạn 01 tháng</b> của <b>ngân hàng</b> nơi NSDLĐ mở tài khoản trả lương</li>
 <li>c) Bị ngược đãi, đánh đập, nhục mạ, cưỡng bức lao động</li>
 <li>d) Bị quấy rối tình dục tại nơi làm việc</li>
 <li>đ) Lao động nữ mang thai phải nghỉ việc theo chỉ định y tế</li>
@@ -868,10 +926,10 @@ c3: `
 <li>e) <b>Tự ý bỏ việc không lý do chính đáng từ 05 ngày làm việc LIÊN TỤC</b> (câu 162)</li>
 <li>g) Cung cấp thông tin không trung thực khi giao kết làm ảnh hưởng việc tuyển dụng</li></ul>
 <p><b>Nhóm lý do khách quan:</b></p>
-<ul><li>b) Ốm đau, tai nạn đã điều trị <b>12 tháng liên tục</b> (HĐ không xác định thời hạn), <b>6 tháng</b> (HĐ 12–36 tháng), <b>quá nửa thời hạn</b> (HĐ dưới 12 tháng) mà chưa hồi phục</li>
+<ul><li>b) Ốm đau, tai nạn đã điều trị <b>12 tháng liên tục</b> (HĐ không xác định thời hạn), <b>6 tháng</b> (HĐ 12–36 tháng), <b>quá nửa thời hạn</b> (HĐ dưới 12 tháng) mà chưa hồi phục. Khi NLĐ <b>bình phục</b> thì NSDLĐ xem xét giao kết tiếp HĐLĐ</li>
 <li>c) Thiên tai, hỏa hoạn, dịch bệnh, địch họa, di dời theo yêu cầu nhà nước, đã tìm mọi cách mà vẫn buộc giảm chỗ làm</li>
 <li>đ) NLĐ đủ tuổi nghỉ hưu (trừ thỏa thuận khác)</li></ul>
-<p><b>Không cần báo trước</b> với điểm <b>d</b> và <b>e</b>.</p></div></div>
+<p><b>Không cần báo trước</b> với điểm <b>d</b> và <b>e</b>.</p><p><span class="tag">slide 261</span> <b>Quy chế</b> đánh giá của NSDLĐ ≠ <b>nội quy lao động</b> (nội quy phải đăng ký, quy chế thì không).</p></div></div>
 <div class="card"><h4>Ví dụ từng trường hợp</h4>
 <table><tr><th>NLĐ đơn phương (Đ35)</th><th>Hợp pháp khi</th></tr>
 <tr><td>Chị Lan làm kế toán (HĐ <b>không xác định thời hạn</b>), muốn chuyển công ty</td><td>Báo trước <b>45 ngày</b>, <b>không cần nói lý do</b></td></tr>
@@ -897,6 +955,7 @@ c3: `
 <table><tr><th>Bên vi phạm</th><th>Nghĩa vụ <span class="tag">chi tiết ngoài slide</span></th></tr>
 <tr><td><b>NSDLĐ</b> (Đ41)</td><td>① <b>Nhận NLĐ trở lại</b> làm việc; ② trả <b>tiền lương, đóng BHXH, BHYT, BHTN</b> những ngày NLĐ không được làm (câu 185); ③ trả thêm <b>ít nhất 02 tháng tiền lương</b> (câu 181: 60 ngày lương); ④ vi phạm thời hạn báo trước → trả thêm tiền lương những ngày không báo trước. NLĐ không muốn quay lại → thêm <b>trợ cấp thôi việc</b>; NSDLĐ không muốn nhận lại mà NLĐ đồng ý → thêm <b>trợ cấp thôi việc</b> + thỏa thuận bồi thường thêm <b>ít nhất 02 tháng lương</b>. Được nhận lại thì NLĐ phải <b>trả lại</b> trợ cấp thôi việc, mất việc làm nếu đã nhận</td></tr>
 <tr><td><b>NLĐ</b> (Đ40)</td><td>① <b>Không được trợ cấp thôi việc</b>; ② bồi thường <b>nửa tháng tiền lương</b> + tiền lương những ngày không báo trước; ③ <b>hoàn trả chi phí đào tạo</b> (nếu có)</td></tr></table>
+<p><span class="tag">slide 261</span> Đ41: nếu <b>không còn vị trí, công việc</b> cũ mà NLĐ vẫn muốn làm → hai bên <b>thỏa thuận sửa đổi, bổ sung HĐLĐ</b>. <b>Đ45</b>: NSDLĐ phải <b>thông báo bằng văn bản</b> cho NLĐ khi HĐLĐ chấm dứt, trừ các khoản 4, 5, 6, 7, 8 Đ34 (NLĐ bị kết án, chết, mất tích; NSDLĐ chấm dứt hoạt động; sa thải…).</p>
 <table><tr><th>Ví dụ đơn phương trái luật</th><th>Hậu quả</th></tr>
 <tr><td>Chị Lan (HĐ không xác định thời hạn) báo hôm nay, <b>mai nghỉ luôn</b></td><td>Đ40: không được trợ cấp thôi việc; bồi thường <b>nửa tháng lương</b> + lương <b>45 ngày</b> không báo trước; hoàn trả chi phí đào tạo (nếu có)</td></tr>
 <tr><td>Công ty đuổi anh B <b>ngay</b>, không căn cứ, không báo trước</td><td>Đ41: nhận lại; trả lương, đóng bảo hiểm những ngày không được làm; <b>+ ít nhất 2 tháng lương</b>; + lương những ngày không báo trước</td></tr></table>
@@ -904,13 +963,27 @@ c3: `
 <div class="fstep"><b>Câu 192 – chị T (giám đốc nhân sự, HĐ 30 tháng)</b>: 2/10 báo cho nghỉ từ 5/10 vì "không đáp ứng nhu cầu công việc" → <b>trái luật</b> vì ① "không đáp ứng nhu cầu" không phải căn cứ Đ36; ② chỉ báo trước 3 ngày, trong khi HĐ 12–36 tháng phải báo 30 ngày.</div>
 <div class="fstep"><b>Câu 200</b>: công ty cho nghỉ vì "thường xuyên không hoàn thành công việc", vài ngày sau đổi lý do "thay đổi cơ cấu" → trái luật do <b>không chứng minh</b> được chị T thường xuyên không hoàn thành công việc <b>theo quy chế đánh giá</b>.</div>
 <div class="fstep"><b>Câu 188</b>: Long bị cấp trên chửi, tự ý ở nhà 1 tuần (≥ 5 ngày làm việc liên tục) → công ty <b>được</b> cho thôi việc, vì bị mắng không phải lý do chính đáng để bỏ việc. (Nếu bị <b>nhục mạ</b>, Long có quyền nghỉ không cần báo trước – nhưng phải <b>làm thủ tục đơn phương</b>, không phải tự ý bỏ ngang.)</div></div>
-<p><b>Trợ cấp thôi việc (Đ46), trợ cấp mất việc làm (Đ47)</b>: slide để tự đọc. Khi chấm dứt, các bên phải hoàn tất quyền, nghĩa vụ; NSDLĐ <b>không được giam lương</b> khi NLĐ nghỉ việc.</p>
+<div class="card"><h4>Trợ cấp thôi việc (Đ46) và trợ cấp mất việc làm (Đ47) <span class="tag">slide 261</span></h4>
+<table><tr><th></th><th>Trợ cấp thôi việc (Đ46)</th><th>Trợ cấp mất việc làm (Đ47)</th></tr>
+<tr><td>Khi nào</td><td>HĐ chấm dứt theo <b>khoản 1, 2, 3, 4, 6, 7, 9, 10 Đ34</b> (hết hạn, xong việc, thỏa thuận, NLĐ bị kết án, NLĐ chết, mất tích…, NSDLĐ cá nhân chết hoặc chấm dứt hoạt động, <b>đơn phương hợp pháp</b> của NLĐ hoặc NSDLĐ)</td><td>NLĐ <b>mất việc</b> theo <b>khoản 11 Đ34</b>: thay đổi cơ cấu, công nghệ, lý do kinh tế; hợp nhất, chia, tách, chuyển quyền sở hữu, quản lý, sử dụng tài sản doanh nghiệp (Đ42, 43)</td></tr>
+<tr><td>Điều kiện</td><td>Làm <b>thường xuyên từ đủ 12 tháng</b> trở lên</td><td>Làm <b>thường xuyên từ đủ 12 tháng</b> trở lên</td></tr>
+<tr><td>Mức</td><td>Mỗi năm làm việc = <b>1/2 tháng lương</b></td><td>Mỗi năm làm việc = <b>01 tháng lương</b>, nhưng <b>ít nhất 02 tháng lương</b></td></tr>
+<tr><td>Bản chất</td><td>Vừa <b>thưởng</b> công sức đóng góp, vừa giúp NLĐ trang trải lúc tìm việc mới</td><td>NLĐ mất việc <b>thụ động do doanh nghiệp gây ra</b>: <b>1/2 là trợ cấp thôi việc, 1/2 là bồi thường</b></td></tr></table>
+<p><b>Tính trợ cấp thôi việc</b>: thời gian tính = tổng thời gian làm thực tế <b>trừ</b> thời gian <b>đã đóng BH thất nghiệp</b> và thời gian đã được trả trợ cấp thôi việc, mất việc làm. Lương tính = <b>lương bình quân 06 tháng liền kề</b> trước khi nghỉ.</p>
+<p><b>Không được trợ cấp thôi việc</b>: bị <b>sa thải</b>; nghỉ theo <b>Đ42, 43</b> (vì đã hưởng trợ cấp mất việc làm); <b>đủ điều kiện hưởng lương hưu</b>; <b>tự ý bỏ việc 5 ngày làm việc liên tục</b> (Đ36 điểm e); <b>toàn bộ</b> thời gian làm việc đều có đóng BHTN; nghỉ khi <b>chưa hết thử việc</b>; NLĐ đơn phương trái luật (Đ40).</p>
+<p><b>BH thất nghiệp</b> bắt buộc với HĐ <b>từ 03 tháng</b>, áp dụng từ <b>01/01/2009</b> → trước đó, và với người không thuộc diện BHTN, trợ cấp thôi việc, mất việc làm đóng vai trò như trợ cấp thất nghiệp. Khoảng thời gian <b>không đóng BHTN</b> (thử việc; nghỉ không lương, thai sản, ốm đau từ 14 ngày trở lên trong tháng) vẫn được tính trợ cấp thôi việc (Đ8 NĐ 145/2020).</p>
+<p class="tip">VD: anh K làm 6 năm, cả 6 năm đều đóng BHTN, nghỉ hợp pháp → <b>không</b> có trợ cấp thôi việc (đi nhận trợ cấp thất nghiệp). Chị H làm 4 năm, công ty <b>cắt giảm do đổi công nghệ</b> → trợ cấp <b>mất việc làm</b> 4 tháng lương.</p></div>
+<div class="card"><h4>Trách nhiệm khi chấm dứt HĐLĐ <span class="tag">slide 261</span></h4>
+<p>NSDLĐ <b>không được giam lương</b>. Trong <b>14 ngày làm việc</b> kể từ ngày chấm dứt, hai bên phải thanh toán đủ các khoản; được kéo dài nhưng <b>không quá 30 ngày</b> khi: a) NSDLĐ không phải cá nhân chấm dứt hoạt động; b) thay đổi cơ cấu, công nghệ, lý do kinh tế; c) chia, tách, hợp nhất, sáp nhập, bán, cho thuê, chuyển đổi loại hình doanh nghiệp…; d) thiên tai, hỏa hoạn, địch họa, dịch bệnh nguy hiểm.</p>
+<p>NSDLĐ còn phải: a) hoàn thành thủ tục <b>xác nhận thời gian đóng BHXH, BHTN</b>, trả lại <b>bản chính giấy tờ</b> đã giữ của NLĐ; b) cung cấp <b>bản sao tài liệu</b> về quá trình làm việc nếu NLĐ yêu cầu (chi phí do NSDLĐ trả).</p>
+<p><b>Đ5 – quyền của NLĐ</b>: làm việc, tự do chọn việc, nơi làm, nghề nghiệp; không bị phân biệt đối xử, cưỡng bức lao động, quấy rối tình dục; hưởng lương, được bảo hộ lao động, nghỉ hằng năm có lương; lập, gia nhập tổ chức đại diện, đối thoại, thương lượng; <b>từ chối làm việc</b> nếu có nguy cơ rõ ràng đe dọa tính mạng, sức khỏe; <b>đơn phương chấm dứt HĐ</b>; <b>đình công</b>. <b>Nghĩa vụ</b>: thực hiện HĐLĐ, thỏa ước; chấp hành kỷ luật, nội quy, chịu quản lý, giám sát; thực hiện quy định về lao động, BHXH, BHYT, BHTN, an toàn vệ sinh lao động.</p>
+<p>→ Nếu HĐLĐ hoặc thỏa thuận có điều khoản <b>bàn giao công việc</b> trước khi nghỉ thì NLĐ phải bàn giao.</p></div>
 <p class="tip"><b>5 ngày LIÊN TỤC</b> → NSDLĐ <b>đơn phương chấm dứt</b> (Đ36). <b>5 ngày CỘNG DỒN trong 30 ngày</b> hoặc <b>20 ngày cộng dồn trong 365 ngày</b> → <b>sa thải</b> (Đ125). Bẫy: "NLĐ đơn phương phải có lý do" → sai. "NSDLĐ chỉ cần báo trước là được đơn phương" → sai (phải có căn cứ). "Đơn phương với lao động nữ đang nuôi con 10 tháng" → sai (Đ37).</p>
 <p class="tip">Bẫy thêm: "Bỏ việc 5 ngày liên tục, công ty phải báo trước 3 ngày" → sai (<b>không cần báo trước</b>). "Công ty trả lương trễ, NLĐ vẫn phải báo trước 30 ngày" → sai (nghỉ <b>ngay</b>). "HĐ dưới 12 tháng báo trước 3 ngày" → nhớ là <b>3 ngày làm việc</b>, không phải 3 ngày lịch.</p>
 <h3>7. HĐLĐ vô hiệu (Đ49, Đ51)</h3>
 <table><tr><th>Vô hiệu toàn bộ</th><th>Vô hiệu từng phần</th></tr>
 <tr><td>a) <b>Toàn bộ nội dung</b> vi phạm pháp luật; b) người giao kết <b>không đúng thẩm quyền</b> hoặc vi phạm nguyên tắc tự nguyện, bình đẳng, thiện chí, hợp tác, trung thực; c) công việc giao kết là việc <b>pháp luật cấm</b></td><td>Nội dung <b>phần đó</b> vi phạm pháp luật nhưng không ảnh hưởng phần còn lại. VD HĐ ghi lương thấp hơn lương tối thiểu vùng → chỉ điều khoản lương vô hiệu</td></tr></table>
-<p><b>Hậu quả</b>: vô hiệu từng phần → quyền lợi giải quyết theo <b>thỏa ước lao động tập thể</b> (không có thì theo pháp luật), hai bên sửa phần vô hiệu. Vô hiệu toàn bộ → quyền lợi NLĐ giải quyết theo pháp luật; nếu do <b>ký sai thẩm quyền</b> thì hai bên <b>ký lại</b>.</p>
+<p><b>Hậu quả</b>: vô hiệu từng phần → quyền lợi giải quyết theo <b>thỏa ước lao động tập thể</b> (không có thì theo pháp luật), hai bên sửa phần vô hiệu. Vô hiệu toàn bộ → quyền lợi NLĐ giải quyết theo pháp luật; nếu do <b>ký sai thẩm quyền</b> thì hai bên <b>ký lại</b>. Chính phủ quy định chi tiết tại <b>Đ9, 10, 11 Nghị định 145/2020</b> <span class="tag">slide 261</span>.</p>
 
 <div class="card"><h4>Ví dụ HĐLĐ vô hiệu</h4>
 <p>"Vô hiệu" = HĐ <b>không có giá trị pháp lý</b>. Chỉ <b>Tòa án</b> có quyền tuyên HĐLĐ vô hiệu (Đ50).</p>
@@ -930,7 +1003,7 @@ c3: `
 
 <h3>8. Đối thoại, thương lượng tập thể, thỏa ước</h3>
 <table><tr><th>Đối thoại tại nơi làm việc</th><th>Thương lượng tập thể</th><th>Thỏa ước lao động tập thể</th></tr>
-<tr><td>Trao đổi <b>trực tiếp</b> giữa NLĐ và NSDLĐ (hoặc đại diện tập thể lao động với NSDLĐ), bảo đảm quy chế dân chủ ở cơ sở (Đ63)</td><td><b>Đàm phán, thỏa thuận</b> giữa tổ chức đại diện NLĐ với NSDLĐ (hoặc tổ chức đại diện NSDLĐ) để xác lập điều kiện lao động, xây dựng quan hệ lao động hài hòa, ổn định</td><td><b>Văn bản</b> thỏa thuận giữa tập thể lao động và NSDLĐ về điều kiện lao động – <b>kết quả</b> của thương lượng tập thể</td></tr></table>
+<tr><td>Trao đổi <b>trực tiếp</b> giữa NLĐ và NSDLĐ (hoặc đại diện tập thể lao động với NSDLĐ), bảo đảm quy chế dân chủ ở cơ sở (Đ63)</td><td><b>Đàm phán, thỏa thuận</b> giữa <b>một hoặc nhiều</b> tổ chức đại diện NLĐ với <b>một hoặc nhiều</b> NSDLĐ (hoặc tổ chức đại diện NSDLĐ) để xác lập điều kiện lao động, quy định mối quan hệ giữa các bên, xây dựng quan hệ lao động <b>tiến bộ, hài hòa, ổn định</b></td><td><b>Văn bản</b> thỏa thuận giữa tập thể lao động và NSDLĐ về điều kiện lao động – <b>kết quả</b> của thương lượng tập thể</td></tr></table>
 
 <div class="card"><h4>Ví dụ: nói chuyện → mặc cả → ký kết</h4>
 <p>Ba thứ này là <b>3 bậc</b> của cùng một quá trình. Ví dụ chung: Công ty May Sài Gòn có 500 công nhân, có <b>công đoàn cơ sở</b>.</p>
@@ -974,7 +1047,15 @@ c3: `
 <li>Tiết lộ bí mật kinh doanh, công nghệ, xâm phạm sở hữu trí tuệ của NSDLĐ; gây thiệt hại nghiêm trọng hoặc đe dọa thiệt hại đặc biệt nghiêm trọng; <b>quấy rối tình dục</b> tại nơi làm việc (được quy định trong nội quy)</li>
 <li>Bị kéo dài nâng lương hoặc cách chức mà <b>tái phạm</b> khi chưa được xóa kỷ luật <span class="tag">ngoài slide</span></li>
 <li><b>Tự ý bỏ việc 05 ngày cộng dồn trong 30 ngày</b> hoặc <b>20 ngày cộng dồn trong 365 ngày</b> không lý do chính đáng (câu 198). Lý do chính đáng: thiên tai, hỏa hoạn, bản thân hoặc thân nhân ốm có xác nhận của cơ sở y tế, trường hợp khác trong nội quy</li></ol>
-<p>Trình tự sa thải: đọc thêm Đ70 Nghị định 145/2020/NĐ-CP.</p></div>
+<p>Câu hỏi trong slide <span class="tag">slide 261</span>: <b>Căn cứ nào bắt buộc phải quy định trong nội quy?</b> → khoản 2 (tiết lộ bí mật, gây thiệt hại nghiêm trọng, quấy rối tình dục) – chỉ sa thải được nếu hành vi đó <b>được quy định trong nội quy</b>. <b>NSDLĐ có được tự thêm căn cứ sa thải khác BLLĐ không?</b> → <span class="tag">ngoài slide</span> không, chỉ sa thải trong các trường hợp Đ125 liệt kê.</p></div>
+<div class="card"><h4>Trình tự xử lý kỷ luật (Đ70 Nghị định 145/2020) <span class="tag">slide 261</span></h4>
+<div class="flow">
+<div class="fstep">① Phát hiện vi phạm <b>ngay lúc xảy ra</b> → NSDLĐ <b>lập biên bản</b>, thông báo cho tổ chức đại diện NLĐ (mà NLĐ là thành viên), người đại diện theo pháp luật nếu NLĐ <b>dưới 15 tuổi</b>. Phát hiện <b>sau khi</b> đã xảy ra → <b>thu thập chứng cứ</b> chứng minh lỗi của NLĐ</div>
+<div class="fstep">② <b>Ít nhất 05 ngày làm việc</b> trước ngày họp xử lý → thông báo cho các thành phần phải dự họp; họ phải xác nhận tham dự. <b>Không xác nhận hoặc vắng mặt</b> → NSDLĐ <b>vẫn họp</b> xử lý</div>
+<div class="fstep">③ Nội dung cuộc họp phải lập <b>biên bản</b>, có chữ ký người dự; ai không ký thì người ghi biên bản ghi rõ họ tên, lý do không ký</div>
+<div class="fstep">④ Trong <b>thời hiệu</b> xử lý kỷ luật (Đ123 k1, k2) → <b>người có thẩm quyền</b> ra <b>quyết định</b> kỷ luật, gửi cho các thành phần dự họp</div></div>
+<p><b>Người có thẩm quyền xử lý kỷ luật</b>: người có thẩm quyền giao kết HĐLĐ bên NSDLĐ (Đ18 k3) hoặc người được quy định cụ thể trong nội quy.</p>
+<p><b>Lỗi</b>: NLĐ vi phạm trong tình trạng <b>nhận thức và điều khiển được hành vi</b>. Ai chứng minh lỗi? → <b>NSDLĐ</b>.</p></div>
 <p><b>Hành vi bị cấm khi xử lý kỷ luật (Đ127)</b>: ① xâm phạm sức khỏe, danh dự, tính mạng, uy tín, nhân phẩm NLĐ; ② <b>phạt tiền, cắt lương thay cho xử lý kỷ luật</b>; ③ xử lý kỷ luật với hành vi <b>không quy định</b> trong nội quy, HĐLĐ hoặc pháp luật.</p>
 <p><b>Trách nhiệm vật chất</b>: trách nhiệm pháp lý do NSDLĐ áp dụng với NLĐ, phát sinh khi NLĐ thực hiện nghĩa vụ theo HĐLĐ mà <b>gây thiệt hại về tài sản</b> cho NSDLĐ → NLĐ phải <b>bồi thường</b>. VD: nhân viên làm hỏng máy của công ty.</p>
 <p class="tip">Bẫy: "Thiên tai phải cắt giảm" hay "thường xuyên không hoàn thành công việc" là căn cứ <b>đơn phương chấm dứt</b>, <b>không phải</b> căn cứ sa thải (câu 198). "Phạt tiền NLĐ đi trễ" → bị cấm. "Một lần vi phạm vừa khiển trách vừa kéo dài nâng lương" → sai nguyên tắc.</p>
