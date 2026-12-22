@@ -749,16 +749,24 @@ c3: `
 <p class="tip">Bẫy: "Thử việc lương 70%" → sai (≥ 85%). "HĐ 20 ngày có thử việc 6 ngày" → sai (HĐ &lt; 1 tháng không thử việc). "Hủy thử việc phải báo trước 3 ngày" → sai. "Cao đẳng thử việc 30 ngày" → sai (60).</p>
 
 <h3>4. Hợp đồng lao động – khái niệm, hình thức, loại</h3>
-<h4>Khái niệm, nhận diện (Đ13)</h4>
-<p>HĐLĐ là sự thỏa thuận giữa NLĐ và NSDLĐ về <b>việc làm có trả công, tiền lương</b>, điều kiện lao động, quyền và nghĩa vụ mỗi bên. Hai bên đặt <b>tên gọi khác</b> nhưng nội dung có <b>việc làm có trả công, tiền lương</b> + <b>sự quản lý, điều hành, giám sát</b> của một bên → <b>vẫn là HĐLĐ</b>.</p>
-<p>VD: công ty ký "hợp đồng cộng tác viên", nhưng bắt anh B chấm công 8h/ngày, trả lương tháng, chịu trưởng phòng giám sát → bản chất là <b>HĐLĐ</b>.</p>
+<h4>Khái niệm, nhận diện (Đ13) – xem nội dung, không xem tên</h4>
+<p>HĐLĐ là sự thỏa thuận giữa NLĐ và NSDLĐ về <b>việc làm có trả công, tiền lương</b>, điều kiện lao động, quyền và nghĩa vụ mỗi bên. Hai bên đặt <b>tên gọi khác</b> nhưng nội dung có <b>2 dấu hiệu</b>: ① <b>việc làm có trả công, tiền lương</b>; ② <b>sự quản lý, điều hành, giám sát</b> của một bên → <b>vẫn là HĐLĐ</b>.</p>
+<table><tr><th>Tình huống</th><th>Là HĐLĐ?</th><th>Vì sao</th></tr>
+<tr><td>Ký "<b>hợp đồng dịch vụ</b>" nhưng 8h phải có mặt, chấm vân tay, trưởng phòng giao việc, lương cứng mỗi tháng</td><td>✅ Có</td><td>Đủ 2 dấu hiệu, tên gọi không quan trọng</td></tr>
+<tr><td>Ký "<b>hợp đồng cộng tác viên</b>" viết bài: tự chọn giờ, làm ở đâu cũng được, trả tiền theo từng bài</td><td>❌ Không – thường là <b>hợp đồng dịch vụ</b> (dân sự)</td><td><b>Không có quản lý, giám sát</b></td></tr>
+<tr><td>Ký giấy tên "<b>hợp đồng lao động</b>" nhưng thực chất là thuê sửa máy lạnh một lần, sửa xong trả tiền</td><td>❌ Không</td><td>Có tên "lao động" nhưng không có quan hệ quản lý</td></tr>
+<tr><td>Phụ quán cơm 6 tháng, <b>không ký giấy gì</b>, chủ trả lương tháng, giao việc</td><td>✅ Có</td><td>Không có văn bản vẫn là quan hệ lao động (câu 160)</td></tr></table>
+<p><b>Vì sao luật nhìn nội dung?</b> Để công ty <b>không lách luật</b> – đổi tên thành "cộng tác viên" để khỏi đóng BHXH, khỏi báo trước khi cho nghỉ.</p>
 <p>NSDLĐ phải giao kết HĐLĐ <b>trước khi</b> nhận NLĐ vào làm (Đ13 k2).</p>
 <p class="tip">Câu 166, 176, 197: <b>tên gọi</b> "hợp đồng lao động" <b>không</b> phải dấu hiệu nhận diện. Câu 160: HĐLĐ phải bằng văn bản mà công ty không ký văn bản → quan hệ lao động <b>vẫn tồn tại</b>, các bên vẫn bị ràng buộc.</p>
-<table><tr><th>Hình thức (Đ14)</th><th>Khi nào</th></tr>
-<tr><td><b>Văn bản</b></td><td><b>Bắt buộc</b> với HĐLĐ từ <b>01 tháng trở lên</b></td></tr>
-<tr><td><b>Lời nói</b></td><td>HĐLĐ <b>dưới 01 tháng</b>, <b>trừ</b> 3 trường hợp vẫn phải bằng văn bản: ký qua <b>người được nhóm ủy quyền</b> (Đ18 k2); NLĐ <b>dưới 15 tuổi</b> (Đ145); <b>giúp việc gia đình</b> (Đ162)</td></tr>
-<tr><td><b>Phương tiện điện tử</b> (thông điệp dữ liệu)</td><td>Giá trị <b>như văn bản</b></td></tr></table>
-<p><b>Làm việc không trọn thời gian (Đ32)</b>: thời gian làm ngắn hơn bình thường theo ngày, tuần, tháng (VD bán thời gian 4h/ngày). Vẫn được hưởng lương, <b>bình đẳng</b> quyền, nghĩa vụ với người làm trọn thời gian → vẫn phải ký HĐLĐ (câu 184).</p>
+<h4>Hình thức (Đ14)</h4>
+<table><tr><th>Hợp đồng</th><th>Hình thức</th><th>Ví dụ</th></tr>
+<tr><td>Từ <b>01 tháng</b> trở lên</td><td><b>Bắt buộc văn bản</b> (hoặc điện tử)</td><td>Nhân viên văn phòng, HĐ 1 năm</td></tr>
+<tr><td><b>Dưới 01 tháng</b></td><td>Được <b>nói miệng</b></td><td>Thuê người bốc vác 2 tuần</td></tr>
+<tr><td>Dưới 01 tháng <b>nhưng thuộc 1 trong 3 trường hợp</b></td><td><b>Vẫn phải văn bản</b></td><td>① <b>20 người hái cà phê</b> ủy quyền tổ trưởng ký thay (Đ18 k2); ② thuê <b>bé 14 tuổi</b> đóng quảng cáo 1 tuần (NLĐ dưới 15 tuổi – Đ145); ③ thuê <b>người giúp việc nhà</b> 2 tuần dịp Tết (Đ162)</td></tr>
+<tr><td>Ký qua <b>phương tiện điện tử</b> (thông điệp dữ liệu)</td><td><b>Như văn bản</b></td><td>Ký trên phần mềm nhân sự, email, chữ ký số</td></tr></table>
+<p class="tip">3 trường hợp phải viết giấy dù dưới 1 tháng là những người <b>dễ bị thiệt</b>: nhóm đông người ký qua một người đại diện, người chưa thành niên, người giúp việc trong nhà.</p>
+<p><b>Làm việc không trọn thời gian (Đ32)</b>: thời gian làm ngắn hơn bình thường theo ngày, tuần, tháng. VD sinh viên <b>part-time</b> ở quán trà sữa 4 giờ/ngày, quản lý xếp ca, trả lương theo giờ → vẫn là NLĐ, <b>vẫn phải ký HĐLĐ</b> (câu 184), được <b>bình đẳng</b> quyền với người làm toàn thời gian (lương đúng hạn, nghỉ giữa ca, không bị đuổi tùy tiện).</p>
 <h4>Loại HĐLĐ (Đ20) – chỉ còn 2 loại</h4>
 <table><tr><th>Loại</th><th>Nội dung</th></tr>
 <tr><td><b>Không xác định thời hạn</b></td><td>Hai bên không xác định thời hạn, thời điểm chấm dứt</td></tr>
@@ -769,7 +777,13 @@ c3: `
 <div class="fstep">Trong <b>30 ngày</b>: hai bên <b>phải ký HĐ mới</b>; chưa ký thì vẫn làm theo HĐ cũ (câu 172)</div>
 <div class="fstep">Quá 30 ngày không ký → HĐ cũ <b>tự trở thành không xác định thời hạn</b> (câu 154, 165, 177)</div>
 <div class="fstep">Nếu ký mới là HĐ xác định thời hạn → <b>chỉ được ký thêm 1 lần</b>. Tổng cộng tối đa <b>2 lần</b> HĐ xác định thời hạn (câu 164, 167); lần tiếp theo <b>phải</b> là không xác định thời hạn. Ngoại lệ: giám đốc doanh nghiệp vốn nhà nước, NLĐ cao tuổi, người nước ngoài, thành viên ban lãnh đạo công đoàn…</div></div>
-<p>VD: ký HĐ 1 năm (lần 1) → ký tiếp HĐ 2 năm (lần 2) → hết hạn, muốn giữ người thì lần 3 phải là <b>HĐ không xác định thời hạn</b>.</p>
+<table><tr><th>VD: chị Mai ký HĐ 1 năm, 1/1/2024 → 31/12/2024 (lần 1)</th><th>Kết quả</th></tr>
+<tr><td>Hết hạn, chị Mai <b>vẫn đi làm</b>; đến <b>15/1/2025</b> hai bên ký HĐ mới</td><td>✅ Đúng hạn (trong 30 ngày). Từ 1/1 đến 15/1 vẫn áp dụng HĐ cũ</td></tr>
+<tr><td>Chị Mai vẫn đi làm, đến <b>31/1/2025</b> (đủ 30 ngày) <b>vẫn chưa ký</b></td><td>HĐ cũ <b>tự thành HĐ không xác định thời hạn</b></td></tr>
+<tr><td>Ký mới là HĐ <b>2 năm</b> (lần 2), hết hạn 31/12/2026</td><td>Muốn giữ chị Mai thì lần 3 <b>bắt buộc</b> là <b>không xác định thời hạn</b></td></tr>
+<tr><td>Công ty muốn ký tiếp HĐ xác định thời hạn lần 3</td><td>❌ <b>Trái luật</b> (tối đa 2 lần)</td></tr></table>
+<p><b>Vì sao luật bắt như vậy?</b> Để công ty không ký HĐ ngắn hạn liên tục, giữ NLĐ trong tình trạng bấp bênh mãi. Ký 2 lần rồi mà vẫn cần người thì phải cho họ <b>ổn định lâu dài</b>.</p>
+<p class="tip">Bẫy: "Tên là 'hợp đồng dịch vụ' thì không phải HĐLĐ" → sai (xem nội dung). "HĐ 2 tuần với người giúp việc nhà được nói miệng" → sai. "HĐ xác định thời hạn tối đa 48 tháng" → sai (36). "Hết hạn, quá 30 ngày không ký thì HĐ chấm dứt" → sai (thành không xác định thời hạn). "Được ký HĐ xác định thời hạn tối đa 3 lần" → sai (2 lần). "Làm bán thời gian thì không cần HĐLĐ" → sai. "BLLĐ 2019 có 3 loại HĐLĐ" → sai (2 loại).</p>
 
 <h3>5. Giao kết, thực hiện HĐLĐ</h3>
 <table><tr><th>Nội dung</th><th>Quy định</th></tr>
