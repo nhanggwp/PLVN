@@ -814,6 +814,13 @@ c3: `
 <tr><td>HĐ xác định thời hạn <b>12 – 36 tháng</b></td><td><b>30 ngày</b></td><td><b>30 ngày</b></td></tr>
 <tr><td>HĐ xác định thời hạn <b>dưới 12 tháng</b></td><td><b>3 ngày làm việc</b></td><td><b>3 ngày làm việc</b></td></tr>
 <tr><td>Ngành nghề đặc thù (hàng không, dầu khí, vận tải biển…)</td><td>Theo Chính phủ (VD phi công 120 ngày)</td><td><b>Ít nhất 120 ngày</b>; HĐ dưới 12 tháng thì ít nhất <b>1/4 thời hạn HĐ</b></td></tr></table>
+<div class="card"><h4>Cách làm bài đơn phương: hỏi 4 câu theo thứ tự</h4>
+<div class="flow">
+<div class="fstep">① <b>Ai</b> đơn phương: NLĐ hay NSDLĐ?</div>
+<div class="fstep">② Nếu là <b>NSDLĐ</b>: có <b>căn cứ ở Đ36</b> không? (NLĐ thì bỏ qua bước này – không cần lý do)</div>
+<div class="fstep">③ <b>Báo trước đủ</b> chưa? 45 / 30 / 3 ngày làm việc; hay thuộc trường hợp <b>được miễn báo trước</b>?</div>
+<div class="fstep">④ Nếu là <b>NSDLĐ</b>: NLĐ có đang ở <b>trường hợp cấm (Đ37)</b> không – ốm đau đang điều trị, đang nghỉ phép, mang thai, nuôi con dưới 12 tháng?</div></div>
+<p>Qua đủ 4 bước → <b>hợp pháp</b>. Hỏng một bước → <b>trái luật</b> → hậu quả Đ40 (NLĐ) hoặc Đ41 (NSDLĐ).</p></div>
 <div class="grid2">
 <div class="card"><h4>A. NLĐ đơn phương (Đ35)</h4>
 <p><b>Điểm mới</b>: NLĐ được đơn phương <b>không cần lý do</b> với <b>mọi loại HĐ</b> – chỉ cần <b>báo trước</b> đúng hạn (câu 163, 178, 187).</p>
@@ -836,21 +843,41 @@ c3: `
 <li>c) Thiên tai, hỏa hoạn, dịch bệnh, địch họa, di dời theo yêu cầu nhà nước, đã tìm mọi cách mà vẫn buộc giảm chỗ làm</li>
 <li>đ) NLĐ đủ tuổi nghỉ hưu (trừ thỏa thuận khác)</li></ul>
 <p><b>Không cần báo trước</b> với điểm <b>d</b> và <b>e</b>.</p></div></div>
+<div class="card"><h4>Ví dụ từng trường hợp</h4>
+<table><tr><th>NLĐ đơn phương (Đ35)</th><th>Hợp pháp khi</th></tr>
+<tr><td>Chị Lan làm kế toán (HĐ <b>không xác định thời hạn</b>), muốn chuyển công ty</td><td>Báo trước <b>45 ngày</b>, <b>không cần nói lý do</b></td></tr>
+<tr><td>Anh Hùng ký HĐ <b>2 năm</b>, làm được 8 tháng muốn nghỉ</td><td>Báo trước <b>30 ngày</b></td></tr>
+<tr><td>Bạn Vy ký HĐ <b>6 tháng</b></td><td>Báo trước <b>3 ngày làm việc</b></td></tr>
+<tr><td>Ký làm lập trình viên ở TP.HCM, công ty bắt đi bán hàng ở Cà Mau</td><td>Nghỉ <b>ngay</b> (điểm a)</td></tr>
+<tr><td>2 tháng liền công ty chưa trả lương</td><td>Nghỉ <b>ngay</b> (điểm b, câu 202)</td></tr>
+<tr><td>Quản lý chửi bới, xúc phạm trước mặt mọi người; trưởng phòng quấy rối</td><td>Nghỉ <b>ngay</b> (điểm c, d) – nhưng phải <b>làm thủ tục đơn phương</b>, không bỏ ngang (câu 188)</td></tr>
+<tr><td>Bác sĩ yêu cầu lao động nữ mang thai nghỉ để giữ thai</td><td>Nghỉ <b>ngay</b> (điểm đ)</td></tr>
+<tr><td>Lúc tuyển hứa lương 15 triệu, vào làm chỉ trả 8 triệu</td><td>Nghỉ <b>ngay</b> (điểm g – NSDLĐ cung cấp thông tin không trung thực)</td></tr></table>
+<table><tr><th>NSDLĐ đơn phương (Đ36)</th><th>Căn cứ</th><th>Báo trước?</th></tr>
+<tr><td>Chỉ tiêu 100 sản phẩm/tháng; anh B 6 tháng liền chỉ đạt 40, <b>có biên bản đánh giá theo quy chế</b></td><td>a) Thường xuyên không hoàn thành công việc</td><td>✅ 45 / 30 / 3</td></tr>
+<tr><td>Chị C (HĐ không xác định thời hạn) bị tai nạn, điều trị <b>13 tháng liên tục</b> vẫn chưa đi làm được</td><td>b) Ốm đau, tai nạn quá 12 tháng</td><td>✅</td></tr>
+<tr><td>Xưởng cháy toàn bộ, đã tìm mọi cách mà vẫn không còn chỗ làm</td><td>c) Hỏa hoạn</td><td>✅</td></tr>
+<tr><td>Anh D đi nghĩa vụ quân sự về, quá <b>15 ngày</b> không đến công ty</td><td>d) Không có mặt sau tạm hoãn</td><td>❌ <b>Không cần</b></td></tr>
+<tr><td>Anh E nghỉ từ thứ Hai đến thứ Sáu, không báo, không liên lạc được</td><td>e) Bỏ việc 5 ngày làm việc liên tục</td><td>❌ <b>Không cần</b></td></tr>
+<tr><td>Khai có bằng đại học, thật ra là bằng giả</td><td>g) Khai thông tin không trung thực</td><td>✅</td></tr></table></div>
 <div class="card"><h4>NSDLĐ KHÔNG được đơn phương chấm dứt (Đ37)</h4>
 <ol class="steps"><li>NLĐ <b>đang điều trị</b> ốm đau, tai nạn, bệnh nghề nghiệp theo chỉ định y tế (trừ trường hợp đã quá 12 tháng/6 tháng… ở điểm b Đ36)</li>
 <li>NLĐ <b>đang nghỉ hằng năm, nghỉ việc riêng</b>, nghỉ khác được NSDLĐ đồng ý</li>
-<li>Lao động nữ <b>mang thai</b>; đang <b>nghỉ thai sản</b> hoặc <b>nuôi con dưới 12 tháng tuổi</b></li></ol></div>
+<li>Lao động nữ <b>mang thai</b>; đang <b>nghỉ thai sản</b> hoặc <b>nuôi con dưới 12 tháng tuổi</b></li></ol><p><b>Ví dụ:</b> anh B không hoàn thành công việc (có căn cứ), nhưng công ty gửi quyết định cho nghỉ <b>đúng lúc anh B đang nghỉ phép năm</b> → <b>trái luật</b>. Chị F bị đánh giá yếu nhưng <b>đang mang thai 4 tháng</b> → công ty <b>không được</b> đơn phương.</p></div>
 <h4>Đơn phương trái pháp luật – hậu quả</h4>
 <table><tr><th>Bên vi phạm</th><th>Nghĩa vụ <span class="tag">chi tiết ngoài slide</span></th></tr>
 <tr><td><b>NSDLĐ</b> (Đ41)</td><td>① <b>Nhận NLĐ trở lại</b> làm việc; ② trả <b>tiền lương, đóng BHXH, BHYT, BHTN</b> những ngày NLĐ không được làm (câu 185); ③ trả thêm <b>ít nhất 02 tháng tiền lương</b> (câu 181: 60 ngày lương); ④ vi phạm thời hạn báo trước → trả thêm tiền lương những ngày không báo trước. NLĐ không muốn quay lại → thêm <b>trợ cấp thôi việc</b>; NSDLĐ không muốn nhận lại mà NLĐ đồng ý → thỏa thuận bồi thường thêm <b>ít nhất 02 tháng lương</b></td></tr>
 <tr><td><b>NLĐ</b> (Đ40)</td><td>① <b>Không được trợ cấp thôi việc</b>; ② bồi thường <b>nửa tháng tiền lương</b> + tiền lương những ngày không báo trước; ③ <b>hoàn trả chi phí đào tạo</b> (nếu có)</td></tr></table>
+<table><tr><th>Ví dụ đơn phương trái luật</th><th>Hậu quả</th></tr>
+<tr><td>Chị Lan (HĐ không xác định thời hạn) báo hôm nay, <b>mai nghỉ luôn</b></td><td>Đ40: không được trợ cấp thôi việc; bồi thường <b>nửa tháng lương</b> + lương <b>45 ngày</b> không báo trước; hoàn trả chi phí đào tạo (nếu có)</td></tr>
+<tr><td>Công ty đuổi anh B <b>ngay</b>, không căn cứ, không báo trước</td><td>Đ41: nhận lại; trả lương, đóng bảo hiểm những ngày không được làm; <b>+ ít nhất 2 tháng lương</b>; + lương những ngày không báo trước</td></tr></table>
 <div class="flow">
 <div class="fstep"><b>Câu 192 – chị T (giám đốc nhân sự, HĐ 30 tháng)</b>: 2/10 báo cho nghỉ từ 5/10 vì "không đáp ứng nhu cầu công việc" → <b>trái luật</b> vì ① "không đáp ứng nhu cầu" không phải căn cứ Đ36; ② chỉ báo trước 3 ngày, trong khi HĐ 12–36 tháng phải báo 30 ngày.</div>
 <div class="fstep"><b>Câu 200</b>: công ty cho nghỉ vì "thường xuyên không hoàn thành công việc", vài ngày sau đổi lý do "thay đổi cơ cấu" → trái luật do <b>không chứng minh</b> được chị T thường xuyên không hoàn thành công việc <b>theo quy chế đánh giá</b>.</div>
 <div class="fstep"><b>Câu 188</b>: Long bị cấp trên chửi, tự ý ở nhà 1 tuần (≥ 5 ngày làm việc liên tục) → công ty <b>được</b> cho thôi việc, vì bị mắng không phải lý do chính đáng để bỏ việc. (Nếu bị <b>nhục mạ</b>, Long có quyền nghỉ không cần báo trước – nhưng phải <b>làm thủ tục đơn phương</b>, không phải tự ý bỏ ngang.)</div></div>
 <p><b>Trợ cấp thôi việc (Đ46), trợ cấp mất việc làm (Đ47)</b>: slide để tự đọc. Khi chấm dứt, các bên phải hoàn tất quyền, nghĩa vụ; NSDLĐ <b>không được giam lương</b> khi NLĐ nghỉ việc.</p>
 <p class="tip"><b>5 ngày LIÊN TỤC</b> → NSDLĐ <b>đơn phương chấm dứt</b> (Đ36). <b>5 ngày CỘNG DỒN trong 30 ngày</b> hoặc <b>20 ngày cộng dồn trong 365 ngày</b> → <b>sa thải</b> (Đ125). Bẫy: "NLĐ đơn phương phải có lý do" → sai. "NSDLĐ chỉ cần báo trước là được đơn phương" → sai (phải có căn cứ). "Đơn phương với lao động nữ đang nuôi con 10 tháng" → sai (Đ37).</p>
-
+<p class="tip">Bẫy thêm: "Bỏ việc 5 ngày liên tục, công ty phải báo trước 3 ngày" → sai (<b>không cần báo trước</b>). "Công ty trả lương trễ, NLĐ vẫn phải báo trước 30 ngày" → sai (nghỉ <b>ngay</b>). "HĐ dưới 12 tháng báo trước 3 ngày" → nhớ là <b>3 ngày làm việc</b>, không phải 3 ngày lịch.</p>
 <h3>7. HĐLĐ vô hiệu (Đ49, Đ51)</h3>
 <table><tr><th>Vô hiệu toàn bộ</th><th>Vô hiệu từng phần</th></tr>
 <tr><td>a) <b>Toàn bộ nội dung</b> vi phạm pháp luật; b) người giao kết <b>không đúng thẩm quyền</b> hoặc vi phạm nguyên tắc tự nguyện, bình đẳng, thiện chí, hợp tác, trung thực; c) công việc giao kết là việc <b>pháp luật cấm</b></td><td>Nội dung <b>phần đó</b> vi phạm pháp luật nhưng không ảnh hưởng phần còn lại. VD HĐ ghi lương thấp hơn lương tối thiểu vùng → chỉ điều khoản lương vô hiệu</td></tr></table>
