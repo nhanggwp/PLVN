@@ -1089,6 +1089,50 @@ c4: `
 <tr><td>Đặc biệt nghiêm trọng</td><td>&gt;15 – 20 năm, chung thân, tử hình</td><td>20 năm</td></tr></table>
 <p class="tip">Không nhìn mức Tòa tuyên, VKS đề nghị, mức thấp nhất, hay chữ "ít nghiêm trọng" ghi trong điều luật. Khoản chỉ có hình phạt <b>bổ sung</b> ("còn có thể bị…") → <b>không phân loại</b>.</p>
 <p><b>Tội danh</b> = tên gọi của một hành vi phạm tội. Lưu ý: một điều luật có thể ① 1 tội danh – 1 loại tội; ② nhiều tội danh – 1 loại tội; ③ 1 tội danh – <b>nhiều loại tội</b> (mỗi khoản một loại); ④ nhiều tội danh – nhiều loại tội. VD Đ128 (vô ý làm chết người): k1 max 5 năm → nghiêm trọng; k2 max 10 năm → rất nghiêm trọng.</p>
+<h4 style="margin-top:22px">🗺️ Mẹo 3 bước: khoản này phân loại được không?</h4>
+<div class="svgwrap"><svg class="fc" viewBox="0 0 820 390" role="img" aria-label="Sơ đồ phân loại một khoản">
+<defs>
+ <linearGradient id="gq" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6cbcff"/><stop offset="1" stop-color="#1e6bff"/></linearGradient>
+ <linearGradient id="gok" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eafff4"/><stop offset="1" stop-color="#c9f2dd"/></linearGradient>
+ <linearGradient id="gno" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff1f3"/><stop offset="1" stop-color="#fbd3da"/></linearGradient>
+ <linearGradient id="gn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e7f1ff"/></linearGradient>
+ <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5a8fd6"/></marker>
+ <filter id="sh" x="-10%" y="-20%" width="120%" height="150%"><feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#1e6bff" flood-opacity=".18"/></filter>
+</defs>
+<g class="ln">
+ <path d="M460 56H548"/><path d="M460 186H548"/><path d="M460 316H548"/>
+ <path d="M240 92V148"/><path d="M240 222V278"/>
+</g>
+<g class="lb">
+ <text x="486" y="48">Có</text><text x="486" y="178">Phải</text><text x="486" y="308">Đúng</text>
+ <text x="250" y="125">Không</text><text x="250" y="255">Không</text>
+</g>
+<g filter="url(#sh)">
+ <rect class="q" x="20" y="20" width="440" height="72" rx="14"/>
+ <rect class="q" x="20" y="150" width="440" height="72" rx="14"/>
+ <rect class="q" x="20" y="280" width="440" height="72" rx="14"/>
+ <rect class="n" x="550" y="22" width="260" height="68" rx="14"/>
+ <rect class="no" x="550" y="152" width="260" height="68" rx="14"/>
+ <rect class="ok" x="550" y="282" width="260" height="68" rx="14"/>
+</g>
+<g class="tq">
+ <text x="240" y="50">① Khoản có tù, chung thân, tử hình, CTKGG?</text><text class="s" x="240" y="72">tìm trong khung hình phạt của khoản đó</text>
+ <text x="240" y="180">② "Người phạm tội (còn) có thể bị…"?</text><text class="s" x="240" y="202">hoặc có cấm chức vụ, cấm hành nghề, quản chế, tịch thu…</text>
+ <text x="240" y="310">③ "Người nào… thì bị phạt tiền / cảnh cáo"</text><text class="s" x="240" y="332">phạt tiền ở đây là hình phạt chính</text>
+</g>
+<g class="tn">
+ <text x="680" y="50">Lấy số lớn nhất của khung</text><text class="s" x="680" y="72">≤3 ít NT · ≤7 NT · ≤15 rất NT · trên 15</text>
+</g>
+<g class="tno">
+ <text x="680" y="180">✘ KHÔNG PHÂN LOẠI</text><text class="s" x="680" y="202">hình phạt bổ sung · câu 207, 222, 242</text>
+</g>
+<g class="tok">
+ <text x="680" y="310">✔ ÍT NGHIÊM TRỌNG</text><text class="s" x="680" y="332">khung chỉ có phạt tiền / cảnh cáo</text>
+</g>
+</svg></div>
+<table><tr><th>Chỉ là hình phạt chính</th><th>Vừa chính vừa bổ sung</th><th>Chỉ là hình phạt bổ sung</th></tr>
+<tr><td>Cảnh cáo, CTKGG, tù có thời hạn, chung thân, tử hình</td><td><b>Phạt tiền</b>, <b>trục xuất</b></td><td>Cấm đảm nhiệm chức vụ, cấm hành nghề, cấm cư trú, quản chế, tước quyền công dân, tịch thu tài sản</td></tr></table>
+<p class="tip"><b>Phạt tiền</b> là chỗ dễ nhầm nhất. "<b>Người nào</b> [làm hành vi]… <b>thì bị phạt tiền</b>…" → hình phạt <b>chính</b> → ít nghiêm trọng. "<b>Người phạm tội (còn) có thể bị</b> phạt tiền…", thường đi chung với cấm chức vụ, cấm hành nghề → hình phạt <b>bổ sung</b> → không phân loại.<br>Mẹo một dòng: thấy <b>cấm đảm nhiệm chức vụ / cấm hành nghề</b> mà <b>không thấy chữ "tù"</b> → chọn "không phân loại". Số "05 năm" trong đó là thời hạn cấm hành nghề, không phải 5 năm tù.</p>
 
 <h3>4. ⭐ Lỗi (Đ10, Đ11)</h3>
 <table><tr><th>Lỗi</th><th>Lý trí</th><th>Ý chí</th><th>Ví dụ đề</th></tr>
