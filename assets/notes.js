@@ -82,9 +82,12 @@ c1: `
 <p><b>4 đặc điểm</b>: ① do CQNN ban hành/phối hợp ban hành theo thẩm quyền, hình thức nhất định; ② theo trình tự, thủ tục luật định; ③ chứa quy tắc xử sự bắt buộc chung, áp dụng nhiều lần; ④ được NN bảo đảm thực hiện.</p>
 <p><b>Phân loại</b>: <b>Văn bản luật</b> – do <b>Quốc hội</b> ban hành (Hiến pháp, Bộ luật, Luật, Nghị quyết của QH), hiệu lực <b>cao nhất</b>. <b>Văn bản dưới luật</b> – do cơ quan khác ban hành, hiệu lực thấp hơn văn bản luật và khác nhau tùy thẩm quyền chủ thể ban hành.</p>
 <h4>Hệ thống VBQPPL (Đ4) – xếp từ cao xuống thấp</h4>
+<p><b>🟦 VĂN BẢN LUẬT</b> – chỉ do <b>Quốc hội</b> ban hành, hiệu lực cao nhất:</p>
 <ol class="steps">
 <li>Hiến pháp</li>
-<li>Bộ luật, luật, nghị quyết của <b>Quốc hội</b></li>
+<li>Bộ luật, luật, nghị quyết của <b>Quốc hội</b></li></ol>
+<p><b>🟩 VĂN BẢN DƯỚI LUẬT</b> – mọi chủ thể còn lại (kể cả UBTVQH là cơ quan thường trực của QH), hiệu lực thấp hơn văn bản luật:</p>
+<ol class="steps" style="counter-reset:s 2">
 <li>Pháp lệnh, nghị quyết của <b>UBTVQH</b>; nghị quyết liên tịch UBTVQH với Đoàn Chủ tịch UBTW MTTQ; NQ liên tịch UBTVQH, Chính phủ với Đoàn Chủ tịch UBTW MTTQ</li>
 <li>Lệnh, quyết định của <b>Chủ tịch nước</b></li>
 <li>Nghị định, nghị quyết của <b>Chính phủ</b>; NQ liên tịch CP với Đoàn Chủ tịch UBTW MTTQ</li>
@@ -97,6 +100,7 @@ c1: `
 <li>VBQPPL của chính quyền địa phương ở đơn vị hành chính – kinh tế đặc biệt</li>
 <li>Nghị quyết HĐND cấp huyện (theo slide)</li>
 <li>Quyết định UBND cấp huyện (theo slide)</li></ol>
+<p class="tip">Bẫy: <b>Pháp lệnh, nghị quyết của UBTVQH</b> là văn bản <b>dưới luật</b> (UBTVQH không phải Quốc hội). <b>Nghị quyết của Quốc hội</b> là văn bản <b>luật</b>. Cùng tên "nghị quyết" nhưng khác chủ thể → khác loại: NQ của QH = luật; NQ của UBTVQH, Chính phủ, HĐTP TANDTC, HĐND = dưới luật.</p>
 <p class="tip">Slide còn ghi cấp huyện ở mục 13–14, nhưng từ 01/7/2025 không còn cấp huyện (chính quyền 2 cấp). Nếu đề hỏi theo mô hình mới thì văn bản địa phương là của cấp tỉnh và cấp xã.</p>
 <table><tr><th>Chủ thể</th><th>Văn bản</th></tr>
 <tr class="hl"><td>Quốc hội</td><td>Hiến pháp, Bộ luật, Luật, Nghị quyết → <b>văn bản LUẬT</b></td></tr>
