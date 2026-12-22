@@ -731,7 +731,21 @@ c3: `
 <div class="flow">
 <div class="fstep"><b>Câu 189 – bẫy "quản lý"</b>: anh Đạt "quản lý đội ngũ bảo trì thiết bị điện" <b>không phải</b> người quản lý <b>doanh nghiệp</b> theo Luật DN (chỉ là trưởng nhóm) → không lấy 180 mà lấy <b>60 ngày</b> (cần trình độ cao đẳng trở lên).</div>
 <div class="fstep"><b>Câu 186</b>: ông Q thử việc không đạt, công ty cho thử lần 2, ông Q đồng ý → vẫn <b>trái luật</b> (chỉ 1 lần/1 công việc, thỏa thuận cũng không được).</div>
-<div class="fstep"><b>Câu 183, 195</b>: hết thử việc, công ty <b>không thông báo kết quả</b> nhưng NLĐ vẫn tiếp tục làm → coi như thử việc đạt, <b>quan hệ lao động vẫn tồn tại</b>. Sau đó công ty báo "không đạt" để cho nghỉ là sai.</div></div>
+</div>
+<div class="card"><h4>Hết thử việc mà công ty im lặng (câu 183, 195)</h4>
+<p><b>Quyền "cho nghỉ ngay, không cần lý do" chỉ tồn tại TRONG thời gian thử việc.</b> Hết thời gian thử việc mà công ty <b>không thông báo kết quả</b>, vẫn để NLĐ làm tiếp, thì người đó đã là <b>NLĐ chính thức</b>. Muốn cho nghỉ thì phải theo luật như mọi nhân viên khác.</p>
+<table><tr><th>Câu 195 – ông T (HĐ 13 tháng, thử việc 2 tháng)</th><th>Ý nghĩa pháp lý</th></tr>
+<tr><td><b>4/4 → 4/6/2023</b>: thử việc</td><td><b>Trong</b> thử việc: mỗi bên được hủy <b>ngay, không báo trước, không bồi thường</b> (Đ27 k2)</td></tr>
+<tr><td><b>4/6</b>: hết thử việc, công ty <b>không thông báo</b> kết quả</td><td>Công ty vi phạm nghĩa vụ thông báo (Đ27 k1), bỏ lỡ cơ hội nói "không đạt"</td></tr>
+<tr><td><b>5/6 → 4/7</b>: ông T vẫn đi làm, công ty vẫn giao việc, trả lương</td><td>Đủ <b>3 đặc trưng</b> (thỏa thuận, trả lương, chịu quản lý) → <b>quan hệ lao động tồn tại</b> (Đ13)</td></tr>
+<tr><td><b>5/7</b>: công ty mới báo "thử việc không đạt", buộc nghỉ</td><td>❌ <b>Sai</b>: thời gian thử việc đã hết, không dùng lý do này được nữa</td></tr></table>
+<p><b>Vì sao coi như đạt?</b> ① Quyền hủy tự do gắn với thời gian thử việc – hết thời gian thì quyền đó cũng hết. ② Công ty im lặng mà vẫn nhận NLĐ làm tiếp = <b>chấp nhận</b> NLĐ. ③ Đ27 k1: thử việc đạt thì <b>tiếp tục thực hiện HĐLĐ</b> đã ký (hoặc phải ký HĐLĐ nếu trước đó chỉ ký hợp đồng thử việc).</p>
+<p><b>Muốn cho ông T nghỉ</b>: phải theo <b>đơn phương chấm dứt (Đ36)</b> – có <b>căn cứ luật định</b> + <b>báo trước 30 ngày</b> (HĐ 13 tháng thuộc loại 12–36 tháng). Chỉ nói "thử việc không đạt" rồi buộc nghỉ ngay → <b>đơn phương trái luật</b> → nhận lại, trả lương những ngày không được làm + ít nhất 2 tháng lương (Đ41).</p>
+<table><tr><th>Công ty báo "không đạt" vào ngày…</th><th>Hợp pháp?</th></tr>
+<tr><td>20/5 (còn trong thử việc)</td><td>✅ Được, không báo trước, không bồi thường</td></tr>
+<tr><td>4/6 (đúng ngày hết thử việc)</td><td>✅ Được, đúng nghĩa vụ thông báo kết quả</td></tr>
+<tr><td>5/7 (hết thử việc đã lâu, ông T vẫn làm)</td><td>❌ Không – phải theo thủ tục đơn phương chấm dứt</td></tr></table></div>
+
 <p class="tip">Bẫy: "Thử việc lương 70%" → sai (≥ 85%). "HĐ 20 ngày có thử việc 6 ngày" → sai (HĐ &lt; 1 tháng không thử việc). "Hủy thử việc phải báo trước 3 ngày" → sai. "Cao đẳng thử việc 30 ngày" → sai (60).</p>
 
 <h3>4. Hợp đồng lao động – khái niệm, hình thức, loại</h3>
