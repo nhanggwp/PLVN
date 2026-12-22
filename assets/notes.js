@@ -58,6 +58,12 @@ c1: `
 <ul><li><b>Tính quy phạm phổ biến</b>: quy phạm = đặt ra khuôn mẫu, chuẩn mực, giới hạn xử sự; phổ biến = hiệu lực với <b>tất cả</b> cá nhân, tổ chức (VD: phải đội mũ bảo hiểm khi đi xe máy).</li>
 <li><b>Tính xác định chặt chẽ về hình thức</b>: thể hiện bằng ngôn ngữ pháp lý; cụ thể, chính xác, rõ ràng, <b>một nghĩa</b>, áp dụng trực tiếp được.</li>
 <li><b>Tính được NN bảo đảm thực hiện</b> – điểm đặc biệt quan trọng để <b>phân biệt pháp luật với quy phạm xã hội khác</b>; chỉ QPPL mới được NN bảo đảm bằng nhiều hình thức, biện pháp.</li></ul>
+<table><tr><th>Thuộc tính</th><th>Ví dụ pháp luật</th><th>Đối chiếu (không có thuộc tính này)</th></tr>
+<tr><td><b>Quy phạm</b> (khuôn mẫu, giới hạn)</td><td>Đèn đỏ <b>phải dừng</b>; không được chạy quá tốc độ</td><td rowspan="2">Nội quy KTX (về trước 23h): có khuôn mẫu nhưng <b>chỉ áp dụng cho SV ở KTX đó</b> → không phổ biến</td></tr>
+<tr><td><b>Phổ biến</b> (tất cả)</td><td>Ai đi xe máy cũng phải đội mũ bảo hiểm: SV, giám đốc, người nước ngoài</td></tr>
+<tr><td><b>Xác định chặt chẽ về hình thức</b></td><td>Nằm trong Hiến pháp, Luật, Nghị định…; câu chữ một nghĩa: k1 Đ173 trộm tài sản "<b>từ 2.000.000 đồng</b>… phạt tù 6 tháng đến 3 năm"</td><td>Đạo đức: "phải hiếu thảo", "sống tử tế" → chung chung, mỗi người hiểu một kiểu</td></tr>
+<tr><td><b>NN bảo đảm thực hiện</b></td><td>Vượt đèn đỏ → CSGT phạt tiền; trộm → phạt tù; nợ không trả → Tòa buộc trả, thi hành án kê biên tài sản</td><td>Không chào người lớn, bỏ đám giỗ → chỉ bị <b>dư luận</b> chê; vi phạm điều lệ Đoàn → Đoàn kỷ luật, không phải NN cưỡng chế</td></tr></table>
+<p class="tip">Bẫy câu 52 ("tính quy phạm phổ biến thể hiện ở…"): chọn <b>"hiệu lực bắt buộc với tất cả cá nhân, tổ chức"</b>. Loại "ngôn ngữ rõ ràng, <b>đa nghĩa</b>" (thuộc tính 2, mà còn sai chữ "đa nghĩa") và "đảm bảo bằng cưỡng chế" (thuộc tính 3). Mẹo: "tất cả, mọi người" → phổ biến; "ngôn ngữ, một nghĩa, văn bản" → hình thức; "cưỡng chế, NN bảo đảm" → NN bảo đảm.</p>
 <h3>5. Hình thức pháp luật</h3>
 <p><b>Hình thức bên trong</b> = cấu trúc của pháp luật: <b>ngành luật, chế định pháp luật, quy phạm pháp luật</b>. <b>Hình thức bên ngoài</b> = phương thức tồn tại của pháp luật, cách NN chuyển ý chí thành pháp luật. Thế giới có 3 hình thức bên ngoài:</p>
 <table><tr><th>Hình thức</th><th>Con đường</th><th>Ở VN</th></tr>
