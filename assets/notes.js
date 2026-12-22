@@ -1099,6 +1099,57 @@ c4: `
 <ul><li><b>Hỗn hợp lỗi</b>: một cấu thành tội phạm có 2 hình thức lỗi với các tình tiết khách quan khác nhau (VD cố ý gây thương tích dẫn đến chết người: cố ý với thương tích, vô ý với cái chết).</li>
 <li>Chỉ bị coi là có lỗi khi hành vi trái PLHS là kết quả của sự <b>tự lựa chọn, quyết định</b> của người thực hiện.</li>
 <li><b>Sự kiện bất ngờ (Đ20)</b>: không thể thấy trước hoặc không buộc phải thấy trước hậu quả → <b>không chịu TNHS</b>. VD: A trèo cột điện dùng thiết bị không đúng quy cách bị rơi xuống đường, B lái xe đúng an toàn cán chết A.</li></ul>
+<h4 style="margin-top:22px">🗺️ Sơ đồ xác định lỗi: hỏi 2 câu về hậu quả</h4>
+<div class="svgwrap"><svg class="fc" viewBox="0 0 880 470" role="img" aria-label="Sơ đồ xác định lỗi">
+<defs>
+ <linearGradient id="gq" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6cbcff"/><stop offset="1" stop-color="#1e6bff"/></linearGradient>
+ <linearGradient id="gok" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eafff4"/><stop offset="1" stop-color="#c9f2dd"/></linearGradient>
+ <linearGradient id="gno" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff1f3"/><stop offset="1" stop-color="#fbd3da"/></linearGradient>
+ <linearGradient id="gn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e7f1ff"/></linearGradient>
+ <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5a8fd6"/></marker>
+ <filter id="sh" x="-10%" y="-20%" width="120%" height="150%"><feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#1e6bff" flood-opacity=".18"/></filter>
+</defs>
+<g class="ln">
+ <path d="M210 210L262 140"/><path d="M210 270L262 340"/>
+ <path d="M440 112L548 52"/><path d="M440 132L548 132"/><path d="M440 152L548 212"/>
+ <path d="M440 330L548 312"/><path d="M440 350L548 402"/>
+</g>
+<g class="lb">
+ <text x="150" y="172">Có thấy</text><text x="134" y="318">Không thấy</text>
+ <text x="462" y="68">Muốn</text><text x="478" y="110">Kệ, xảy ra</text><text x="478" y="124">thì thôi</text><text x="466" y="218">Tin không</text><text x="466" y="232">xảy ra</text>
+ <text x="462" y="310">Phải thấy</text><text x="462" y="418">Không thể</text><text x="462" y="432">thấy</text>
+</g>
+<g filter="url(#sh)">
+ <rect class="q" x="10" y="200" width="200" height="80" rx="14"/>
+ <rect class="q" x="264" y="96" width="176" height="72" rx="14"/>
+ <rect class="q" x="264" y="304" width="176" height="72" rx="14"/>
+ <rect class="no" x="550" y="20" width="260" height="62" rx="14"/>
+ <rect class="no" x="550" y="100" width="260" height="62" rx="14"/>
+ <rect class="n" x="550" y="180" width="260" height="62" rx="14"/>
+ <rect class="n" x="550" y="280" width="260" height="62" rx="14"/>
+ <rect class="ok" x="550" y="370" width="260" height="62" rx="14"/>
+</g>
+<g class="tq">
+ <text x="110" y="232">① LÝ TRÍ</text><text class="s" x="110" y="252">Có thấy trước</text><text class="s" x="110" y="267">hậu quả không?</text>
+ <text x="352" y="124">② Ý CHÍ</text><text class="s" x="352" y="144">Thấy rồi thì thái độ</text><text class="s" x="352" y="158">với hậu quả ra sao?</text>
+ <text x="352" y="332">Có buộc phải thấy</text><text class="s" x="352" y="352">và có thể thấy</text><text class="s" x="352" y="366">trước không?</text>
+</g>
+<g class="tno">
+ <text x="680" y="46">Cố ý trực tiếp (k1 Đ10)</text><text class="s" x="680" y="66">mong muốn · bắn chết người</text>
+ <text x="680" y="126">Cố ý gián tiếp (k2 Đ10)</text><text class="s" x="680" y="146">bỏ mặc · bẫy điện bắt TRỘM, truy đuổi</text>
+</g>
+<g class="tn">
+ <text x="680" y="206">Vô ý vì quá tự tin (k1 Đ11)</text><text class="s" x="680" y="226">tin ngăn được · bẫy CHUỘT có canh gác</text>
+ <text x="680" y="306">Vô ý do cẩu thả (k2 Đ11)</text><text class="s" x="680" y="326">sơ suất · bác sĩ kê sai thuốc</text>
+</g>
+<g class="tok">
+ <text x="680" y="396">Sự kiện bất ngờ (Đ20)</text><text class="s" x="680" y="416">không có lỗi → không chịu TNHS</text>
+</g>
+<path d="M822 131H834V211H822" fill="none" stroke="#e0475f" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="852" y="171" transform="rotate(90 852 171)" style="font-size:12.5px;fill:#e0475f">⚠ dễ nhầm</text>
+</svg></div>
+<ul><li>Hai ô có ngoặc đỏ đều <b>thấy trước</b> và đều <b>không muốn</b> hậu quả. Khác nhau ở ý chí: <b>bỏ mặc</b> (cố ý gián tiếp) hay <b>tin chắc ngăn được</b> bằng biện pháp cụ thể (quá tự tin). Mẹo: bẫy nhắm vào <b>người</b> → gián tiếp; nhắm vào <b>con vật</b>, có canh gác để người khỏi bị → quá tự tin.</li>
+<li>Mong muốn hậu quả thì là <b>cố ý trực tiếp</b>, dù hậu quả chỉ "có thể" xảy ra (bắn xa, không chắc trúng).</li></ul>
 
 <h3>5. Cấu thành tội phạm – 4 yếu tố</h3>
 <p>Tổng thể các dấu hiệu chung, đặc trưng cho một loại tội phạm cụ thể quy định trong BLHS; là <b>cơ sở pháp lý của TNHS</b> và căn cứ để <b>định tội danh</b>.</p>
