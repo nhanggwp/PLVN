@@ -1068,12 +1068,13 @@ c3: `
 c4: `
 <h2>Chương 4 · Luật hình sự</h2>
 <h3>1. Khái niệm luật hình sự</h3>
-<p><b>Luật Hình sự</b> là ngành luật độc lập, gồm các QPPL do NN ban hành, xác định hành vi nguy hiểm nào là <b>tội phạm</b> và quy định <b>hình phạt</b> đối với tội phạm đó. Văn bản: <b>BLHS 2015, sửa đổi, bổ sung 2017</b>.</p>
+<p><b>Luật Hình sự</b> là ngành luật độc lập, gồm các QPPL do NN ban hành, xác định hành vi nguy hiểm nào là <b>tội phạm</b> và quy định <b>hình phạt</b> đối với tội phạm đó. Văn bản: <b>BLHS 2015, sửa đổi, bổ sung 2017, 2025</b>.</p>
 <ul><li><b>Đối tượng điều chỉnh</b>: quan hệ xã hội phát sinh giữa <b>Nhà nước và người phạm tội</b> khi người này thực hiện hành vi NN quy định là tội phạm.</li>
 <li><b>Phương pháp</b>: <b>quyền uy</b> – dùng quyền lực NN buộc người phạm tội chịu TNHS.</li></ul>
 
 <h3>2. Tội phạm & 4 dấu hiệu</h3>
 <p><b>Khái niệm (Đ8)</b>: hành vi nguy hiểm cho xã hội được quy định trong BLHS, do <b>người có năng lực TNHS hoặc pháp nhân thương mại</b> thực hiện một cách <b>cố ý hoặc vô ý</b>, xâm phạm các quan hệ xã hội được BLHS bảo vệ, mà theo BLHS phải bị xử lý hình sự. Hành vi có dấu hiệu tội phạm nhưng <b>tính nguy hiểm không đáng kể</b> thì không phải tội phạm (k2 Đ8).</p>
+<p class="tip"><b>Suy đoán vô tội</b> (Đ13 BLTTHS 2015, slide 12): người bị buộc tội được coi là <b>không có tội</b> cho đến khi được chứng minh theo đúng trình tự, thủ tục và có <b>bản án kết tội của Tòa án đã có hiệu lực pháp luật</b>. Không đủ, không thể làm sáng tỏ căn cứ buộc tội thì phải kết luận là không có tội.</p>
 <ol class="steps">
 <li><b>Tính nguy hiểm đáng kể cho xã hội</b>: gây thiệt hại hoặc đe dọa gây thiệt hại đáng kể. Căn cứ đánh giá: tầm quan trọng của QHXH bị xâm hại; mức độ thiệt hại; phương thức, thủ đoạn; tính chất, mức độ lỗi; động cơ, mục đích; hoàn cảnh chính trị – xã hội; nhân thân người phạm tội; tình tiết tăng nặng, giảm nhẹ.</li>
 <li><b>Tính có lỗi</b>: cố ý hoặc vô ý (mục 4).</li>
@@ -1088,7 +1089,7 @@ c4: `
 <tr><td>Rất nghiêm trọng</td><td>&gt;7 – <b>15 năm</b></td><td>15 năm</td></tr>
 <tr><td>Đặc biệt nghiêm trọng</td><td>&gt;15 – 20 năm, chung thân, tử hình</td><td>20 năm</td></tr></table>
 <p class="tip">Không nhìn mức Tòa tuyên, VKS đề nghị, mức thấp nhất, hay chữ "ít nghiêm trọng" ghi trong điều luật. Khoản chỉ có hình phạt <b>bổ sung</b> ("còn có thể bị…") → <b>không phân loại</b>.</p>
-<p><b>Tội danh</b> = tên gọi của một hành vi phạm tội. Lưu ý: một điều luật có thể ① 1 tội danh – 1 loại tội; ② nhiều tội danh – 1 loại tội; ③ 1 tội danh – <b>nhiều loại tội</b> (mỗi khoản một loại); ④ nhiều tội danh – nhiều loại tội. VD Đ128 (vô ý làm chết người): k1 max 5 năm → nghiêm trọng; k2 max 10 năm → rất nghiêm trọng.</p>
+<p><b>Tội danh</b> = tên gọi của một hành vi phạm tội. Lưu ý: một điều luật có thể ① 1 tội danh – 1 loại tội; ② nhiều tội danh – 1 loại tội; ③ 1 tội danh – <b>nhiều loại tội</b> (mỗi khoản một loại); ④ nhiều tội danh – nhiều loại tội. VD Đ128 (vô ý làm chết người): k1 max 5 năm → nghiêm trọng; k2 max 10 năm → rất nghiêm trọng. Bài tập slide 36, Đ110 (gián điệp): k1 tù 12–20 năm, chung thân, tử hình → <b>đặc biệt nghiêm trọng</b>; k2 tù 5–15 năm → <b>rất nghiêm trọng</b>.</p>
 <h4 style="margin-top:22px">🗺️ Mẹo 3 bước: khoản này phân loại được không?</h4>
 <div class="svgwrap"><svg class="fc" viewBox="0 0 820 390" role="img" aria-label="Sơ đồ phân loại một khoản">
 <defs>
@@ -1261,6 +1262,7 @@ c4: `
 <tr><td><b>Cá nhân</b></td><td>Cảnh cáo; phạt tiền*; cải tạo không giam giữ; trục xuất*; tù có thời hạn; tù chung thân; tử hình</td><td>Cấm đảm nhiệm chức vụ, cấm hành nghề/làm công việc nhất định (1–5 năm); cấm cư trú (1–5 năm); quản chế (1–5 năm); tước một số quyền công dân; tịch thu tài sản; phạt tiền*; trục xuất*</td></tr>
 <tr><td><b>Pháp nhân thương mại</b></td><td>Phạt tiền; <b>đình chỉ hoạt động có thời hạn</b>; <b>đình chỉ hoạt động vĩnh viễn</b></td><td>Cấm kinh doanh, cấm hoạt động trong một số lĩnh vực; cấm huy động vốn; phạt tiền (khi không là HP chính)</td></tr></table>
 <p class="tip">(*) <b>Phạt tiền, trục xuất</b> vừa là hình phạt chính vừa là bổ sung. Hình phạt bổ sung khác (trừ phạt tiền, trục xuất) có mức <b>tối thiểu 1 năm, tối đa 5 năm</b>.</p>
+<p class="tip"><b>Hình phạt chính của pháp nhân thương mại</b> (slide 84–86): <b>Phạt tiền</b> (Đ77) – chính hoặc bổ sung, không thấp hơn <b>50 triệu</b>. <b>Đình chỉ hoạt động có thời hạn</b> (Đ78) – <b>6 tháng đến 3 năm</b>, khi hậu quả <b>còn khắc phục được</b>. <b>Đình chỉ hoạt động vĩnh viễn</b> (Đ79) – khi gây thiệt hại tính mạng nhiều người, sự cố môi trường, ảnh hưởng xấu ANTT mà <b>không khắc phục được</b>; pháp nhân <b>lập ra chỉ để phạm tội</b> → đình chỉ vĩnh viễn <b>toàn bộ</b> hoạt động.</p>
 <table><tr><th>Hình phạt</th><th>Điểm cần nhớ</th></tr>
 <tr><td>Cảnh cáo</td><td>Tội <b>ít nghiêm trọng</b>, có nhiều tình tiết giảm nhẹ nhưng chưa đến mức miễn hình phạt</td></tr>
 <tr><td>Phạt tiền</td><td>Là HP chính với tội ít NT, NT; tội rất NT xâm phạm trật tự quản lý kinh tế, môi trường, trật tự – an toàn công cộng… Là HP bổ sung với tội tham nhũng, ma túy… Mức thấp nhất <b>1.000.000 đồng</b>. Pháp nhân: thấp nhất <b>50.000.000 đồng</b>.</td></tr>
@@ -1285,6 +1287,14 @@ c4: `
 
 <h3>11. ⭐ Tổng hợp hình phạt</h3>
 <p><b>Phạm nhiều tội (Đ55)</b> = phạm nhiều tội khác nhau, chưa hết thời hiệu, chưa bị kết án lần nào, nay bị xét xử <b>cùng một lần</b>. <b>Nhiều bản án (Đ56)</b> = đang chấp hành một bản án lại bị xét xử về tội khác, hoặc cùng lúc có nhiều bản án có hiệu lực.</p>
+<table><tr><th>Tình huống (slide 99–110, CV 233/TANDTC-PC 2019)</th><th>Xử mấy tội?</th></tr>
+<tr><td><b>1 hành vi</b> thỏa nhiều cấu thành. VD đốt xe ô tô của Công ty B để gây hoảng sợ trong công chúng → vừa khủng bố (Đ299) vừa hủy hoại tài sản (Đ178)</td><td><b>1 tội – tội nặng hơn</b> (khủng bố)</td></tr>
+<tr><td><b>Chuỗi hành vi</b> liên tục, hành vi trước là tiền đề cho hành vi sau, mỗi hành vi đủ cấu thành. VD dùng súng K54 bắn chết B → sử dụng trái phép vũ khí quân dụng (Đ304) + giết người (Đ123). VD tổng giám đốc tham ô 50 tỷ rồi đầu tư bất động sản → tham ô (Đ353) + rửa tiền (Đ324)</td><td><b>Nhiều tội</b></td></tr>
+<tr><td><b>Giết người để cướp tài sản</b> (slide 103, 107)</td><td><b>2 tội</b>: giết người + cướp tài sản</td></tr>
+<tr><td>Nhiều hành vi <b>không liên quan</b> nhau. VD trộm cắp tài sản, sau đó cướp tài sản</td><td><b>2 tội</b>: trộm cắp + cướp</td></tr>
+<tr><td>Hành vi trước chỉ là <b>một bộ phận</b>, cùng đối tượng tác động (vướng mắc, slide 108–110). VD vận chuyển, tàng trữ để mua bán ma túy; đe dọa giết người để cướp; hủy hoại tài sản khi trộm</td><td><b>1 tội bao quát</b>: mua bán ma túy / cướp / trộm cắp</td></tr>
+<tr><td>Hành vi thỏa cấu thành cơ bản của tội này và cấu thành tăng nặng/giảm nhẹ của tội khác. VD giết người do vượt quá phòng vệ chính đáng; buôn bán hàng cấm qua biên giới</td><td><b>1 tội</b> theo cấu thành tăng nặng/giảm nhẹ (Đ126, không phải Đ123)</td></tr>
+<tr><td>Làm giả giấy tờ (tội đã hoàn thành) rồi dùng để lừa đảo: khác khách thể, phân định được ý thức từng hành vi</td><td><b>2 tội</b></td></tr></table>
 <table><tr><th>Quy tắc Đ55</th><th>Cách tổng hợp</th></tr>
 <tr><td>HP chính <b>cùng loại</b></td><td>Cộng lại: CTKGG ≤ <b>3 năm</b>; tù có thời hạn ≤ <b>30 năm</b>; phạt tiền cộng, không giới hạn</td></tr>
 <tr><td>HP chính <b>khác loại</b> (CTKGG + tù)</td><td>Đổi <b>3 ngày CTKGG = 1 ngày tù</b>, cộng lại, ≤ 30 năm; trừ thời gian tạm giữ, tạm giam</td></tr>
@@ -1299,7 +1309,7 @@ c4: `
 <div class="fstep"><b>E. Đang hưởng án treo mà bị xét xử tội CŨ</b> (làm <b>trước</b> khi được hưởng án treo, slide 131, Điều 7 NQ 02/2018/NQ-HĐTP): <b>KHÔNG tổng hợp</b> → <b>chấp hành đồng thời 2 bản án</b>.<br>VD câu 206 → "Chấp hành đồng thời 2 bản án"; câu 234 → "Không tổng hợp hình phạt của Y và bản án treo của X". Bẫy: cộng như trường hợp D (3n5t, 5 năm).</div></div>
 
 <h3>12. Án treo</h3>
-<p><b>Án treo</b> = biện pháp <b>miễn chấp hành hình phạt tù có điều kiện</b>, áp dụng với người bị phạt tù <b>không quá 3 năm</b>, căn cứ nhân thân và tình tiết giảm nhẹ, xét thấy không cần bắt chấp hành hình phạt tù.</p>
+<p><b>Án treo</b> <b>không phải là hình phạt</b> (slide 133), mà là biện pháp <b>miễn chấp hành hình phạt tù có điều kiện</b>, áp dụng với người bị phạt tù <b>không quá 3 năm</b>, căn cứ nhân thân và tình tiết giảm nhẹ, xét thấy không cần bắt chấp hành hình phạt tù.</p>
 <p><b>Điều kiện được hưởng án treo</b> (đủ cả 5):</p>
 <ol class="steps"><li>Bị xử phạt tù <b>không quá 03 năm</b>.</li>
 <li><b>Nhân thân tốt</b>: ngoài lần phạm tội này luôn chấp hành chính sách, pháp luật, làm đủ nghĩa vụ công dân (một số trường hợp đã có án tích được xóa, đã bị xử lý hành chính/kỷ luật quá thời hạn… vẫn có thể được xem xét).</li>
