@@ -912,9 +912,37 @@ c3: `
 <tr><td>a) <b>Toàn bộ nội dung</b> vi phạm pháp luật; b) người giao kết <b>không đúng thẩm quyền</b> hoặc vi phạm nguyên tắc tự nguyện, bình đẳng, thiện chí, hợp tác, trung thực; c) công việc giao kết là việc <b>pháp luật cấm</b></td><td>Nội dung <b>phần đó</b> vi phạm pháp luật nhưng không ảnh hưởng phần còn lại. VD HĐ ghi lương thấp hơn lương tối thiểu vùng → chỉ điều khoản lương vô hiệu</td></tr></table>
 <p><b>Hậu quả</b>: vô hiệu từng phần → quyền lợi giải quyết theo <b>thỏa ước lao động tập thể</b> (không có thì theo pháp luật), hai bên sửa phần vô hiệu. Vô hiệu toàn bộ → quyền lợi NLĐ giải quyết theo pháp luật; nếu do <b>ký sai thẩm quyền</b> thì hai bên <b>ký lại</b>.</p>
 
+<div class="card"><h4>Ví dụ HĐLĐ vô hiệu</h4>
+<p>"Vô hiệu" = HĐ <b>không có giá trị pháp lý</b>. Chỉ <b>Tòa án</b> có quyền tuyên HĐLĐ vô hiệu (Đ50).</p>
+<table><tr><th>Vô hiệu TOÀN BỘ – lý do</th><th>Ví dụ</th></tr>
+<tr><td>a) <b>Toàn bộ nội dung</b> trái luật</td><td>HĐ ghi: làm 14 giờ/ngày, không ngày nghỉ, lương 2 triệu, không bảo hiểm, nghỉ việc thì mất hết lương – không điều khoản nào hợp pháp</td></tr>
+<tr><td>b) Người ký <b>sai thẩm quyền</b></td><td><b>Trưởng phòng</b> kinh doanh tự ký HĐ tuyển người, <b>không được giám đốc ủy quyền</b></td></tr>
+<tr><td>b) Vi phạm <b>nguyên tắc giao kết</b> (tự nguyện, trung thực…)</td><td>Công ty <b>giữ hộ chiếu</b> của NLĐ, <b>ép</b> ký HĐ</td></tr>
+<tr><td>c) Công việc <b>bị pháp luật cấm</b></td><td>Thuê người làm <b>đòi nợ thuê</b> (bị cấm kinh doanh từ 2021), canh vườn trồng cần sa, buôn hàng cấm</td></tr></table>
+<table><tr><th>Vô hiệu TỪNG PHẦN – điều khoản sai</th><th>Kết quả</th></tr>
+<tr><td>Lương <b>thấp hơn lương tối thiểu vùng</b></td><td>Chỉ điều khoản lương vô hiệu, HĐ vẫn còn</td></tr>
+<tr><td>"Lao động nữ <b>không được mang thai</b> trong 2 năm đầu"</td><td>Điều khoản này vô hiệu (trái luật bảo vệ lao động nữ)</td></tr>
+<tr><td>"<b>Không đóng BHXH</b>, công ty cộng thẳng tiền bảo hiểm vào lương"</td><td>Điều khoản này vô hiệu, công ty vẫn phải đóng BHXH</td></tr></table>
+<table><tr><th>Hậu quả</th><th>Ví dụ</th></tr>
+<tr><td><b>Từng phần</b> (Đ51): quyền lợi theo <b>thỏa ước</b> trước, không có thỏa ước thì <b>theo pháp luật</b>; hai bên <b>sửa</b> điều khoản sai</td><td>HĐ ghi lương 4 triệu (dưới mức tối thiểu); thỏa ước công ty quy định lương bậc thấp nhất 6 triệu → NLĐ được <b>6 triệu</b> và được trả bù chênh lệch</td></tr>
+<tr><td><b>Toàn bộ</b>: quyền lợi của NLĐ trong thời gian <b>đã làm</b> giải quyết <b>theo pháp luật</b>; vô hiệu do <b>ký sai thẩm quyền</b> → hai bên <b>ký lại</b></td><td>HĐ do trưởng phòng ký sai → giám đốc ký lại. NLĐ <b>vẫn được trả lương</b> những ngày đã làm</td></tr></table>
+<p class="tip">Ý chính: dù HĐ vô hiệu, <b>NLĐ không bị thiệt</b> những gì đã làm. Bẫy: "HĐ có một điều khoản trái luật thì <b>toàn bộ</b> HĐ vô hiệu" → sai (vô hiệu từng phần). "HĐ vô hiệu thì NLĐ không được trả lương những ngày đã làm" → sai.</p></div>
+
 <h3>8. Đối thoại, thương lượng tập thể, thỏa ước</h3>
 <table><tr><th>Đối thoại tại nơi làm việc</th><th>Thương lượng tập thể</th><th>Thỏa ước lao động tập thể</th></tr>
 <tr><td>Trao đổi <b>trực tiếp</b> giữa NLĐ và NSDLĐ (hoặc đại diện tập thể lao động với NSDLĐ), bảo đảm quy chế dân chủ ở cơ sở (Đ63)</td><td><b>Đàm phán, thỏa thuận</b> giữa tổ chức đại diện NLĐ với NSDLĐ (hoặc tổ chức đại diện NSDLĐ) để xác lập điều kiện lao động, xây dựng quan hệ lao động hài hòa, ổn định</td><td><b>Văn bản</b> thỏa thuận giữa tập thể lao động và NSDLĐ về điều kiện lao động – <b>kết quả</b> của thương lượng tập thể</td></tr></table>
+
+<div class="card"><h4>Ví dụ: nói chuyện → mặc cả → ký kết</h4>
+<p>Ba thứ này là <b>3 bậc</b> của cùng một quá trình. Ví dụ chung: Công ty May Sài Gòn có 500 công nhân, có <b>công đoàn cơ sở</b>.</p>
+<table><tr><th>① Đối thoại</th><th>② Thương lượng tập thể</th><th>③ Thỏa ước lao động tập thể</th></tr>
+<tr><td><b>Trao đổi, lắng nghe</b>, chưa cần ra quyết định. Họp định kỳ (<b>ít nhất 1 lần/năm</b>): công nhân phản ánh xưởng nóng, căng tin dở; giám đốc báo cáo tình hình kinh doanh</td><td><b>Đàm phán, mặc cả</b>: công đoàn đề nghị <b>tăng lương 8%</b>, thưởng Tết 1 tháng, có xe đưa đón; công ty trả giá 5%, hai bên chốt <b>6%</b></td><td><b>Ký văn bản</b>: "Lương tăng 6%, thưởng Tết 1 tháng lương, có xe đưa đón" – áp dụng cho <b>toàn bộ</b> công nhân, kể cả người <b>vào làm sau</b></td></tr></table>
+<h4>Thỏa ước nằm ở đâu? 3 tầng</h4>
+<table><tr><th>Tầng</th><th>Vai trò</th><th>Ví dụ</th></tr>
+<tr><td><b>Pháp luật</b></td><td><b>Sàn</b> tối thiểu</td><td>Thưởng Tết <b>không bắt buộc</b></td></tr>
+<tr><td><b>Thỏa ước</b></td><td>Phải <b>có lợi hơn hoặc bằng</b> luật</td><td>Thưởng Tết <b>1 tháng lương</b></td></tr>
+<tr><td><b>HĐLĐ</b></td><td>Phải <b>có lợi hơn hoặc bằng</b> thỏa ước</td><td>Chị Lan thỏa thuận thưởng <b>1,5 tháng</b> ✅</td></tr></table>
+<p>HĐ của chị Lan ghi "<b>không có thưởng Tết</b>" (thấp hơn thỏa ước) → chị <b>vẫn được thưởng 1 tháng</b> theo thỏa ước. Đây cũng là lý do HĐ vô hiệu từng phần thì quyền lợi giải quyết "<b>theo thỏa ước trước, rồi mới theo luật</b>" (mục 7).</p>
+<p class="tip">Bẫy: "Thỏa ước là thỏa thuận giữa <b>từng NLĐ</b> với công ty" → sai (đó là HĐLĐ; thỏa ước là của <b>tập thể</b>). "Thỏa ước được quy định quyền lợi <b>thấp hơn</b> pháp luật" → sai.</p></div>
 
 <h3>9. Tiền lương, thời giờ làm việc – nghỉ ngơi</h3>
 <p><b>Tiền lương</b>: nguyên tắc trả lương; lương làm thêm giờ, làm ban đêm. <b>Tiền thưởng</b>: căn cứ kết quả sản xuất kinh doanh hằng năm và mức độ hoàn thành công việc của NLĐ.</p>
