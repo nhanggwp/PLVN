@@ -176,7 +176,58 @@ c1: `
 <tr><td>Kỷ luật</td><td>Vi phạm nội quy, kỷ luật lao động, công vụ</td><td>Công nhân đi trễ nhiều lần, viên chức vi phạm quy chế</td><td>Kỷ luật – khiển trách, cảnh cáo, cách chức, sa thải</td></tr></table>
 <p class="tip">Bẫy: ① có hành vi trái pháp luật <b class="key">chưa chắc</b> là vi phạm pháp luật (thiếu lỗi hoặc thiếu năng lực hành vi → không vi phạm). ② Một hành vi có thể chịu <b>nhiều loại trách nhiệm</b> cùng lúc: say rượu gây tai nạn chết người → <b>hình sự</b> (phạt tù) + <b>dân sự</b> (bồi thường cho gia đình nạn nhân). ③ Trách nhiệm pháp lý chỉ áp dụng khi <b>có vi phạm pháp luật</b> – vi phạm là cơ sở, trách nhiệm là hậu quả.</p>
 <p><b>Trách nhiệm pháp lý</b> = Nhà nước bằng <b class="key">ý chí đơn phương</b> buộc chủ thể vi phạm gánh chịu hậu quả bất lợi, biện pháp cưỡng chế quy định ở bộ phận <b>chế tài</b>. <b>4 loại</b>: hình sự, hành chính, dân sự, kỷ luật.</p>
-<p class="tip">Chuỗi để nhớ: <b>QPPL</b> (giả định – quy định – chế tài) → <b>QHPL</b> phát sinh khi có <b>sự kiện pháp lý</b> → làm đúng = <b>thực hiện PL</b>; làm sai = <b>vi phạm PL</b> → bị áp <b>chế tài</b> = <b>trách nhiệm pháp lý</b>.</p>`,
+<p class="tip">Chuỗi để nhớ: <b>QPPL</b> (giả định – quy định – chế tài) → <b>QHPL</b> phát sinh khi có <b>sự kiện pháp lý</b> → làm đúng = <b>thực hiện PL</b>; làm sai = <b>vi phạm PL</b> → bị áp <b>chế tài</b> = <b>trách nhiệm pháp lý</b>.</p>
+
+<h3>10. 📕 Nội dung quan trọng trong giáo trình (note chưa có)</h3>
+<p class="tip">Phần này lấy từ <b>giáo trình Pháp luật đại cương (ĐH SPKT TP.HCM)</b>, <b>không có trong slide</b> và ngân hàng đề. Đọc sau cùng, khi đã thuộc các mục trên. Chỗ nào giáo trình khác slide thì <b>làm bài theo slide</b>.</p>
+<h4>Chức năng của Nhà nước (chi tiết đối nội, đối ngoại)</h4>
+<p>Chức năng NN = những <b>mặt hoạt động chủ yếu</b> của NN để thực hiện nhiệm vụ. Đối nội và đối ngoại gắn bó với nhau, trong đó <b>đối ngoại xuất phát từ tình hình đối nội</b>.</p>
+<table><tr><th>Nhóm</th><th>Gồm</th></tr>
+<tr><td><b class="key">Đối nội (3 nhóm)</b></td><td>① tổ chức, quản lý <b>kinh tế</b>; ② quản lý <b>văn hóa, giáo dục, khoa học, y tế, việc làm</b>; ③ giữ <b>an ninh chính trị, trật tự an toàn xã hội</b>, bảo vệ quyền tự do, dân chủ</td></tr>
+<tr><td><b class="key">Đối ngoại (2 nhóm)</b></td><td>① <b>bảo vệ Tổ quốc</b>; ② <b>mở rộng hợp tác</b> với các nước, tổ chức quốc tế</td></tr></table>
+<p class="tip">Bẫy: "bảo vệ Tổ quốc, phòng thủ đất nước" là <b>đối ngoại</b>; "trấn áp chống đối, giữ trật tự trong nước" là <b>đối nội</b>. Chức năng của <b>NN</b> (cả bộ máy) khác chức năng của <b>một cơ quan NN</b> (việc riêng của cơ quan đó).</p>
+<h4>Kiểu nhà nước</h4>
+<p>Kiểu NN = các đặc trưng cơ bản của NN trong một <b>hình thái kinh tế – xã hội</b>. Có <b class="key">4 kiểu</b>: chủ nô → phong kiến → tư sản → xã hội chủ nghĩa. Kiểu mới thay kiểu cũ qua <b>cách mạng xã hội</b>; kiểu sau tiến bộ hơn kiểu trước. Công xã nguyên thủy <b>chưa có NN</b> nên không có kiểu NN.</p>
+<h4>Hình thức nhà nước = chính thể + cấu trúc + chế độ chính trị</h4>
+<table><tr><th>Yếu tố</th><th>Trả lời câu hỏi</th><th>Các dạng</th></tr>
+<tr><td><b>Hình thức chính thể</b></td><td>Quyền lực cao nhất được lập ra thế nào, nằm trong tay ai?</td><td><b>Quân chủ</b> (vua, truyền ngôi) / <b>cộng hòa</b> (cơ quan do bầu, có nhiệm kỳ)</td></tr>
+<tr><td><b>Hình thức cấu trúc</b></td><td>Lãnh thổ chia thế nào, trung ương – địa phương quan hệ ra sao?</td><td><b>Đơn nhất</b> (1 hệ thống pháp luật, 1 hệ thống cơ quan: VN, Pháp, Nhật) / <b>liên bang</b> (2 hệ thống, liên bang và bang: Mỹ, Đức, Nga)</td></tr>
+<tr><td><b>Chế độ chính trị</b></td><td>Dùng phương pháp nào để cai trị?</td><td><b>Dân chủ</b> / <b>phản dân chủ</b></td></tr></table>
+<table><tr><th>Chính thể</th><th>Đặc điểm</th><th>Ví dụ</th></tr>
+<tr><td>Quân chủ <b>tuyệt đối</b></td><td>Vua có quyền lực vô hạn</td><td>Ả Rập Xê Út, Brunei, Oman, Vatican</td></tr>
+<tr><td>Quân chủ <b>hạn chế</b> (lập hiến)</td><td><b>Nhị nguyên</b>: vua giữ hành pháp, nghị viện giữ lập pháp. <b>Đại nghị</b>: vua chỉ tượng trưng</td><td>Đại nghị: Anh, Nhật, Thụy Điển, Đan Mạch</td></tr>
+<tr><td>Cộng hòa <b>quý tộc</b></td><td>Cơ quan đại diện do giới quý tộc bầu</td><td>Thời chủ nô, phong kiến</td></tr>
+<tr><td>Cộng hòa <b>dân chủ</b></td><td>Cơ quan đại diện do nhân dân bầu. Ở các nước tư sản có 3 biến thể: <b>tổng thống</b> (tổng thống đứng đầu cả NN lẫn chính phủ), <b>đại nghị</b> (chính phủ chịu trách nhiệm trước nghị viện), <b>lưỡng tính</b> (kết hợp cả hai)</td><td>Tổng thống: Mỹ. Đại nghị: Đức, Ý. Lưỡng tính: Pháp</td></tr></table>
+<p class="tip"><b class="key">Việt Nam: kiểu NN xã hội chủ nghĩa, chính thể cộng hòa dân chủ, cấu trúc đơn nhất.</b> Bẫy: "nước có vua là quân chủ tuyệt đối" → sai (Anh, Nhật có vua nhưng là quân chủ đại nghị).</p>
+<h4>Nhà nước trong hệ thống chính trị</h4>
+<p>NN ở vị trí <b>trung tâm</b>, có vai trò quyết định; Đảng là lực lượng <b>lãnh đạo</b>. Đừng đảo hai ý này. Đặc điểm hệ thống chính trị VN: tính <b>dân tộc</b>, tính <b>nhân dân</b>, tính <b>nhất nguyên chính trị</b> (chỉ một đảng lãnh đạo).</p>
+<h4>Bản chất, vai trò của pháp luật</h4>
+<p><b>3 con đường hình thành pháp luật</b>: ① NN <b>thừa nhận</b> tập quán, đạo đức có sẵn; ② NN <b>đặt ra</b> quy phạm mới; ③ NN thừa nhận, thỏa thuận quy định của <b>pháp luật quốc tế</b>.</p>
+<p><b>Bản chất</b>: <b>tính giai cấp</b> (ý chí của giai cấp cầm quyền được nâng lên thành luật) + <b>tính xã hội</b> (bảo vệ lợi ích chung: quyền con người, an toàn giao thông, môi trường).</p>
+<p><b class="key">4 vai trò của pháp luật</b>: ① quản lý, điều tiết <b>kinh tế</b>; ② cơ sở để tổ chức, hoạt động và <b>giám sát bộ máy NN</b>; ③ giữ <b>an ninh, trật tự</b>; ④ tạo điều kiện cho <b>ngoại giao, hợp tác quốc tế</b>.</p>
+<p><b>Chức năng của pháp luật</b> <i>(không có trong slide lẫn giáo trình này, ghi thêm để phân biệt)</i>: <b>điều chỉnh</b> (đặt khuôn khổ cho phép, bắt buộc, cấm) – <b>bảo vệ</b> (có xâm phạm thì áp chế tài) – <b>giáo dục</b> (tác động ý thức để người ta tự xử sự đúng).</p>
+<p class="tip">Giáo trình ghi <b>4 thuộc tính</b>: quyền lực NN, quy phạm phổ biến, tính hệ thống, xác định về hình thức. Slide dạy <b>3 thuộc tính</b> (mục 4) → <b>làm theo slide</b>.</p>
+<h4>Quy định dứt khoát và tùy nghi</h4>
+<p>Bộ phận quy định có 2 kiểu: <b>dứt khoát</b> (chỉ một cách xử sự: "phải đội mũ bảo hiểm") và <b>tùy nghi</b> (được chọn: "vợ chồng có quyền nhập hoặc không nhập tài sản riêng vào tài sản chung").</p>
+<h4>⭐ 3 thành phần của quan hệ pháp luật</h4>
+<table><tr><th>Thành phần</th><th>Là gì</th><th>VD: An mua laptop của cửa hàng</th></tr>
+<tr><td><b>Chủ thể</b></td><td>Cá nhân, tổ chức tham gia</td><td>An và cửa hàng</td></tr>
+<tr><td><b>Nội dung</b></td><td><b>Quyền và nghĩa vụ</b> pháp lý của các bên</td><td>An phải trả tiền, được nhận máy; cửa hàng ngược lại</td></tr>
+<tr><td><b>Khách thể</b></td><td><b>Lợi ích</b> vật chất, tinh thần mà các bên hướng tới</td><td>Quyền sở hữu chiếc laptop, khoản tiền</td></tr></table>
+<p>Quyền chủ thể gồm 3 khả năng: tự xử sự trong khuôn khổ luật; yêu cầu người khác <b>chấm dứt cản trở</b>; yêu cầu <b>NN bảo vệ</b>.</p>
+<p class="tip">Bẫy: khách thể của <b>quan hệ pháp luật</b> là lợi ích các bên hướng tới; khách thể của <b>vi phạm pháp luật</b> là quan hệ xã hội bị xâm hại.</p>
+<h4>⭐ 4 hình thức thực hiện pháp luật</h4>
+<table><tr><th>Hình thức</th><th>Cách làm</th><th>Loại quy phạm</th><th>Ví dụ</th></tr>
+<tr><td><b class="key">Tuân thủ</b></td><td><b>Kiềm chế, không làm</b> điều cấm</td><td>Cấm</td><td>Không vượt đèn đỏ</td></tr>
+<tr><td><b class="key">Thi hành</b> (chấp hành)</td><td><b>Chủ động làm</b> nghĩa vụ</td><td>Bắt buộc</td><td>Nộp thuế, đi nghĩa vụ quân sự</td></tr>
+<tr><td><b class="key">Sử dụng</b></td><td>Thực hiện <b>quyền</b>, làm hay không tùy mình</td><td>Cho phép</td><td>Đăng ký dự thi đại học, lập di chúc</td></tr>
+<tr><td><b class="key">Áp dụng</b></td><td><b>Cơ quan, người có thẩm quyền</b> ra quyết định cho trường hợp cụ thể</td><td>Mọi loại</td><td>CSGT ra quyết định phạt, UBND cấp giấy khai sinh, Tòa ra bản án</td></tr></table>
+<p class="tip">Mẹo: <b>không làm</b> → tuân thủ; <b>phải làm</b> → thi hành; <b>được làm</b> → sử dụng; <b>NN làm</b> → áp dụng. Ba hình thức đầu thì ai cũng thực hiện được, chỉ áp dụng mới cần <b>thẩm quyền</b>.</p>
+<p><b>Khi nào cần áp dụng pháp luật?</b> ① quyền, nghĩa vụ không tự phát sinh nếu thiếu NN (đăng ký kết hôn); ② có <b>tranh chấp</b> mà các bên không tự giải quyết được; ③ <b>truy cứu trách nhiệm</b> người vi phạm; ④ <b>cưỡng chế vì lợi ích chung</b> dù không ai vi phạm (thu hồi đất, bắt buộc chữa bệnh); ⑤ <b>khen thưởng</b>; ⑥ kiểm tra, giám sát; ⑦ <b>xác nhận</b> sự kiện thực tế (công chứng).</p>
+<h4>Pháp chế</h4>
+<p><b>Pháp chế</b> = đòi hỏi mọi tổ chức, cá nhân phải tôn trọng và thực hiện pháp luật <b>nghiêm chỉnh, triệt để</b>. <b>Pháp luật</b> là các quy tắc; <b>pháp chế</b> là việc các quy tắc đó được làm đúng trong thực tế.</p>
+<p><b class="key">4 yêu cầu của pháp chế</b>: ① tôn trọng <b>tính tối cao của Hiến pháp</b>; ② pháp luật được ban hành, nhận thức, thực hiện <b>thống nhất</b> cả nước; ③ <b>mọi</b> tổ chức, cá nhân đều phải tuân theo, kể cả cơ quan NN; ④ các cơ quan xây dựng, thi hành, bảo vệ pháp luật phải <b>chủ động, hiệu quả</b>.</p>
+<p class="tip"><b>Chỗ giáo trình đã cũ, đừng học theo:</b> ghi Chính phủ ban hành "Quyết định, Chỉ thị" → nay là <b>Nghị định, nghị quyết</b> (mục 6). Giáo trình kể thêm trách nhiệm vật chất, trách nhiệm hiến pháp, trách nhiệm quốc gia; slide dạy <b>4 loại</b> TNPL.</p>`,
 
 c2: `
 <h2>Chương 2 · Pháp luật dân sự</h2>
@@ -713,7 +764,34 @@ c2: `
 
 <h3>10. Tố tụng dân sự</h3>
 <p><b class="key">2 cấp xét xử</b>: sơ thẩm, phúc thẩm. Giám đốc thẩm, tái thẩm = thủ tục đặc biệt, không phải cấp xét xử.</p>
-<p>HĐXX sơ thẩm: 1 TP + 2 HTND (đặc biệt 2 TP + 3 HTND). Phúc thẩm: <b class="key">3 Thẩm phán</b>. Rút gọn: 1 TP.</p>`,
+<p>HĐXX sơ thẩm: 1 TP + 2 HTND (đặc biệt 2 TP + 3 HTND). Phúc thẩm: <b class="key">3 Thẩm phán</b>. Rút gọn: 1 TP.</p>
+
+<h3>11. 📕 Nội dung quan trọng trong giáo trình (note chưa có)</h3>
+<p class="tip">Phần này lấy từ <b>giáo trình Pháp luật đại cương (ĐH SPKT TP.HCM)</b>, <b>không có trong slide</b> và ngân hàng đề. Đọc sau cùng, khi đã thuộc các mục trên. Phần dân sự của giáo trình phần lớn đã có ở trên, chỉ còn các ý sau.</p>
+<h4>2 loại quan hệ nhân thân</h4>
+<table><tr><th>Không gắn với tài sản</th><th>Gắn với tài sản</th></tr>
+<tr><td>Họ tên, danh dự, nhân phẩm, uy tín, hình ảnh</td><td>Có thể làm phát sinh lợi ích tài sản. VD quyền tác giả: đứng tên tác phẩm (nhân thân) rồi nhận nhuận bút (tài sản)</td></tr></table>
+<p><b>Quan hệ sở hữu</b> là quan hệ <b>giữa người với người</b> về tài sản, không phải giữa người với tài sản.</p>
+<h4>Diện thừa kế và hàng thừa kế</h4>
+<p><b>Diện thừa kế</b> = phạm vi người <b>có thể</b> được hưởng theo pháp luật, dựa trên <b class="key">3 quan hệ: hôn nhân, huyết thống, nuôi dưỡng</b>. <b>Hàng thừa kế</b> = <b>thứ tự</b> hưởng trong diện đó (hàng 1 → 2 → 3).</p>
+<h4>Trách nhiệm do vi phạm hợp đồng</h4>
+<table><tr><th>Hậu quả</th><th>Lưu ý</th></tr>
+<tr><td><b>Tiếp tục thực hiện</b></td><td>Giao thiếu thì giao đủ; giao sai chất lượng, chủng loại thì bên kia được từ chối nhận, đòi sửa, giảm giá</td></tr>
+<tr><td><b>Bồi thường thiệt hại</b></td><td>Cần: có thiệt hại thực tế, có vi phạm nghĩa vụ, có quan hệ nhân quả</td></tr>
+<tr><td><b>Phạt vi phạm</b> (Đ418)</td><td><b class="key">Chỉ phạt khi hợp đồng có thỏa thuận phạt.</b> Có thỏa thuận phạt mà không ghi "vừa phạt vừa bồi thường" → <b>chỉ chịu phạt</b></td></tr></table>
+<p><b>Không phải chịu trách nhiệm</b> (Đ351): do <b>sự kiện bất khả kháng</b>, hoặc <b>hoàn toàn do lỗi của bên có quyền</b>.</p>
+<h4>Nội dung hợp đồng thường có</h4>
+<p>Đối tượng; số lượng, chất lượng; giá, cách thanh toán; thời hạn, địa điểm, cách thực hiện; quyền, nghĩa vụ; trách nhiệm khi vi phạm; cách giải quyết tranh chấp.</p>
+<h4>Quyền sở hữu trí tuệ</h4>
+<p>Là quyền với <b>tài sản trí tuệ</b>, gồm cả <b>quyền nhân thân</b> và <b>quyền tài sản</b>. Có 3 nhóm:</p>
+<table><tr><th>Nhóm</th><th>Đối tượng</th><th>Quyền phát sinh khi</th></tr>
+<tr><td><b>Quyền tác giả</b> và quyền liên quan</td><td>Bài hát, sách, phần mềm; cuộc biểu diễn, bản ghi âm, ghi hình</td><td><b class="key">Tự động</b>, khi tác phẩm được sáng tạo và thể hiện ra; <b>không cần đăng ký</b></td></tr>
+<tr><td rowspan="3"><b>Quyền sở hữu công nghiệp</b></td><td>Sáng chế, kiểu dáng công nghiệp, thiết kế bố trí mạch, nhãn hiệu, chỉ dẫn địa lý</td><td>Được <b>cấp văn bằng bảo hộ</b> (phải đăng ký)</td></tr>
+<tr><td>Tên thương mại</td><td><b>Sử dụng hợp pháp</b> tên đó</td></tr>
+<tr><td>Bí mật kinh doanh</td><td>Có được hợp pháp và <b>giữ bí mật</b></td></tr>
+<tr><td><b>Quyền với giống cây trồng</b></td><td>Giống mới chọn tạo, phát hiện và phát triển</td><td>Được <b>cấp bằng bảo hộ</b></td></tr></table>
+<p>Xâm phạm quyền sở hữu trí tuệ có thể bị xử lý bằng biện pháp <b>dân sự, hành chính, hình sự</b>.</p>
+<p class="tip"><b>Chỗ giáo trình đã cũ, đừng học theo:</b> thời hiệu chia di sản 10 năm → nay <b>30 năm BĐS, 10 năm động sản</b>. "Di chúc chung của vợ chồng" → BLDS 2015 <b>không còn quy định</b>. "7 biện pháp bảo đảm" → nay <b>9 biện pháp</b> (mục 7). Bồi thường phải "có lỗi" → BLDS 2015 không bắt buộc bên bị thiệt hại chứng minh lỗi.</p>`,
 
 c3: `
 <h2>Chương 3 · Pháp luật lao động (BLLĐ 2019)</h2>
@@ -1117,6 +1195,43 @@ c3: `
 <h3>11. Bảo hiểm xã hội, tranh chấp lao động</h3>
 <table><tr><th>Bảo hiểm</th><th>Tranh chấp lao động</th></tr>
 <tr><td><b>BHXH bắt buộc</b>; <b>BHXH tự nguyện</b>; <b>bảo hiểm thất nghiệp</b></td><td><b>Cá nhân</b> (giữa NLĐ với NSDLĐ, VD tranh chấp về sa thải); <b>tập thể</b> (giữa tổ chức đại diện NLĐ với NSDLĐ, VD về thỏa ước, đình công)</td></tr></table>
+
+<h3>12. 📕 Nội dung quan trọng trong giáo trình (note chưa có)</h3>
+<p class="tip">Phần này lấy từ <b>giáo trình Pháp luật đại cương (ĐH SPKT TP.HCM)</b>, <b>không có trong slide</b> và ngân hàng đề. Đọc sau cùng, khi đã thuộc các mục trên. Giáo trình viết theo <b>BLLĐ 2012</b>, nên các con số dưới đây đã được đổi sang <b>luật hiện hành</b>.</p>
+<h4>Sự kiện pháp lý trong quan hệ lao động</h4>
+<table><tr><th>Làm quan hệ lao động…</th><th>Khi</th></tr>
+<tr><td><b>Phát sinh</b></td><td>Giao kết HĐLĐ</td></tr>
+<tr><td><b>Thay đổi</b></td><td>Đổi nội dung (lương, vị trí) hoặc đổi chủ thể (công ty sáp nhập)</td></tr>
+<tr><td><b>Chấm dứt</b></td><td>Do <b>hai bên</b> (hết hạn, thỏa thuận); do <b>một bên</b> (đơn phương); do <b>người thứ ba</b> (Tòa phạt tù); do <b>sự biến</b> (NLĐ chết)</td></tr></table>
+<h4>Tiền lương</h4>
+<p>Tiền lương = <b>mức lương</b> theo công việc, chức danh + <b>phụ cấp</b> + <b>các khoản bổ sung</b>. Mức lương <b>không thấp hơn lương tối thiểu</b>. Trả lương <b class="key">trực tiếp, đầy đủ, đúng hạn</b>; bình đẳng, không phân biệt giới tính với công việc có giá trị như nhau. Hình thức: theo <b>thời gian, sản phẩm, khoán</b>.</p>
+<table><tr><th>Làm thêm giờ, làm đêm (Đ98)</th><th>Ít nhất</th></tr>
+<tr><td>Thêm giờ ngày thường</td><td><b class="key">150%</b></td></tr>
+<tr><td>Thêm giờ ngày nghỉ hằng tuần</td><td><b class="key">200%</b></td></tr>
+<tr><td>Thêm giờ ngày lễ, tết, ngày nghỉ có lương</td><td><b class="key">300%</b>, chưa kể tiền lương của chính ngày đó (với người hưởng lương ngày)</td></tr>
+<tr><td>Làm ban đêm (22h – 6h)</td><td>Cộng thêm <b>30%</b></td></tr>
+<tr><td>Vừa thêm giờ vừa ban đêm</td><td>Cộng tiếp <b>20%</b></td></tr></table>
+<h4>Các ngày nghỉ hưởng nguyên lương</h4>
+<table><tr><th>Loại nghỉ</th><th>Số ngày</th></tr>
+<tr><td>Lễ, tết (Đ112)</td><td><b class="key">11 ngày</b>: Tết Dương lịch 1, Tết Âm lịch 5, Giỗ Tổ 1, 30/4 1, 1/5 1, Quốc khánh 2. Từ 1/7/2026 có thêm <b>Ngày Văn hóa Việt Nam 24/11</b> (Nghị quyết 28/2026/QH16)</td></tr>
+<tr><td>Hằng năm, làm đủ 12 tháng (Đ113)</td><td><b class="key">12 – 14 – 16 ngày</b>: bình thường – nặng nhọc, độc hại, chưa thành niên, khuyết tật – đặc biệt nặng nhọc, độc hại</td></tr>
+<tr><td>Việc riêng (Đ115)</td><td>Mình kết hôn <b>3</b>; con kết hôn <b>1</b>; cha mẹ (kể cả bên vợ/chồng), vợ/chồng, con chết <b>3</b></td></tr></table>
+<p class="tip">Bẫy: ông bà, anh chị em ruột chết; cha mẹ, anh chị em ruột kết hôn → nghỉ 1 ngày nhưng <b>không hưởng lương</b>.</p>
+<h4>Mức bồi thường thiệt hại tài sản (Đ129)</h4>
+<ul><li><b>Sơ suất</b>, thiệt hại không quá <b>10 tháng lương tối thiểu vùng</b> → bồi thường nhiều nhất <b class="key">3 tháng tiền lương</b>, trừ dần vào lương, mỗi tháng <b>không quá 30%</b>.</li>
+<li><b>Làm mất</b> tài sản, tiêu hao quá định mức → bồi thường một phần hoặc toàn bộ theo <b>thời giá thị trường</b>.</li>
+<li><b>Thiên tai, hỏa hoạn, dịch bệnh</b>… không khắc phục được → <b>không phải bồi thường</b>.</li></ul>
+<p class="tip">Trừ lương để <b>bồi thường</b> thiệt hại thì được. Trừ lương để <b>phạt</b> kỷ luật thì bị cấm (Đ127).</p>
+<h4>Các chế độ bảo hiểm (Luật BHXH 2024)</h4>
+<table><tr><th>Loại</th><th>Chế độ</th></tr>
+<tr><td><b>BHXH bắt buộc</b></td><td>Ốm đau; thai sản; hưu trí; tử tuất; tai nạn lao động, bệnh nghề nghiệp</td></tr>
+<tr><td><b>BHXH tự nguyện</b></td><td>Trợ cấp thai sản; hưu trí; tử tuất; tai nạn lao động. <b>Không có ốm đau</b></td></tr>
+<tr><td><b>Bảo hiểm thất nghiệp</b></td><td>Trợ cấp thất nghiệp; tư vấn, giới thiệu việc làm; hỗ trợ đào tạo, nâng cao kỹ năng nghề… (theo Luật Việc làm)</td></tr></table>
+<h4>Giải quyết tranh chấp lao động cá nhân</h4>
+<p>Các bên tự <b>thương lượng</b> → <b>hòa giải viên lao động</b> → <b>Hội đồng trọng tài lao động</b> (nếu hai bên cùng chọn) hoặc <b>Tòa án</b>.</p>
+<p>Thời hiệu tính từ ngày phát hiện vi phạm (Đ190): hòa giải <b class="key">6 tháng</b> – trọng tài <b class="key">9 tháng</b> – Tòa án <b class="key">1 năm</b>.</p>
+<p class="tip"><b>Được kiện thẳng ra Tòa, không cần hòa giải</b> (Đ188): tranh chấp về <b>sa thải, đơn phương chấm dứt HĐLĐ</b>; bồi thường, trợ cấp khi chấm dứt; người giúp việc gia đình; bảo hiểm…</p>
+<p class="tip"><b>Chỗ giáo trình đã cũ, đừng học theo:</b> 3 loại HĐLĐ (có mùa vụ dưới 12 tháng) → nay <b>2 loại</b>. Nói miệng khi HĐ dưới 3 tháng → nay <b>dưới 1 tháng</b>. Quốc khánh nghỉ 1 ngày → nay <b>2 ngày</b>. "Hội đồng hòa giải cơ sở" → <b>không còn</b>. NLĐ "từ đủ 15 tuổi, làm việc theo HĐLĐ" → định nghĩa 2019 đã bỏ (câu 201).</p>
 `,
 
 c4: `
@@ -1384,5 +1499,45 @@ c4: `
 <tr><td>Tạm đình chỉ chấp hành hình phạt tù (Đ68)</td><td>Người <b>đang</b> chấp hành được tạm ngừng trong một thời gian</td></tr>
 <tr><td>Xóa án tích (Đ69–73)</td><td>Công nhận người đã chấp hành xong bản án một thời gian nhất định, không phạm tội mới → coi như <b>chưa từng bị kết án</b></td></tr></table>
 <p>Đương nhiên xóa án tích sau khi chấp hành xong: <b>1 năm</b> (cảnh cáo, phạt tiền, CTKGG, án treo); <b>2 năm</b> (tù ≤ 5 năm); <b>3 năm</b> (tù 5–15 năm); <b>5 năm</b> (tù &gt; 15 năm, chung thân, tử hình đã được giảm).</p>
+
+<h3>14. 📕 Nội dung quan trọng trong giáo trình (note chưa có)</h3>
+<p class="tip">Phần này lấy từ <b>giáo trình Pháp luật đại cương (ĐH SPKT TP.HCM)</b>, <b>không có trong slide</b> và ngân hàng đề. Đọc sau cùng, khi đã thuộc các mục trên. Chỗ nào giáo trình khác slide thì <b>làm bài theo slide</b>.</p>
+<h4>4 nguyên tắc của luật hình sự</h4>
+<table><tr><th>Nguyên tắc</th><th>Thể hiện</th></tr>
+<tr><td><b>Pháp chế</b></td><td>Chỉ BLHS mới quy định hành vi nào là tội phạm</td></tr>
+<tr><td><b>Dân chủ</b></td><td>Mọi người bình đẳng, không phân biệt đối xử</td></tr>
+<tr><td><b>Nhân đạo</b></td><td>Chủ yếu để giáo dục, cải tạo: khoan hồng, miễn TNHS, án treo</td></tr>
+<tr><td><b>Kết hợp yêu nước với tinh thần quốc tế</b></td><td>Trừng trị cả tội phá hoại hòa bình, chống loài người, tội phạm chiến tranh</td></tr></table>
+<h4>Quan hệ giữa 4 dấu hiệu tội phạm</h4>
+<p><b class="key">Tính nguy hiểm cho xã hội là dấu hiệu quan trọng nhất</b>, quyết định các dấu hiệu khác. Mặt <b>nội dung</b>: nguy hiểm cho xã hội, có lỗi. Mặt <b>hình thức</b>: trái pháp luật hình sự, phải chịu hình phạt.</p>
+<h4>Đặc điểm của trách nhiệm hình sự</h4>
+<p>① Cơ sở là <b>cấu thành tội phạm</b>, không có tội phạm thì không có TNHS; ② là loại TNPL <b>nghiêm khắc nhất</b>; ③ người phạm tội phải <b>tự mình gánh chịu</b>, không ai chịu thay.</p>
+<h4>⭐ Phòng vệ chính đáng và tình thế cấp thiết</h4>
+<table><tr><th></th><th>Phòng vệ chính đáng (Đ22)</th><th>Tình thế cấp thiết (Đ23)</th></tr>
+<tr><td>Nguy hiểm đến từ</td><td><b>Người đang</b> có hành vi xâm phạm</td><td>Bất kỳ nguồn nào: cháy, lũ, xe mất thắng, thú dữ…</td></tr>
+<tr><td>Gây thiệt hại cho</td><td><b>Chính người tấn công</b></td><td>Thường là <b>người khác</b>, không phải người gây nguy hiểm</td></tr>
+<tr><td>Giới hạn</td><td>Chống trả <b class="key">một cách cần thiết</b></td><td><b>Không còn cách nào khác</b> và <b class="key">thiệt hại gây ra nhỏ hơn thiệt hại cần tránh</b></td></tr>
+<tr><td>Ví dụ</td><td>Bị kẻ cướp cầm dao đâm, vung gậy đánh trả làm hắn gãy tay</td><td>Phá cửa nhà hàng xóm để dập đám cháy đang lan</td></tr>
+<tr><td>Đúng giới hạn</td><td colspan="2"><b class="key">Không phải là tội phạm</b></td></tr>
+<tr><td>Vượt quá</td><td colspan="2"><b>Phải chịu TNHS</b>, nhưng là tình tiết <b>giảm nhẹ</b> (Đ51)</td></tr></table>
+<p class="tip">Bẫy: kẻ trộm <b>đã bỏ chạy</b>, không còn xâm phạm mà vẫn đuổi theo đánh → <b>không còn là phòng vệ</b>, vì hành vi xâm phạm phải <b>đang</b> diễn ra.</p>
+<h4>Mục đích của hình phạt</h4>
+<p>Không chỉ <b>trừng trị</b> mà còn <b>giáo dục</b> người phạm tội, <b>ngăn họ phạm tội mới</b>, và giáo dục <b>người khác</b> tôn trọng pháp luật. Hình phạt <b>chỉ do Tòa án</b> quyết định, và chỉ áp dụng với chính người, pháp nhân thương mại phạm tội.</p>
+<h4>5 căn cứ quyết định hình phạt</h4>
+<p>① quy định của <b>BLHS</b>; ② <b>tính chất, mức độ nguy hiểm</b> của hành vi; ③ <b>nhân thân</b> người phạm tội; ④ tình tiết <b>giảm nhẹ</b>; ⑤ tình tiết <b>tăng nặng</b>.</p>
+<h4>⭐ Thời hiệu thi hành bản án (Đ60)</h4>
+<p>Hết thời hạn này thì người bị kết án <b>không phải chấp hành</b> bản án nữa. Tính từ ngày bản án <b>có hiệu lực pháp luật</b>.</p>
+<table><tr><th>Hình phạt đã tuyên</th><th>Thời hiệu</th></tr>
+<tr><td>Phạt tiền, CTKGG, tù ≤ 3 năm; mọi bản án với pháp nhân thương mại</td><td><b class="key">5 năm</b></td></tr>
+<tr><td>Tù &gt; 3 – 15 năm</td><td><b class="key">10 năm</b></td></tr>
+<tr><td>Tù &gt; 15 – 30 năm</td><td><b class="key">15 năm</b></td></tr>
+<tr><td>Chung thân, tử hình</td><td><b class="key">20 năm</b></td></tr></table>
+<p>Phạm tội mới trong thời hạn → tính lại từ ngày phạm tội mới. Trốn và đã có quyết định truy nã → tính lại từ ngày ra trình diện hoặc bị bắt.</p>
+<table><tr><th></th><th>Thời hiệu <b>truy cứu TNHS</b> (Đ27)</th><th>Thời hiệu <b>thi hành bản án</b> (Đ60)</th></tr>
+<tr><td>Giai đoạn</td><td><b>Chưa</b> bị xử</td><td><b>Đã</b> có bản án</td></tr>
+<tr><td>Căn cứ</td><td><b>Loại tội</b> (max khung)</td><td><b>Hình phạt Tòa đã tuyên</b></td></tr>
+<tr><td>Tính từ</td><td>Ngày <b>phạm tội</b></td><td>Ngày <b>bản án có hiệu lực</b></td></tr></table>
+<p class="tip">Bẫy: cả hai đều là 5 – 10 – 15 – 20 năm nên rất dễ lẫn. VD tội trộm k1 Đ173 (max 3 năm), Tòa tuyên 2 năm → truy cứu 5 năm, thi hành 5 năm. Tội rất nghiêm trọng (max 15 năm) mà Tòa tuyên 3 năm → truy cứu <b>15 năm</b> nhưng thi hành chỉ <b>5 năm</b>.</p>
+<p class="tip"><b>Chỗ giáo trình đã cũ, đừng học theo:</b> TNHS "chỉ là trách nhiệm cá nhân" → nay có cả <b>pháp nhân thương mại</b>. Người 14 – dưới 16 chịu TNHS với mọi tội rất NT do cố ý và đặc biệt NT → nay <b>chỉ các điều luật được liệt kê</b>. Chuẩn bị phạm tội rất NT, đặc biệt NT đều chịu TNHS → nay <b>chỉ các tội được liệt kê</b> (Đ14). Chung thân, tử hình qua 15 năm thì Chánh án quyết định → nay thời hiệu <b>20 năm</b>.</p>
 `
 };
